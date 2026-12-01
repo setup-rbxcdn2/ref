@@ -1104,6 +1104,9 @@
 				2091,
 				4974
 			],
+			"CustomFaceControls": [
+				41500
+			],
 			"CustomLog": [
 				31155
 			],
@@ -1130,6 +1133,9 @@
 			],
 			"DataModel": [
 				239
+			],
+			"DataModelChangeLogService": [
+				41505
 			],
 			"DataModelDiff": [
 				39117
@@ -2352,13 +2358,23 @@
 				9469,
 				10194
 			],
+			"NavigationGenerator": [
+				41514
+			],
+			"NavigationLink": [
+				41515
+			],
+			"NavigationModifier": [
+				41516
+			],
 			"NavigationPath": [
 				6787,
 				6986
 			],
 			"NavigationService": [
 				6790,
-				6987
+				6987,
+				41517
 			],
 			"NavigationWaypoint": [
 				6792,
@@ -2881,6 +2897,9 @@
 				8206,
 				8226
 			],
+			"QueueMessage": [
+				41560
+			],
 			"QueueService": [
 				39761
 			],
@@ -3179,6 +3198,9 @@
 			],
 			"ScriptDebuggerService": [
 				37862
+			],
+			"ScriptDiagnosticsService": [
+				41565
 			],
 			"ScriptDocument": [
 				19860
@@ -4695,6 +4717,9 @@
 				"GetCampaignEligibilitySignalFromServer": [
 					36704
 				],
+				"GetInterstitialAdStatus": [
+					41312
+				],
 				"GetReportAdInfo": [
 					25932
 				],
@@ -5346,19 +5371,24 @@
 			},
 			"AnimationClipProvider": {
 				"AddAnimatedImageClipAsync": [
-					41206
+					41206,
+					41313
 				],
 				"GetAnimatedImageClipFramesAsync": [
-					41207
+					41207,
+					41314
 				],
 				"GetAnimatedImageClipsAsync": [
-					41208
+					41208,
+					41315
 				],
 				"GetAnimatedImageClipsChangedSignal": [
-					41209
+					41209,
+					41316
 				],
 				"GetAnimatedImageFrameIndexAtTimeAsync": [
-					41210
+					41210,
+					41317
 				],
 				"GetAnimationClip": [
 					18753,
@@ -5602,13 +5632,18 @@
 					40500,
 					40501,
 					40502,
-					41212
+					41212,
+					41318,
+					41319
 				],
 				"AutoPlay": [
 					39962,
 					40503,
 					40504,
-					40505
+					40505,
+					41320,
+					41321,
+					41322
 				],
 				"CurrentFrame": [
 					39963,
@@ -5619,13 +5654,17 @@
 					39964,
 					40507,
 					40508,
-					40509
+					40509,
+					41323,
+					41324
 				],
 				"Ended": [
-					40733
+					40733,
+					41341
 				],
 				"GetParameter": [
-					40839
+					40839,
+					41336
 				],
 				"GetParameterDefaults": [
 					40840
@@ -5633,45 +5672,61 @@
 				"IsPlaying": [
 					39965,
 					40510,
-					40511
+					40511,
+					41325,
+					41326
 				],
 				"Loop": [
 					39966,
 					40512,
 					40513,
 					40514,
-					40732
+					40732,
+					41327,
+					41328,
+					41329
 				],
 				"Parameters": [
 					40837
 				],
 				"ParametersSerialize": [
-					40838
+					40838,
+					41330,
+					41331
 				],
 				"Pause": [
-					39970
+					39970,
+					41337
 				],
 				"Play": [
-					39971
+					39971,
+					41338
 				],
 				"SetParameter": [
-					40841
+					40841,
+					41339
 				],
 				"Speed": [
 					39967,
 					40515,
 					40516,
-					40517
+					40517,
+					41332,
+					41333
 				],
 				"Stop": [
-					39972
+					39972,
+					41340
 				],
 				"Stopped": [
-					40734
+					40734,
+					41342
 				],
 				"TimePosition": [
 					39968,
-					40518
+					40518,
+					41334,
+					41335
 				],
 				"Track": [
 					39969,
@@ -5866,6 +5921,9 @@
 				],
 				"GetDebugData": [
 					34229
+				],
+				"GetInternalDebugData": [
+					41343
 				],
 				"GetMarkerReachedSignal": [
 					8636,
@@ -7516,6 +7574,9 @@
 				]
 			},
 			"AssetQualityService": {
+				"CloneAndFixUpForUpload": [
+					41344
+				],
 				"FetchAssetQualitySummaryFromGltfAsync": [
 					34414
 				],
@@ -7539,6 +7600,12 @@
 				],
 				"GenerateAssetQualityGltfFromInstanceAsync": [
 					34416
+				],
+				"GetBundleUploadParts": [
+					41345
+				],
+				"ValidateForUploadAsync": [
+					41346
 				]
 			},
 			"AssetService": {
@@ -7719,6 +7786,9 @@
 					11659,
 					35511
 				],
+				"GetComposedDecalLayers": [
+					41347
+				],
 				"GetCreatorAssetID": [
 					3559,
 					6616,
@@ -7872,6 +7942,9 @@
 					11668,
 					15914,
 					21207
+				],
+				"StartDistance": [
+					41348
 				]
 			},
 			"AtmosphereSensor": {
@@ -8903,6 +8976,9 @@
 				],
 				"IsRecording": [
 					32227
+				],
+				"Layout": [
+					41349
 				],
 				"RecordAsync": [
 					32236
@@ -10328,6 +10404,9 @@
 				],
 				"EnableTurning": [
 					39392
+				],
+				"HighFidelityMotionEnabled": [
+					41350
 				]
 			},
 			"AvatarAccessoryRules": {
@@ -10340,7 +10419,13 @@
 					40136,
 					40532,
 					40533,
-					41003
+					41003,
+					41351,
+					41352,
+					41353
+				],
+				"BackAccessoryOverrideStorage": [
+					41354
 				],
 				"CustomAccessoryMode": [
 					32272,
@@ -10449,25 +10534,49 @@
 					40171,
 					40540,
 					40541,
-					41005
+					41005,
+					41355,
+					41356,
+					41357
+				],
+				"FaceAccessoryOverrideStorage": [
+					41358
 				],
 				"FrontAccessoryOverride": [
 					40172,
 					40542,
 					40543,
-					41006
+					41006,
+					41359,
+					41360,
+					41361
+				],
+				"FrontAccessoryOverrideStorage": [
+					41362
 				],
 				"HairAccessoryOverride": [
 					40173,
 					40544,
 					40545,
-					41007
+					41007,
+					41363,
+					41364,
+					41365
+				],
+				"HairAccessoryOverrideStorage": [
+					41366
 				],
 				"HeadAccessoryOverride": [
 					40174,
 					40546,
 					40547,
-					41008
+					41008,
+					41367,
+					41368,
+					41369
+				],
+				"HeadAccessoryOverrideStorage": [
+					41370
 				],
 				"LimitBounds": [
 					32291,
@@ -10483,19 +10592,37 @@
 					40175,
 					40552,
 					40553,
-					41009
+					41009,
+					41371,
+					41372,
+					41373
+				],
+				"NeckAccessoryOverrideStorage": [
+					41374
 				],
 				"ShoulderAccessoryOverride": [
 					40176,
 					40554,
 					40555,
-					41010
+					41010,
+					41375,
+					41376,
+					41377
+				],
+				"ShoulderAccessoryOverrideStorage": [
+					41378
 				],
 				"WaistAccessoryOverride": [
 					40177,
 					40556,
 					40557,
-					41011
+					41011,
+					41379,
+					41380,
+					41381
+				],
+				"WaistAccessoryOverrideStorage": [
+					41382
 				],
 				"willRemoveAccessory": [
 					32872
@@ -10516,7 +10643,13 @@
 					40180,
 					40560,
 					40561,
-					41012
+					41012,
+					41383,
+					41384,
+					41385
+				],
+				"ClimbAnimationOverrideStorage": [
+					41386
 				],
 				"CustomClimbAnimationEnabled": [
 					32296,
@@ -10620,55 +10753,109 @@
 					40219,
 					40562,
 					40563,
-					41013
+					41013,
+					41387,
+					41388,
+					41389
+				],
+				"FallAnimationOverrideStorage": [
+					41390
 				],
 				"IdleAltAnimationOverride": [
 					40220,
 					40564,
 					40565,
-					41014
+					41014,
+					41391,
+					41392,
+					41393
+				],
+				"IdleAltAnimationOverrideStorage": [
+					41394
 				],
 				"IdleAnimationOverride": [
 					40221,
 					40566,
 					40567,
-					41015
+					41015,
+					41395,
+					41396,
+					41397
+				],
+				"IdleAnimationOverrideStorage": [
+					41398
 				],
 				"JumpAnimationOverride": [
 					40222,
 					40568,
 					40569,
-					41016
+					41016,
+					41399,
+					41400,
+					41401
+				],
+				"JumpAnimationOverrideStorage": [
+					41402
 				],
 				"MoodAnimationOverride": [
 					40223,
 					40570,
 					40571,
-					41017
+					41017,
+					41403,
+					41404,
+					41405
+				],
+				"MoodAnimationOverrideStorage": [
+					41406
 				],
 				"RunAnimationOverride": [
 					40224,
 					40572,
 					40573,
-					41018
+					41018,
+					41407,
+					41408,
+					41409
+				],
+				"RunAnimationOverrideStorage": [
+					41410
 				],
 				"SwimAnimationOverride": [
 					40225,
 					40574,
 					40575,
-					41019
+					41019,
+					41411,
+					41412,
+					41413
+				],
+				"SwimAnimationOverrideStorage": [
+					41414
 				],
 				"SwimIdleAnimationOverride": [
 					40226,
 					40576,
 					40577,
-					41020
+					41020,
+					41415,
+					41416,
+					41417
+				],
+				"SwimIdleAnimationOverrideStorage": [
+					41418
 				],
 				"WalkAnimationOverride": [
 					40227,
 					40578,
 					40579,
-					41021
+					41021,
+					41419,
+					41420,
+					41421
+				],
+				"WalkAnimationOverrideStorage": [
+					41422
 				]
 			},
 			"AvatarBodyRules": {
@@ -10864,7 +11051,13 @@
 					40285,
 					40596,
 					40597,
-					41022
+					41022,
+					41423,
+					41424,
+					41425
+				],
+				"HeadOverrideStorage": [
+					41426
 				],
 				"KeepPlayerHead": [
 					32340,
@@ -10874,25 +11067,49 @@
 					40287,
 					40598,
 					40599,
-					41023
+					41023,
+					41427,
+					41428,
+					41429
+				],
+				"LeftArmOverrideStorage": [
+					41430
 				],
 				"LeftLegOverride": [
 					40288,
 					40600,
 					40601,
-					41024
+					41024,
+					41431,
+					41432,
+					41433
+				],
+				"LeftLegOverrideStorage": [
+					41434
 				],
 				"RightArmOverride": [
 					40289,
 					40602,
 					40603,
-					41025
+					41025,
+					41435,
+					41436,
+					41437
+				],
+				"RightArmOverrideStorage": [
+					41438
 				],
 				"RightLegOverride": [
 					40290,
 					40604,
 					40605,
-					41026
+					41026,
+					41439,
+					41440,
+					41441
+				],
+				"RightLegOverrideStorage": [
+					41442
 				],
 				"ScaleMode": [
 					32341,
@@ -10903,7 +11120,13 @@
 					40291,
 					40608,
 					40609,
-					41027
+					41027,
+					41443,
+					41444,
+					41445
+				],
+				"TorsoOverrideStorage": [
+					41446
 				]
 			},
 			"AvatarChatService": {
@@ -10967,11 +11190,23 @@
 				],
 				"ClassicPantsOverride": [
 					40739,
-					41028
+					41028,
+					41447,
+					41448,
+					41449
+				],
+				"ClassicPantsOverrideStorage": [
+					41450
 				],
 				"ClassicShirtOverride": [
 					40740,
-					41029
+					41029,
+					41451,
+					41452,
+					41453
+				],
+				"ClassicShirtOverrideStorage": [
+					41454
 				],
 				"ClassicShirtsAccessoryOverride": [
 					40293,
@@ -10981,7 +11216,13 @@
 				],
 				"ClassicTShirtOverride": [
 					40742,
-					41030
+					41030,
+					41455,
+					41456,
+					41457
+				],
+				"ClassicTShirtOverrideStorage": [
+					41458
 				],
 				"ClassicTShirtsAccessoryOverride": [
 					40294,
@@ -11133,17 +11374,35 @@
 					40345,
 					40618,
 					40619,
-					41031
+					41031,
+					41459,
+					41460,
+					41461
+				],
+				"DressSkirtAccessoryOverrideStorage": [
+					41462
 				],
 				"JacketAccessoryOverride": [
 					40346,
 					40620,
 					40621,
-					41032
+					41032,
+					41463,
+					41464,
+					41465
+				],
+				"JacketAccessoryOverrideStorage": [
+					41466
 				],
 				"LeftShoeAccessoryOverride": [
 					40754,
-					41033
+					41033,
+					41467,
+					41468,
+					41469
+				],
+				"LeftShoeAccessoryOverrideStorage": [
+					41470
 				],
 				"LeftShoesAccessoryOverride": [
 					40347,
@@ -11160,11 +11419,23 @@
 					40348,
 					40626,
 					40627,
-					41034
+					41034,
+					41471,
+					41472,
+					41473
+				],
+				"PantsAccessoryOverrideStorage": [
+					41474
 				],
 				"RightShoeAccessoryOverride": [
 					40756,
-					41035
+					41035,
+					41475,
+					41476,
+					41477
+				],
+				"RightShoeAccessoryOverrideStorage": [
+					41478
 				],
 				"RightShoesAccessoryOverride": [
 					40349,
@@ -11176,25 +11447,49 @@
 					40350,
 					40630,
 					40631,
-					41036
+					41036,
+					41479,
+					41480,
+					41481
+				],
+				"ShirtAccessoryOverrideStorage": [
+					41482
 				],
 				"ShortsAccessoryOverride": [
 					40351,
 					40632,
 					40633,
-					41037
+					41037,
+					41483,
+					41484,
+					41485
+				],
+				"ShortsAccessoryOverrideStorage": [
+					41486
 				],
 				"SweaterAccessoryOverride": [
 					40352,
 					40634,
 					40635,
-					41038
+					41038,
+					41487,
+					41488,
+					41489
+				],
+				"SweaterAccessoryOverrideStorage": [
+					41490
 				],
 				"TShirtAccessoryOverride": [
 					40353,
 					40636,
 					40637,
-					41039
+					41039,
+					41491,
+					41492,
+					41493
+				],
+				"TShirtAccessoryOverrideStorage": [
+					41494
 				],
 				"WillLimitLayeredAccessoryAsync": [
 					39831
@@ -11256,6 +11551,9 @@
 				],
 				"AvatarOutfitModerationCompleted": [
 					39031
+				],
+				"ClearMockSelfieInput": [
+					41495
 				],
 				"CreateAvatar2DPreviewAsync": [
 					37976,
@@ -11389,6 +11687,9 @@
 					28849,
 					32081
 				],
+				"SetMockSelfieInput": [
+					41496
+				],
 				"UgcValidationFailure": [
 					28119
 				],
@@ -11397,13 +11698,16 @@
 					29928
 				],
 				"ValidateUGCAccessoryAsync": [
-					28865
+					28865,
+					41497
 				],
 				"ValidateUGCBodyPartAsync": [
-					28866
+					28866,
+					41498
 				],
 				"ValidateUGCFullBodyAsync": [
-					28867
+					28867,
+					41499
 				]
 			},
 			"AvatarEditorService": {
@@ -16977,6 +17281,20 @@
 					12133
 				]
 			},
+			"CustomFaceControls": {
+				"CustomControlNames": [
+					41501
+				],
+				"GetControl": [
+					41502
+				],
+				"GetControlNames": [
+					41503
+				],
+				"SetControl": [
+					41504
+				]
+			},
 			"CustomLog": {
 				"Close": [
 					31156
@@ -20890,6 +21208,9 @@
 				"PlaybackStatusUpdated": [
 					33686
 				],
+				"ScreenContextReplaying": [
+					41506
+				],
 				"SetPlaybackFrame": [
 					35538
 				],
@@ -22373,7 +22694,9 @@
 				"ConversationId": [
 					39841,
 					40876,
-					40877
+					40877,
+					41507,
+					41508
 				],
 				"EndReason": [
 					39842,
@@ -22999,7 +23322,8 @@
 					5594
 				],
 				"SetFFlagOverrides": [
-					30995
+					30995,
+					41509
 				]
 			},
 			"Glue": {
@@ -27765,8 +28089,14 @@
 					35456,
 					38910
 				],
+				"Recalibrate": [
+					41511
+				],
 				"ReleasedThreshold": [
 					31550
+				],
+				"ReleasedThresholdStorage": [
+					41510
 				],
 				"ResponseCurve": [
 					33377
@@ -29787,6 +30117,9 @@
 				],
 				"IsSlimEnabled": [
 					33917
+				],
+				"NormalizationScale": [
+					41512
 				],
 				"SlimAnimationSource": [
 					34575,
@@ -32138,6 +32471,9 @@
 					33998,
 					33999
 				],
+				"SlimNormalizationData": [
+					41513
+				],
 				"TranslateBy": [
 					724,
 					4172,
@@ -33909,6 +34245,12 @@
 					16716,
 					22499
 				],
+				"AlphaErosion": [
+					41518
+				],
+				"BaseWarpStrength": [
+					41519
+				],
 				"Brightness": [
 					18544,
 					22500
@@ -33925,6 +34267,33 @@
 					13199,
 					16717,
 					22501
+				],
+				"DetailContent": [
+					41520
+				],
+				"DetailEnabled": [
+					41521
+				],
+				"DetailRotSpeed": [
+					41522
+				],
+				"DetailRotation": [
+					41523
+				],
+				"DetailScrollSpeedX": [
+					41524
+				],
+				"DetailScrollSpeedY": [
+					41525
+				],
+				"DetailSize": [
+					41526
+				],
+				"DetailSquash": [
+					41527
+				],
+				"DetailWarpStrength": [
+					41528
 				],
 				"Drag": [
 					5010,
@@ -34137,6 +34506,30 @@
 					22531,
 					22532
 				],
+				"WarpContent": [
+					41529
+				],
+				"WarpEnabled": [
+					41530
+				],
+				"WarpRotSpeed": [
+					41531
+				],
+				"WarpRotation": [
+					41532
+				],
+				"WarpScrollSpeedX": [
+					41533
+				],
+				"WarpScrollSpeedY": [
+					41534
+				],
+				"WarpSize": [
+					41535
+				],
+				"WarpSquash": [
+					41536
+				],
 				"WindAffectsDrag": [
 					25764
 				],
@@ -34153,6 +34546,12 @@
 				"Acceleration": [
 					40390
 				],
+				"AlphaErosion": [
+					41537
+				],
+				"BaseWarpStrength": [
+					41538
+				],
 				"Blend": [
 					40391
 				],
@@ -34164,6 +34563,33 @@
 				],
 				"Color": [
 					40393
+				],
+				"DetailContent": [
+					41539
+				],
+				"DetailEnabled": [
+					41540
+				],
+				"DetailRotSpeed": [
+					41541
+				],
+				"DetailRotation": [
+					41542
+				],
+				"DetailScrollSpeedX": [
+					41543
+				],
+				"DetailScrollSpeedY": [
+					41544
+				],
+				"DetailSize": [
+					41545
+				],
+				"DetailSquash": [
+					41546
+				],
+				"DetailWarpStrength": [
+					41547
 				],
 				"Drag": [
 					40394
@@ -34258,6 +34684,30 @@
 				],
 				"Transparency": [
 					40419
+				],
+				"WarpContent": [
+					41548
+				],
+				"WarpEnabled": [
+					41549
+				],
+				"WarpRotSpeed": [
+					41550
+				],
+				"WarpRotation": [
+					41551
+				],
+				"WarpScrollSpeedX": [
+					41552
+				],
+				"WarpScrollSpeedY": [
+					41553
+				],
+				"WarpSize": [
+					41554
+				],
+				"WarpSquash": [
+					41555
 				],
 				"ZIndex": [
 					40420
@@ -35874,6 +36324,9 @@
 					902,
 					13374
 				],
+				"InitialSpawnPredicted": [
+					41558
+				],
 				"InputLatency": [
 					36907
 				],
@@ -35940,6 +36393,9 @@
 					25088,
 					39184
 				],
+				"JoinAdFinished": [
+					41559
+				],
 				"JumpCharacter": [
 					3727,
 					7703
@@ -35986,7 +36442,9 @@
 				"LoadCharacterBlocking": [
 					6531,
 					13337,
-					25092
+					25092,
+					41556,
+					41557
 				],
 				"LoadCharacterWithAvatarRules": [
 					32388,
@@ -38957,6 +39415,20 @@
 					41109
 				]
 			},
+			"QueueMessage": {
+				"GetValue": [
+					41564
+				],
+				"Id": [
+					41561
+				],
+				"Key": [
+					41562
+				],
+				"PublishedAt": [
+					41563
+				]
+			},
 			"QueueService": {
 				"GetStandardQueue": [
 					39762
@@ -41330,6 +41802,26 @@
 					37872
 				]
 			},
+			"ScriptDiagnosticsService": {
+				"ActiveDocumentChanged": [
+					41570
+				],
+				"DiagnosticsChanged": [
+					41571
+				],
+				"GetActiveDocumentUri": [
+					41566
+				],
+				"GetDiagnostics": [
+					41567
+				],
+				"OpenDiagnostic": [
+					41568
+				],
+				"OpenDiagnosticDocumentation": [
+					41569
+				]
+			},
 			"ScriptDocument": {
 				"AddReadOnlyReasonsAsync": [
 					40683
@@ -42969,10 +43461,12 @@
 			},
 			"SocialService": {
 				"CallInviteStateChanged": [
-					27411
+					27411,
+					41574
 				],
 				"CanSendCallInviteAsync": [
-					27409
+					27409,
+					41572
 				],
 				"CanSendGameInviteAsync": [
 					8757,
@@ -43029,7 +43523,8 @@
 					27789
 				],
 				"OnCallInviteInvoked": [
-					27413
+					27413,
+					41576
 				],
 				"OnIrisInviteInvoked": [
 					25816,
@@ -43039,7 +43534,8 @@
 					32936
 				],
 				"PhoneBookPromptClosed": [
-					27412
+					27412,
+					41575
 				],
 				"PlayerPartyDataChanged": [
 					31557,
@@ -43083,7 +43579,8 @@
 					35220
 				],
 				"PromptPhoneBook": [
-					27410
+					27410,
+					41573
 				],
 				"PromptRateExperienceAsync": [
 					41111
@@ -44060,7 +44557,8 @@
 					39764
 				],
 				"PublishAsync": [
-					39765
+					39765,
+					41577
 				],
 				"SubscribeAsync": [
 					39766
@@ -44171,6 +44669,9 @@
 				"HealthGuiEnabled": [
 					3355,
 					3595
+				],
+				"InteractionMode": [
+					41578
 				],
 				"PlayerListGuiEnabled": [
 					3356,
@@ -44574,6 +45075,9 @@
 					8833,
 					8970
 				],
+				"GetLoadCharacterLayeredClothing": [
+					41579
+				],
 				"HealthDisplayDistance": [
 					4480,
 					13976,
@@ -44635,6 +45139,9 @@
 					6415,
 					6428,
 					6578
+				],
+				"SetLoadCharacterLayeredClothing": [
+					41580
 				],
 				"UseImprovedCharacterEvents": [
 					40441
@@ -50516,9 +51023,15 @@
 				"AutocompleteVisible": [
 					26891
 				],
+				"DeliverMessage": [
+					41581
+				],
 				"Enabled": [
 					19431,
 					23409
+				],
+				"MatchMode": [
+					41582
 				],
 				"PrimaryAlias": [
 					19432
@@ -56864,7 +57377,8 @@
 				],
 				"ReplicateInstanceDestroySetting": [
 					19368,
-					23731
+					23731,
+					41583
 				],
 				"ReplicationFrequency": [
 					40079
@@ -59630,6 +60144,9 @@
 			"TextChannelDisplayMode": [
 				39789
 			],
+			"TextChatCommandMatchMode": [
+				41612
+			],
 			"TextChatMessageStatus": [
 				18713
 			],
@@ -59765,6 +60282,9 @@
 			],
 			"UIFlexMode": [
 				27220
+			],
+			"UIInteractionMode": [
+				41616
 			],
 			"UITheme": [
 				8064,
@@ -59933,6 +60453,9 @@
 			],
 			"WindSoundProfile": [
 				39306
+			],
+			"WindowFullscreenMethod": [
+				41620
 			],
 			"WindowState": [
 				39024
@@ -65685,6 +66208,9 @@
 					36782,
 					38091
 				],
+				"Global": [
+					41584
+				],
 				"Group": [
 					41305
 				],
@@ -68061,6 +68587,9 @@
 				"Bool": [
 					31234
 				],
+				"CFrame": [
+					41585
+				],
 				"Direction1D": [
 					32265
 				],
@@ -68210,6 +68739,9 @@
 				],
 				"HomeCarousel": [
 					38527
+				],
+				"InterstitialAd": [
+					41586
 				],
 				"WatchPage": [
 					38528
@@ -68738,6 +69270,9 @@
 					5313,
 					5413
 				],
+				"Gravity": [
+					41587
+				],
 				"GreaterThan": [
 					3805,
 					5314,
@@ -68961,6 +69496,9 @@
 					5429,
 					5430
 				],
+				"LinearAcceleration": [
+					41588
+				],
 				"M": [
 					3836,
 					5331,
@@ -69150,6 +69688,12 @@
 					5442,
 					5443
 				],
+				"PitchRate": [
+					41589
+				],
+				"PitchTilt": [
+					41590
+				],
 				"Plus": [
 					3849,
 					5344,
@@ -69262,6 +69806,15 @@
 					31688,
 					37637
 				],
+				"RollRate": [
+					41591
+				],
+				"RollTilt": [
+					41592
+				],
+				"RotationRate": [
+					41593
+				],
 				"S": [
 					3860,
 					5361,
@@ -69297,6 +69850,9 @@
 					3865,
 					5366,
 					5466
+				],
+				"SpatialOrientation": [
+					41594
 				],
 				"SysReq": [
 					4230,
@@ -71086,6 +71642,9 @@
 					5380,
 					5480
 				],
+				"YawRate": [
+					41595
+				],
 				"Z": [
 					3879,
 					5381,
@@ -72276,38 +72835,64 @@
 				]
 			},
 			"ModerationResultLabel": {
+				"Bullying": [
+					41596
+				],
 				"ChildExploitation": [
-					33949
+					33949,
+					41597
+				],
+				"Discrimination": [
+					41598
 				],
 				"DiscriminationSlursAndHateSpeech": [
-					33950
+					33950,
+					41599
+				],
+				"HighSeverity": [
+					41600
 				],
 				"IllegalAndRegulatedGoodsAndActivities": [
-					33951
+					33951,
+					41601
 				],
 				"Other": [
-					33952
+					33952,
+					41602
 				],
 				"Profanity": [
-					33953
+					33953,
+					41603
 				],
 				"RealWorldSensitiveEvents": [
-					33954
+					33954,
+					41604
 				],
 				"RomanticAndSexualContent": [
-					33955
+					33955,
+					41605
+				],
+				"RomanticOrSexual": [
+					41606
 				],
 				"SuicideSelfInjuryAndHarmfulBehavior": [
-					33956
+					33956,
+					41607
 				],
 				"TerrorismAndViolentExtremism": [
-					33957
+					33957,
+					41608
 				],
 				"ThreatsBullyingAndHarassment": [
-					33958
+					33958,
+					41609
+				],
+				"Violence": [
+					41610
 				],
 				"ViolentContentAndGore": [
-					33959
+					33959,
+					41611
 				]
 			},
 			"ModerationStatus": {
@@ -78693,6 +79278,17 @@
 					39791
 				]
 			},
+			"TextChatCommandMatchMode": {
+				"Exact": [
+					41613
+				],
+				"StartsWith": [
+					41614
+				],
+				"WholeWord": [
+					41615
+				]
+			},
 			"TextChatMessageStatus": {
 				"Floodchecked": [
 					18714,
@@ -79370,6 +79966,17 @@
 				],
 				"Shrink": [
 					27225
+				]
+			},
+			"UIInteractionMode": {
+				"AllowUserChoice": [
+					41617
+				],
+				"FocusSelection": [
+					41618
+				],
+				"VirtualCursor": [
+					41619
 				]
 			},
 			"UITheme": {
@@ -80251,6 +80858,23 @@
 				],
 				"Whistle": [
 					39309
+				]
+			},
+			"WindowFullscreenMethod": {
+				"InGameMenu": [
+					41621
+				],
+				"KeyboardShortcut": [
+					41622
+				],
+				"OsWindowControl": [
+					41623
+				],
+				"Programmatic": [
+					41624
+				],
+				"TitleBar": [
+					41625
 				]
 			},
 			"WindowState": {
@@ -90384,6 +91008,83 @@
 						"Category": "Group",
 						"Name": "Array"
 					}
+				},
+				{
+					"Change": 41345,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Change": 41346,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Change": 41346,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Change": 41347,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Change": 41503,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Change": 41567,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Change": 41571,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Array"
+					}
 				}
 			],
 			"AssetContentMap": [
@@ -96405,6 +97106,17 @@
 				},
 				{
 					"Change": 40960,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "DataType",
+						"Name": "CFrame"
+					}
+				},
+				{
+					"Change": 41558,
 					"Prev": false,
 					"Field": "Parameters",
 					"Type": "Parameter",
@@ -104431,6 +105143,50 @@
 				},
 				{
 					"Change": 41298,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Change": 41520,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Change": 41529,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Change": 41539,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Change": 41548,
 					"Prev": false,
 					"Field": "ValueType",
 					"Type": "Type",
@@ -115875,6 +116631,28 @@
 						"Category": "Group",
 						"Name": "Dictionary"
 					}
+				},
+				{
+					"Change": 41343,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Dictionary"
+					}
+				},
+				{
+					"Change": 41346,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Dictionary"
+					}
 				}
 			],
 			"DockWidgetPluginGuiInfo": [
@@ -122246,6 +123024,94 @@
 						"Category": "DataType",
 						"Name": "NumberRange"
 					}
+				},
+				{
+					"Change": 41522,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Change": 41523,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Change": 41531,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Change": 41532,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Change": 41541,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Change": 41542,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Change": 41550,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Change": 41551,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
 				}
 			],
 			"NumberSequence": [
@@ -122372,6 +123238,248 @@
 				},
 				{
 					"Change": 40419,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41518,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41519,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41524,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41525,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41526,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41527,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41528,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41533,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41534,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41535,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41536,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41537,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41538,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41543,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41544,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41545,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41546,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41547,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41552,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41553,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41554,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Change": 41555,
 					"Prev": false,
 					"Field": "ValueType",
 					"Type": "Type",
@@ -132485,6 +133593,28 @@
 						"Category": "DataType",
 						"Name": "Rect"
 					}
+				},
+				{
+					"Change": 41506,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Rect"
+					}
+				},
+				{
+					"Change": 41506,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 5,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Rect"
+					}
 				}
 			],
 			"Region3": [
@@ -133891,6 +135021,17 @@
 				},
 				{
 					"Change": 40361,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "SharedString"
+					}
+				},
+				{
+					"Change": 41513,
 					"Prev": false,
 					"Field": "ValueType",
 					"Type": "Type",
@@ -142613,6 +143754,39 @@
 						"Category": "Group",
 						"Name": "Variant"
 					}
+				},
+				{
+					"Change": 41564,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Variant"
+					}
+				},
+				{
+					"Change": 41577,
+					"Prev": true,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Variant"
+					}
+				},
+				{
+					"Change": 41577,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Group",
+						"Name": "Variant"
+					}
 				}
 			],
 			"Vector2": [
@@ -146583,6 +147757,50 @@
 					"Field": "Parameters",
 					"Type": "Parameter",
 					"Index": 1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Change": 41506,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Change": 41506,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 2,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Change": 41506,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 3,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Change": 41506,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 4,
 					"Value": {
 						"Category": "DataType",
 						"Name": "Vector2"
@@ -154305,6 +155523,17 @@
 					"Field": "ReturnType",
 					"Type": "Type",
 					"Index": 1,
+					"Value": {
+						"Category": "DataType",
+						"Name": "Vector3"
+					}
+				},
+				{
+					"Change": 41512,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
 					"Value": {
 						"Category": "DataType",
 						"Name": "Vector3"
@@ -189569,6 +190798,94 @@
 						"Category": "Primitive",
 						"Name": "bool"
 					}
+				},
+				{
+					"Change": 41350,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Change": 41509,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Change": 41521,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Change": 41530,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Change": 41540,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Change": 41549,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Change": 41568,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 2,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Change": 41581,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
 				}
 			],
 			"buffer": [
@@ -209289,6 +210606,61 @@
 					"Field": "Parameters",
 					"Type": "Parameter",
 					"Index": 3,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Change": 41348,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Change": 41502,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Change": 41504,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Change": 41506,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 6,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Change": 41510,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
 					"Value": {
 						"Category": "Primitive",
 						"Name": "float"
@@ -233618,6 +234990,50 @@
 						"Category": "Primitive",
 						"Name": "int"
 					}
+				},
+				{
+					"Change": 41345,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Change": 41346,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 2,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Change": 41568,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Change": 41569,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
 				}
 			],
 			"int64": [
@@ -248380,6 +249796,424 @@
 					"Field": "Parameters",
 					"Type": "Parameter",
 					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41354,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41358,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41362,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41366,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41370,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41374,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41378,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41382,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41386,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41390,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41394,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41398,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41402,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41406,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41410,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41414,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41418,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41422,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41426,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41430,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41434,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41438,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41442,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41446,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41450,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41454,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41458,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41462,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41466,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41470,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41474,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41478,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41482,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41486,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41490,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41494,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41507,
+					"Prev": true,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Change": 41563,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
 					"Value": {
 						"Category": "Primitive",
 						"Name": "int64"
@@ -267331,6 +269165,83 @@
 				},
 				{
 					"Change": 41262,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Change": 41495,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Change": 41496,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Change": 41504,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Change": 41511,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Change": 41568,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Change": 41569,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Change": 41580,
 					"Prev": false,
 					"Field": "ReturnType",
 					"Type": "Type",
@@ -316888,6 +318799,182 @@
 					"Field": "ReturnType",
 					"Type": "Type",
 					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41312,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41346,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 3,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41501,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41502,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41504,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41507,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41509,
+					"Prev": true,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41509,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41561,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41562,
+					"Prev": false,
+					"Field": "ValueType",
+					"Type": "Type",
+					"Index": -1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41566,
+					"Prev": false,
+					"Field": "ReturnType",
+					"Type": "Type",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41568,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41569,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41570,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 0,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41577,
+					"Prev": true,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
+					"Value": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Change": 41577,
+					"Prev": false,
+					"Field": "Parameters",
+					"Type": "Parameter",
+					"Index": 1,
 					"Value": {
 						"Category": "Primitive",
 						"Name": "string"
@@ -1334099,6 +1336186,7236 @@
 					"Value": 1
 				}
 			}
+		},
+		{
+			"Update": 1607,
+			"Index": 0,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AdService",
+				"Secondary": "GetInterstitialAdStatus",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 1,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationClipProvider",
+				"Secondary": "AddAnimatedImageClipAsync",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 2,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationClipProvider",
+				"Secondary": "GetAnimatedImageClipFramesAsync",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 3,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationClipProvider",
+				"Secondary": "GetAnimatedImageClipsAsync",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 4,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationClipProvider",
+				"Secondary": "GetAnimatedImageClipsChangedSignal",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 5,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationClipProvider",
+				"Secondary": "GetAnimatedImageFrameIndexAtTimeAsync",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 6,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "AnimationContent",
+				"Fields": {
+					"ReadSecurity": "None"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 7,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "AnimationContent",
+				"Fields": {
+					"WriteSecurity": "None"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 8,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "AutoPlay",
+				"Fields": {
+					"Default": "true"
+				}
+			},
+			"Prev": {
+				"Default": "false"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 9,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "AutoPlay",
+				"Fields": {
+					"ReadSecurity": "None"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 10,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "AutoPlay",
+				"Fields": {
+					"WriteSecurity": "None"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 11,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Enabled",
+				"Fields": {
+					"ReadSecurity": "None"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 12,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Enabled",
+				"Fields": {
+					"WriteSecurity": "None"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 13,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "IsPlaying",
+				"Fields": {
+					"ReadSecurity": "None"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 14,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "IsPlaying",
+				"Fields": {
+					"WriteSecurity": "None"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 15,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Loop",
+				"Fields": {
+					"Default": "true"
+				}
+			},
+			"Prev": {
+				"Default": "false"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 16,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Loop",
+				"Fields": {
+					"ReadSecurity": "None"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 17,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Loop",
+				"Fields": {
+					"WriteSecurity": "None"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 18,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "ParametersSerialize",
+				"Fields": {
+					"ReadSecurity": "RobloxSecurity"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 19,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "ParametersSerialize",
+				"Fields": {
+					"WriteSecurity": "RobloxSecurity"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 20,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Speed",
+				"Fields": {
+					"ReadSecurity": "None"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 21,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Speed",
+				"Fields": {
+					"WriteSecurity": "None"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 22,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "TimePosition",
+				"Fields": {
+					"WriteSecurity": "None"
+				}
+			},
+			"Prev": {
+				"WriteSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 23,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AnimationPlayer",
+				"Secondary": "TimePosition",
+				"Fields": {
+					"ReadSecurity": "None"
+				}
+			},
+			"Prev": {
+				"ReadSecurity": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 24,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationPlayer",
+				"Secondary": "GetParameter",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 25,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Pause",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 26,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Play",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 27,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationPlayer",
+				"Secondary": "SetParameter",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 28,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Stop",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 29,
+			"Action": {
+				"Type": 0,
+				"Element": "Event",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Ended",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 30,
+			"Action": {
+				"Type": 0,
+				"Element": "Event",
+				"Primary": "AnimationPlayer",
+				"Secondary": "Stopped",
+				"Fields": {
+					"Security": "None"
+				}
+			},
+			"Prev": {
+				"Security": "RobloxScriptSecurity"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 31,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AnimationTrack",
+				"Secondary": "GetInternalDebugData",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 32,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AssetQualityService",
+				"Secondary": "CloneAndFixUpForUpload",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "root",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Class",
+							"Name": "Instance"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 33,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AssetQualityService",
+				"Secondary": "GetBundleUploadParts",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "root",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int"
+							},
+							"Name": "bundleTypeId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 34,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AssetQualityService",
+				"Secondary": "ValidateForUploadAsync",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "instances",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "assetTypeIds",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int"
+							},
+							"Name": "bundleTypeId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "consumerName",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 35,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AssetService",
+				"Secondary": "GetComposedDecalLayers",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Decal"
+							},
+							"Name": "decal",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 36,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "Atmosphere",
+				"Secondary": "StartDistance",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Appearance",
+					"Default": "0",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "float"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 37,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AudioRecorder",
+				"Secondary": "Layout",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "State",
+					"Default": "Stereo",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Enum",
+						"Name": "AudioChannelLayout"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 38,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAbilityRules",
+				"Secondary": "HighFidelityMotionEnabled",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "false",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "RobloxScriptSecurity"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 39,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "BackAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 40,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "BackAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 41,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "BackAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 42,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "BackAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 43,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FaceAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 44,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FaceAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 45,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FaceAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 46,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FaceAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 47,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FrontAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 48,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FrontAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 49,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FrontAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 50,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "FrontAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 51,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HairAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 52,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HairAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 53,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HairAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 54,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HairAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 55,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HeadAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 56,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HeadAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 57,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HeadAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 58,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "HeadAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 59,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "NeckAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 60,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "NeckAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 61,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "NeckAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 62,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "NeckAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 63,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "ShoulderAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 64,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "ShoulderAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 65,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "ShoulderAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 66,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "ShoulderAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 67,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "WaistAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 68,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "WaistAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 69,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "WaistAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 70,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAccessoryRules",
+				"Secondary": "WaistAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 71,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "ClimbAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 72,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "ClimbAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 73,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "ClimbAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 74,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "ClimbAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 75,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "FallAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 76,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "FallAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 77,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "FallAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 78,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "FallAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 79,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAltAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 80,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAltAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 81,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAltAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 82,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAltAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 83,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 84,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 85,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 86,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "IdleAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 87,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "JumpAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 88,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "JumpAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 89,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "JumpAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 90,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "JumpAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 91,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "MoodAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 92,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "MoodAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 93,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "MoodAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 94,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "MoodAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 95,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "RunAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 96,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "RunAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 97,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "RunAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 98,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "RunAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 99,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 100,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 101,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 102,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 103,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimIdleAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 104,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimIdleAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 105,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimIdleAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 106,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "SwimIdleAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 107,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "WalkAnimationOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 108,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "WalkAnimationOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 109,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "WalkAnimationOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 110,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarAnimationRules",
+				"Secondary": "WalkAnimationOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 111,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "HeadOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 112,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "HeadOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 113,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "HeadOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 114,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "HeadOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 115,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftArmOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 116,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftArmOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 117,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftArmOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 118,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftArmOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 119,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftLegOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 120,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftLegOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 121,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftLegOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 122,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "LeftLegOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 123,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightArmOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 124,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightArmOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 125,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightArmOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 126,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightArmOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 127,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightLegOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 128,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightLegOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 129,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightLegOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 130,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "RightLegOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 131,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "TorsoOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 132,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "TorsoOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 133,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "TorsoOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 134,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarBodyRules",
+				"Secondary": "TorsoOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 135,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicPantsOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 136,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicPantsOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 137,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicPantsOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 138,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicPantsOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 139,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicShirtOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 140,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicShirtOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 141,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicShirtOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 142,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicShirtOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 143,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicTShirtOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 144,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicTShirtOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 145,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicTShirtOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 146,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ClassicTShirtOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 147,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "DressSkirtAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 148,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "DressSkirtAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 149,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "DressSkirtAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 150,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "DressSkirtAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 151,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "JacketAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 152,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "JacketAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 153,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "JacketAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 154,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "JacketAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 155,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "LeftShoeAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 156,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "LeftShoeAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 157,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "LeftShoeAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 158,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "LeftShoeAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 159,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "PantsAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 160,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "PantsAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 161,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "PantsAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 162,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "PantsAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 163,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "RightShoeAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 164,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "RightShoeAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 165,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "RightShoeAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 166,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "RightShoeAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 167,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShirtAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 168,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShirtAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 169,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShirtAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 170,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShirtAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 171,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShortsAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 172,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShortsAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 173,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShortsAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 174,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "ShortsAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 175,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "SweaterAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 176,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "SweaterAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 177,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "SweaterAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 178,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "SweaterAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 179,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "TShirtAccessoryOverride",
+				"Fields": {
+					"CanSave": false
+				}
+			},
+			"Prev": {
+				"CanSave": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 180,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "TShirtAccessoryOverride",
+				"Fields": {
+					"CanLoad": false
+				}
+			},
+			"Prev": {
+				"CanLoad": true
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 181,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "TShirtAccessoryOverride",
+				"Fields": {
+					"Tags": [
+						"NotReplicated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 182,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "AvatarClothingRules",
+				"Secondary": "TShirtAccessoryOverrideStorage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 183,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AvatarCreationService",
+				"Secondary": "ClearMockSelfieInput",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 184,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "AvatarCreationService",
+				"Secondary": "SetMockSelfieInput",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "EditableImage"
+							},
+							"Name": "mockImage",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 185,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AvatarCreationService",
+				"Secondary": "ValidateUGCAccessoryAsync",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Player"
+							},
+							"Name": "player",
+							"Optional": true,
+							"Default": "nil"
+						},
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "accessory",
+							"Optional": true,
+							"Default": "nil"
+						},
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "AccessoryType"
+							},
+							"Name": "accessoryType",
+							"Optional": true,
+							"Default": "Unknown"
+						}
+					]
+				}
+			},
+			"Prev": {
+				"Parameters": [
+					{
+						"Type": {
+							"Category": "Class",
+							"Name": "Player"
+						},
+						"Name": "player",
+						"Optional": false,
+						"Default": ""
+					},
+					{
+						"Type": {
+							"Category": "Class",
+							"Name": "Instance"
+						},
+						"Name": "accessory",
+						"Optional": false,
+						"Default": ""
+					},
+					{
+						"Type": {
+							"Category": "Enum",
+							"Name": "AccessoryType"
+						},
+						"Name": "accessoryType",
+						"Optional": false,
+						"Default": ""
+					}
+				]
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 186,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AvatarCreationService",
+				"Secondary": "ValidateUGCBodyPartAsync",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Player"
+							},
+							"Name": "player",
+							"Optional": true,
+							"Default": "nil"
+						},
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "instance",
+							"Optional": true,
+							"Default": "nil"
+						},
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "BodyPart"
+							},
+							"Name": "bodyPart",
+							"Optional": true,
+							"Default": "Head"
+						}
+					]
+				}
+			},
+			"Prev": {
+				"Parameters": [
+					{
+						"Type": {
+							"Category": "Class",
+							"Name": "Player"
+						},
+						"Name": "player",
+						"Optional": false,
+						"Default": ""
+					},
+					{
+						"Type": {
+							"Category": "Class",
+							"Name": "Instance"
+						},
+						"Name": "instance",
+						"Optional": false,
+						"Default": ""
+					},
+					{
+						"Type": {
+							"Category": "Enum",
+							"Name": "BodyPart"
+						},
+						"Name": "bodyPart",
+						"Optional": false,
+						"Default": ""
+					}
+				]
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 187,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "AvatarCreationService",
+				"Secondary": "ValidateUGCFullBodyAsync",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Player"
+							},
+							"Name": "player",
+							"Optional": true,
+							"Default": "nil"
+						},
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "HumanoidDescription"
+							},
+							"Name": "humanoidDescription",
+							"Optional": true,
+							"Default": "nil"
+						}
+					]
+				}
+			},
+			"Prev": {
+				"Parameters": [
+					{
+						"Type": {
+							"Category": "Class",
+							"Name": "Player"
+						},
+						"Name": "player",
+						"Optional": false,
+						"Default": ""
+					},
+					{
+						"Type": {
+							"Category": "Class",
+							"Name": "HumanoidDescription"
+						},
+						"Name": "humanoidDescription",
+						"Optional": false,
+						"Default": ""
+					}
+				]
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 188,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "CustomFaceControls",
+				"Fields": {
+					"MemoryCategory": "Animation",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "FaceControls",
+					"Tags": []
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 189,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "CustomFaceControls",
+				"Secondary": "CustomControlNames",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "string"
+					},
+					"WriteSecurity": "RobloxScriptSecurity"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 190,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "CustomFaceControls",
+				"Secondary": "GetControl",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "name",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "float"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 191,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "CustomFaceControls",
+				"Secondary": "GetControlNames",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 192,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "CustomFaceControls",
+				"Secondary": "SetControl",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "name",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "float"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 193,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "DataModelChangeLogService",
+				"Fields": {
+					"MemoryCategory": "Instances",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "Instance",
+					"Tags": [
+						"NotCreatable",
+						"Service",
+						"NotReplicated"
+					]
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 194,
+			"Action": {
+				"Type": 1,
+				"Element": "Event",
+				"Primary": "ExperienceStateRecordingService",
+				"Secondary": "ScreenContextReplaying",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Rect"
+							},
+							"Name": "fullscreenViewport",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Vector2"
+							},
+							"Name": "hardwareSafeAreaInsetTopLeft",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Vector2"
+							},
+							"Name": "hardwareSafeAreaInsetBottomRight",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Vector2"
+							},
+							"Name": "coreUISafeAreaInsetTopLeft",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Vector2"
+							},
+							"Name": "coreUISafeAreaInsetBottomRight",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Rect"
+							},
+							"Name": "topbarInset",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "float"
+							},
+							"Name": "rawScreenScale",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 195,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "FriendsCallingInstance",
+				"Secondary": "ConversationId",
+				"Fields": {
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				}
+			},
+			"Prev": {
+				"ValueType": {
+					"Category": "Primitive",
+					"Name": "int64"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 196,
+			"Action": {
+				"Type": 0,
+				"Element": "Property",
+				"Primary": "FriendsCallingInstance",
+				"Secondary": "ConversationId",
+				"Fields": {
+					"Default": ""
+				}
+			},
+			"Prev": {
+				"Default": "0"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 197,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "GlobalSettings",
+				"Secondary": "SetFFlagOverrides",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "overrides",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "applyFlagsDangerous",
+							"Optional": true,
+							"Default": "false"
+						}
+					]
+				}
+			},
+			"Prev": {
+				"Parameters": [
+					{
+						"Type": {
+							"Category": "Primitive",
+							"Name": "string"
+						},
+						"Name": "overrides",
+						"Optional": false,
+						"Default": ""
+					}
+				]
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 198,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "InputBinding",
+				"Secondary": "ReleasedThresholdStorage",
+				"Fields": {
+					"CanLoad": false,
+					"CanSave": false,
+					"Category": "Data",
+					"Default": "0.200000003",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "RobloxSecurity",
+					"Tags": [
+						"Hidden",
+						"NotReplicated",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "float"
+					},
+					"WriteSecurity": "RobloxSecurity"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 199,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "InputBinding",
+				"Secondary": "Recalibrate",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 200,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "LodDataEntity",
+				"Secondary": "NormalizationScale",
+				"Fields": {
+					"CanLoad": false,
+					"CanSave": false,
+					"Category": "Data",
+					"Default": "1, 1, 1",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "RobloxSecurity",
+					"Tags": [
+						"Hidden",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "Vector3"
+					},
+					"WriteSecurity": "RobloxSecurity"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 201,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "Model",
+				"Secondary": "SlimNormalizationData",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "__api_dump_no_string_value__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "RobloxSecurity",
+					"Tags": [
+						"Hidden",
+						"NotReplicated",
+						"NotScriptable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "SharedString"
+					},
+					"WriteSecurity": "RobloxSecurity"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 202,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "NavigationGenerator",
+				"Fields": {
+					"MemoryCategory": "Instances",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "Instance",
+					"Tags": []
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 203,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "NavigationLink",
+				"Fields": {
+					"MemoryCategory": "Instances",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "Instance",
+					"Tags": []
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 204,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "NavigationModifier",
+				"Fields": {
+					"MemoryCategory": "Instances",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "Instance",
+					"Tags": []
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 205,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "NavigationService",
+				"Fields": {
+					"MemoryCategory": "Instances",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "Instance",
+					"Tags": [
+						"NotCreatable",
+						"Service",
+						"NotReplicated"
+					]
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 206,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "AlphaErosion",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Appearance",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 207,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "BaseWarpStrength",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 208,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailContent",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "__api_dump_no_string_value__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "Content"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 209,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailEnabled",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "false",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 210,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailRotSpeed",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 211,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailRotation",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 212,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailScrollSpeedX",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 213,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailScrollSpeedY",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 214,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailSize",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 215,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailSquash",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 216,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "DetailWarpStrength",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 217,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpContent",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "__api_dump_no_string_value__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "Content"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 218,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpEnabled",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "false",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 219,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpRotSpeed",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 220,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpRotation",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 221,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpScrollSpeedX",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 222,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpScrollSpeedY",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 223,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpSize",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 224,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter",
+				"Secondary": "WarpSquash",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 225,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "AlphaErosion",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Appearance",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 226,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "BaseWarpStrength",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 227,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailContent",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "__api_dump_no_string_value__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "Content"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 228,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailEnabled",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "false",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 229,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailRotSpeed",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 230,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailRotation",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 231,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailScrollSpeedX",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 232,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailScrollSpeedY",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 233,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailSize",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 234,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailSquash",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterDetail",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 235,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "DetailWarpStrength",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 236,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpContent",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "__api_dump_no_string_value__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "Content"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 237,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpEnabled",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "false",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 238,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpRotSpeed",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 239,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpRotation",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 240,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpScrollSpeedX",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 241,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpScrollSpeedY",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 242,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpSize",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 1 0 1 1 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 243,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "ParticleEmitter2D",
+				"Secondary": "WarpSquash",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "EmitterWarp",
+					"Default": "0 0 0 1 0 0 ",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"NotBrowsable"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 244,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "Player",
+				"Secondary": "LoadCharacterBlocking",
+				"Fields": {
+					"PreferredDescriptor": {
+						"Name": "LoadCharacterAsync",
+						"ThreadSafety": "Unknown"
+					}
+				}
+			},
+			"Prev": {
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 245,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "Player",
+				"Secondary": "LoadCharacterBlocking",
+				"Fields": {
+					"Tags": [
+						"Yields",
+						"Deprecated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": [
+					"Yields"
+				]
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 246,
+			"Action": {
+				"Type": 1,
+				"Element": "Event",
+				"Primary": "Player",
+				"Secondary": "InitialSpawnPredicted",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "CFrame"
+							},
+							"Name": "spawnCFrame",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxSecurity",
+					"Tags": [
+						"Hidden"
+					],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 247,
+			"Action": {
+				"Type": 1,
+				"Element": "Event",
+				"Primary": "Player",
+				"Secondary": "JoinAdFinished",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxSecurity",
+					"Tags": [
+						"Hidden"
+					],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 248,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "QueueMessage",
+				"Fields": {
+					"MemoryCategory": "Instances",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "Instance",
+					"Tags": [
+						"NotCreatable",
+						"NotReplicated"
+					]
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 249,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "QueueMessage",
+				"Secondary": "Id",
+				"Fields": {
+					"CanLoad": false,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "__api_dump_class_not_creatable__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"ReadOnly",
+						"NotReplicated"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "string"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 250,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "QueueMessage",
+				"Secondary": "Key",
+				"Fields": {
+					"CanLoad": false,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "__api_dump_class_not_creatable__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"ReadOnly",
+						"NotReplicated"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "string"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 251,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "QueueMessage",
+				"Secondary": "PublishedAt",
+				"Fields": {
+					"CanLoad": false,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "__api_dump_class_not_creatable__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"ReadOnly",
+						"NotReplicated"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 252,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "QueueMessage",
+				"Secondary": "GetValue",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Variant"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 253,
+			"Action": {
+				"Type": 1,
+				"Element": "Class",
+				"Primary": "ScriptDiagnosticsService",
+				"Fields": {
+					"MemoryCategory": "Instances",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Superclass": "Instance",
+					"Tags": [
+						"NotCreatable",
+						"Service",
+						"NotReplicated"
+					]
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 254,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "ScriptDiagnosticsService",
+				"Secondary": "GetActiveDocumentUri",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 255,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "ScriptDiagnosticsService",
+				"Secondary": "GetDiagnostics",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 256,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "ScriptDiagnosticsService",
+				"Secondary": "OpenDiagnostic",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "uri",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int"
+							},
+							"Name": "diagnosticIndex",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "tempTab",
+							"Optional": true,
+							"Default": "false"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 257,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "ScriptDiagnosticsService",
+				"Secondary": "OpenDiagnosticDocumentation",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "uri",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int"
+							},
+							"Name": "diagnosticIndex",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 258,
+			"Action": {
+				"Type": 1,
+				"Element": "Event",
+				"Primary": "ScriptDiagnosticsService",
+				"Secondary": "ActiveDocumentChanged",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "uri",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 259,
+			"Action": {
+				"Type": 1,
+				"Element": "Event",
+				"Primary": "ScriptDiagnosticsService",
+				"Secondary": "DiagnosticsChanged",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "updates",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 260,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "SocialService",
+				"Secondary": "CanSendCallInviteAsync",
+				"Fields": {
+					"Tags": [
+						"Yields",
+						"Deprecated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": [
+					"Yields"
+				]
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 261,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "SocialService",
+				"Secondary": "PromptPhoneBook",
+				"Fields": {
+					"Tags": [
+						"Deprecated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 262,
+			"Action": {
+				"Type": 0,
+				"Element": "Event",
+				"Primary": "SocialService",
+				"Secondary": "CallInviteStateChanged",
+				"Fields": {
+					"Tags": [
+						"Deprecated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 263,
+			"Action": {
+				"Type": 0,
+				"Element": "Event",
+				"Primary": "SocialService",
+				"Secondary": "PhoneBookPromptClosed",
+				"Fields": {
+					"Tags": [
+						"Deprecated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 264,
+			"Action": {
+				"Type": 0,
+				"Element": "Callback",
+				"Primary": "SocialService",
+				"Secondary": "OnCallInviteInvoked",
+				"Fields": {
+					"Tags": [
+						"Deprecated"
+					]
+				}
+			},
+			"Prev": {
+				"Tags": []
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 265,
+			"Action": {
+				"Type": 0,
+				"Element": "Function",
+				"Primary": "StandardQueue",
+				"Secondary": "PublishAsync",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Variant"
+							},
+							"Name": "messageValue",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "messageKey",
+							"Optional": true,
+							"Default": ""
+						}
+					]
+				}
+			},
+			"Prev": {
+				"Parameters": [
+					{
+						"Type": {
+							"Category": "Group",
+							"Name": "Variant"
+						},
+						"Name": "data",
+						"Optional": false,
+						"Default": ""
+					},
+					{
+						"Type": {
+							"Category": "Primitive",
+							"Name": "string"
+						},
+						"Name": "messageKey",
+						"Optional": true,
+						"Default": ""
+					}
+				]
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 266,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "StarterGui",
+				"Secondary": "InteractionMode",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Behavior",
+					"Default": "__api_dump_class_not_creatable__",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Enum",
+						"Name": "UIInteractionMode"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 267,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "StarterPlayer",
+				"Secondary": "GetLoadCharacterLayeredClothing",
+				"Fields": {
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Enum",
+							"Name": "LoadCharacterLayeredClothing"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 268,
+			"Action": {
+				"Type": 1,
+				"Element": "Function",
+				"Primary": "StarterPlayer",
+				"Secondary": "SetLoadCharacterLayeredClothing",
+				"Fields": {
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "LoadCharacterLayeredClothing"
+							},
+							"Name": "mode",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 269,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "TextChatCommand",
+				"Secondary": "DeliverMessage",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Behavior",
+					"Default": "false",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 270,
+			"Action": {
+				"Type": 1,
+				"Element": "Property",
+				"Primary": "TextChatCommand",
+				"Secondary": "MatchMode",
+				"Fields": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Behavior",
+					"Default": "StartsWith",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Enum",
+						"Name": "TextChatCommandMatchMode"
+					},
+					"WriteSecurity": "None"
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 271,
+			"Action": {
+				"Type": -1,
+				"Element": "Property",
+				"Primary": "Workspace",
+				"Secondary": "ReplicateInstanceDestroySetting"
+			},
+			"Prev": {
+				"CanLoad": true,
+				"CanSave": true,
+				"Category": "Behavior",
+				"Default": "__api_dump_class_not_creatable__",
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"ReadSecurity": "None",
+				"Tags": [
+					"NotScriptable"
+				],
+				"ThreadSafety": "ReadSafe",
+				"ValueType": {
+					"Category": "Enum",
+					"Name": "ReplicateInstanceDestroySetting"
+				},
+				"WriteSecurity": "None"
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 272,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "DomainType",
+				"Secondary": "Global",
+				"Fields": {
+					"Index": 3,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 4
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 273,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "InputActionType",
+				"Secondary": "CFrame",
+				"Fields": {
+					"Index": 5,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 5
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 274,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "InternalVideoUsage",
+				"Secondary": "InterstitialAd",
+				"Fields": {
+					"Index": 4,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 4
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 275,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "Gravity",
+				"Fields": {
+					"Index": 288,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1075
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 276,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "LinearAcceleration",
+				"Fields": {
+					"Index": 287,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1070
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 277,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "PitchRate",
+				"Fields": {
+					"Index": 284,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1062
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 278,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "PitchTilt",
+				"Fields": {
+					"Index": 289,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1080
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 279,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "RollRate",
+				"Fields": {
+					"Index": 286,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1064
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 280,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "RollTilt",
+				"Fields": {
+					"Index": 290,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1081
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 281,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "RotationRate",
+				"Fields": {
+					"Index": 283,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1061
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 282,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "SpatialOrientation",
+				"Fields": {
+					"Index": 291,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1082
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 283,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "KeyCode",
+				"Secondary": "YawRate",
+				"Fields": {
+					"Index": 285,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1063
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 284,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "Bullying",
+				"Fields": {
+					"Index": 2,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 11
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 285,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "ChildExploitation"
+			},
+			"Prev": {
+				"Index": 0,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 0
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 286,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "Discrimination",
+				"Fields": {
+					"Index": 3,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 12
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 287,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "DiscriminationSlursAndHateSpeech"
+			},
+			"Prev": {
+				"Index": 4,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 4
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 288,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "HighSeverity",
+				"Fields": {
+					"Index": 1,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 10
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 289,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "IllegalAndRegulatedGoodsAndActivities"
+			},
+			"Prev": {
+				"Index": 8,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 8
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 290,
+			"Action": {
+				"Type": 0,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "Other",
+				"Fields": {
+					"Index": 6
+				}
+			},
+			"Prev": {
+				"Index": 10
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 291,
+			"Action": {
+				"Type": 0,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "Profanity",
+				"Fields": {
+					"Index": 0
+				}
+			},
+			"Prev": {
+				"Index": 9
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 292,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "RealWorldSensitiveEvents"
+			},
+			"Prev": {
+				"Index": 5,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 5
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 293,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "RomanticAndSexualContent"
+			},
+			"Prev": {
+				"Index": 7,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 7
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 294,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "RomanticOrSexual",
+				"Fields": {
+					"Index": 5,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 14
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 295,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "SuicideSelfInjuryAndHarmfulBehavior"
+			},
+			"Prev": {
+				"Index": 1,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 1
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 296,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "TerrorismAndViolentExtremism"
+			},
+			"Prev": {
+				"Index": 3,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 3
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 297,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "ThreatsBullyingAndHarassment"
+			},
+			"Prev": {
+				"Index": 2,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 2
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 298,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "Violence",
+				"Fields": {
+					"Index": 4,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 13
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 299,
+			"Action": {
+				"Type": -1,
+				"Element": "EnumItem",
+				"Primary": "ModerationResultLabel",
+				"Secondary": "ViolentContentAndGore"
+			},
+			"Prev": {
+				"Index": 6,
+				"LegacyNames": null,
+				"PreferredDescriptor": {
+					"Name": "",
+					"ThreadSafety": ""
+				},
+				"Tags": [],
+				"Value": 6
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 300,
+			"Action": {
+				"Type": 1,
+				"Element": "Enum",
+				"Primary": "TextChatCommandMatchMode",
+				"Fields": {
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 301,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "TextChatCommandMatchMode",
+				"Secondary": "Exact",
+				"Fields": {
+					"Index": 1,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 302,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "TextChatCommandMatchMode",
+				"Secondary": "StartsWith",
+				"Fields": {
+					"Index": 0,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 0
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 303,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "TextChatCommandMatchMode",
+				"Secondary": "WholeWord",
+				"Fields": {
+					"Index": 2,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 2
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 304,
+			"Action": {
+				"Type": 1,
+				"Element": "Enum",
+				"Primary": "UIInteractionMode",
+				"Fields": {
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 305,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "UIInteractionMode",
+				"Secondary": "AllowUserChoice",
+				"Fields": {
+					"Index": 0,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 0
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 306,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "UIInteractionMode",
+				"Secondary": "FocusSelection",
+				"Fields": {
+					"Index": 1,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 307,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "UIInteractionMode",
+				"Secondary": "VirtualCursor",
+				"Fields": {
+					"Index": 2,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 2
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 308,
+			"Action": {
+				"Type": 1,
+				"Element": "Enum",
+				"Primary": "WindowFullscreenMethod",
+				"Fields": {
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 309,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "WindowFullscreenMethod",
+				"Secondary": "InGameMenu",
+				"Fields": {
+					"Index": 2,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 2
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 310,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "WindowFullscreenMethod",
+				"Secondary": "KeyboardShortcut",
+				"Fields": {
+					"Index": 1,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 1
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 311,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "WindowFullscreenMethod",
+				"Secondary": "OsWindowControl",
+				"Fields": {
+					"Index": 0,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 0
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 312,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "WindowFullscreenMethod",
+				"Secondary": "Programmatic",
+				"Fields": {
+					"Index": 4,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 4
+				}
+			}
+		},
+		{
+			"Update": 1607,
+			"Index": 313,
+			"Action": {
+				"Type": 1,
+				"Element": "EnumItem",
+				"Primary": "WindowFullscreenMethod",
+				"Secondary": "TitleBar",
+				"Fields": {
+					"Index": 3,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": [],
+					"Value": 3
+				}
+			}
 		}
 	],
 	"Update": [
@@ -1353385,6 +1362702,18 @@
 			},
 			"ChangesStart": 41197,
 			"ChangesCount": 115
+		},
+		{
+			"Date": "2026-11-30T15:26:39-08:00",
+			"GUID": "version-7f4fdf0456f844a4",
+			"Version": {
+				"Gen": 0,
+				"Version": 749,
+				"Patch": 0,
+				"Commit": 7491426
+			},
+			"ChangesStart": 41312,
+			"ChangesCount": 314
 		}
 	]
 }

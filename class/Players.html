@@ -2747,7 +2747,230 @@ one <a href=/ref/class/Humanoid.html>Humanoid</a> scaling property: <code>bodyTy
 <code>proportion</code>, <code>depth</code>, <code>width</code>.</p><h4>Body Colors Sub-Table</h4><p>The <code>bodyColors</code> table has the following keys, each a number corresponding
 to a <a href=/ref/type/BrickColor.html>BrickColor</a> ID number which can be used with
 <a href=/ref/type/BrickColor.html#member-new>BrickColor.new(id)</a>: <code>leftArmColorId</code>, <code>torsoColorId</code>,
-<code>rightArmColorId</code>, <code>headColorId</code>, <code>leftLegColorId</code>, <code>rightLegColorId</code>.</p></div><div class=status-list><div class="status-box medium"><span class=header>This function yields.</span> It will block the calling thread until completion.</div></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>4</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Function data-field=Parameters><a class="history-tag changed" href=/ref/updates/2026.html#version-d0e6613dc5584cf7-76 title="Changed on 2026-06-09T10:09:39-07:00
+<code>rightArmColorId</code>, <code>headColorId</code>, <code>leftLegColorId</code>, <code>rightLegColorId</code>.</p><h4>Example Return Value</h4><p>The following is the dictionary returned for a player whose avatar uses a
+package and wears several hats:</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td class=_lntd><pre class="_chroma _light"><span class=_lnt>  1
+</span><span class=_lnt>  2
+</span><span class=_lnt>  3
+</span><span class=_lnt>  4
+</span><span class=_lnt>  5
+</span><span class=_lnt>  6
+</span><span class=_lnt>  7
+</span><span class=_lnt>  8
+</span><span class=_lnt>  9
+</span><span class=_lnt> 10
+</span><span class=_lnt> 11
+</span><span class=_lnt> 12
+</span><span class=_lnt> 13
+</span><span class=_lnt> 14
+</span><span class=_lnt> 15
+</span><span class=_lnt> 16
+</span><span class=_lnt> 17
+</span><span class=_lnt> 18
+</span><span class=_lnt> 19
+</span><span class=_lnt> 20
+</span><span class=_lnt> 21
+</span><span class=_lnt> 22
+</span><span class=_lnt> 23
+</span><span class=_lnt> 24
+</span><span class=_lnt> 25
+</span><span class=_lnt> 26
+</span><span class=_lnt> 27
+</span><span class=_lnt> 28
+</span><span class=_lnt> 29
+</span><span class=_lnt> 30
+</span><span class=_lnt> 31
+</span><span class=_lnt> 32
+</span><span class=_lnt> 33
+</span><span class=_lnt> 34
+</span><span class=_lnt> 35
+</span><span class=_lnt> 36
+</span><span class=_lnt> 37
+</span><span class=_lnt> 38
+</span><span class=_lnt> 39
+</span><span class=_lnt> 40
+</span><span class=_lnt> 41
+</span><span class=_lnt> 42
+</span><span class=_lnt> 43
+</span><span class=_lnt> 44
+</span><span class=_lnt> 45
+</span><span class=_lnt> 46
+</span><span class=_lnt> 47
+</span><span class=_lnt> 48
+</span><span class=_lnt> 49
+</span><span class=_lnt> 50
+</span><span class=_lnt> 51
+</span><span class=_lnt> 52
+</span><span class=_lnt> 53
+</span><span class=_lnt> 54
+</span><span class=_lnt> 55
+</span><span class=_lnt> 56
+</span><span class=_lnt> 57
+</span><span class=_lnt> 58
+</span><span class=_lnt> 59
+</span><span class=_lnt> 60
+</span><span class=_lnt> 61
+</span><span class=_lnt> 62
+</span><span class=_lnt> 63
+</span><span class=_lnt> 64
+</span><span class=_lnt> 65
+</span><span class=_lnt> 66
+</span><span class=_lnt> 67
+</span><span class=_lnt> 68
+</span><span class=_lnt> 69
+</span><span class=_lnt> 70
+</span><span class=_lnt> 71
+</span><span class=_lnt> 72
+</span><span class=_lnt> 73
+</span><span class=_lnt> 74
+</span><span class=_lnt> 75
+</span><span class=_lnt> 76
+</span><span class=_lnt> 77
+</span><span class=_lnt> 78
+</span><span class=_lnt> 79
+</span><span class=_lnt> 80
+</span><span class=_lnt> 81
+</span><span class=_lnt> 82
+</span><span class=_lnt> 83
+</span><span class=_lnt> 84
+</span><span class=_lnt> 85
+</span><span class=_lnt> 86
+</span><span class=_lnt> 87
+</span><span class=_lnt> 88
+</span><span class=_lnt> 89
+</span><span class=_lnt> 90
+</span><span class=_lnt> 91
+</span><span class=_lnt> 92
+</span><span class=_lnt> 93
+</span><span class=_lnt> 94
+</span><span class=_lnt> 95
+</span><span class=_lnt> 96
+</span><span class=_lnt> 97
+</span><span class=_lnt> 98
+</span><span class=_lnt> 99
+</span><span class=_lnt>100
+</span><span class=_lnt>101
+</span><span class=_lnt>102
+</span><span class=_lnt>103
+</span><span class=_lnt>104
+</span><span class=_lnt>105
+</span><span class=_lnt>106
+</span><span class=_lnt>107
+</span><span class=_lnt>108
+</span><span class=_lnt>109
+</span><span class=_lnt>110
+</span><span class=_lnt>111
+</span></pre></td><td class=_lntd><pre class="_chroma _light"><code><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>appearanceInfo</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>playerAvatarType</span> <span class=_o>=</span> <span class=_s2>&#34;R15&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>defaultPantsApplied</span> <span class=_o>=</span> <span class=_kc>false</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>defaultShirtApplied</span> <span class=_o>=</span> <span class=_kc>false</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>scales</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>bodyType</span> <span class=_o>=</span> <span class=_mi>0</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>head</span> <span class=_o>=</span> <span class=_mi>1</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>height</span> <span class=_o>=</span> <span class=_mf>1.05</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>proportion</span> <span class=_o>=</span> <span class=_mi>0</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>depth</span> <span class=_o>=</span> <span class=_mf>0.92</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>width</span> <span class=_o>=</span> <span class=_mf>0.85</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>	<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>bodyColors</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>leftArmColorId</span> <span class=_o>=</span> <span class=_mi>1030</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>torsoColorId</span> <span class=_o>=</span> <span class=_mi>1001</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>rightArmColorId</span> <span class=_o>=</span> <span class=_mi>1030</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>headColorId</span> <span class=_o>=</span> <span class=_mi>1030</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>leftLegColorId</span> <span class=_o>=</span> <span class=_mi>1001</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>rightLegColorId</span> <span class=_o>=</span> <span class=_mi>1001</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>	<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>assets</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>1031492</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Hat&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>8</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Striped Hat&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>13062491</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Face Accessory&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>42</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Vision Française &#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>16598440</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Neck Accessory&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>43</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Red Bow Tie&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>28999228</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Face&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>18</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Joyous Surprise&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>86896488</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Shirt&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>11</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Expensive Red Tuxedo Jacket&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>86896502</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Pants&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>12</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Expensive Red Tuxedo Pants&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>376530220</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Left Arm&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>29</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;ROBLOX Boy Left Arm&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>376531012</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Right Arm&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>28</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;ROBLOX Boy Right Arm&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>376531300</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Left Leg&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>30</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;ROBLOX Boy Left Leg&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>376531703</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Right Leg&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>31</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;ROBLOX Boy Right Leg&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>376532000</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>assetType</span> <span class=_o>=</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;Torso&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>				<span class=_n>id</span> <span class=_o>=</span> <span class=_mi>27</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>			<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>name</span> <span class=_o>=</span> <span class=_s2>&#34;ROBLOX Boy Torso&#34;</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>	<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl><span class=_p>}</span>
+</span></span></code></pre></td></tr></tbody></table></div></div><div class=status-list><div class="status-box medium"><span class=header>This function yields.</span> It will block the calling thread until completion.</div></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>4</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Function data-field=Parameters><a class="history-tag changed" href=/ref/updates/2026.html#version-d0e6613dc5584cf7-76 title="Changed on 2026-06-09T10:09:39-07:00
 v0.725.0.7251140
 version-d0e6613dc5584cf7">725</a>
 Change Parameters of <a class="entity-link deco" href=/ref/class/Players.html#member-GetCharacterAppearanceInfoAsync><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>GetCharacterAppearanceInfoAsync</a>

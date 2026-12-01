@@ -48,8 +48,7 @@ and can only be obtained by calling
 <a href=/ref/class/UserInputService.html#member-CreateVirtualInput>UserInputService:CreateVirtualInput()</a>.</p><p>All input methods throw a runtime error if the simulated input would interact
 with Roblox's built-in UI (<a href=/ref/class/CoreGui.html>CoreGui</a>), such as the top bar, chat window,
 or escape menu. This prevents automation tests from accidentally interfering
-with system UI that players depend on.</p><p>Targeting a specific window is in development and is not available yet. By
-default, a <a href=/ref/class/VirtualInput.html>VirtualInput</a> sends input to the main viewport. To send
+with system UI that players depend on.</p><p>By default, a <a href=/ref/class/VirtualInput.html>VirtualInput</a> sends input to the main viewport. To send
 input to a specific window instead, such as a plugin's
 <a href=/ref/class/DockWidgetPluginGui.html>DockWidgetPluginGui</a>, pass that window as the <code>target</code> of
 <a href=/ref/class/UserInputService.html#member-CreateVirtualInput>UserInputService:CreateVirtualInput()</a>. Positions are then measured

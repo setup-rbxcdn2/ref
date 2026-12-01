@@ -1731,6 +1731,19 @@
 				},
 				{
 					"Class": "AdService",
+					"Member": "GetInterstitialAdStatus",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "AdService",
 					"Member": "GetReportAdInfo",
 					"MemberType": "Function",
 					"Removed": false,
@@ -8797,6 +8810,19 @@
 				{
 					"Class": "AnimationTrack",
 					"Member": "GetDebugData",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Dictionary"
+					}
+				},
+				{
+					"Class": "AnimationTrack",
+					"Member": "GetInternalDebugData",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -17640,6 +17666,32 @@
 			"Related": [
 				{
 					"Class": "AssetQualityService",
+					"Member": "CloneAndFixUpForUpload",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Instance"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "CloneAndFixUpForUpload",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Instance"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
 					"Member": "FetchAssetQualitySummaryFromGltfAsync",
 					"MemberType": "Function",
 					"Removed": false,
@@ -17961,6 +18013,110 @@
 					"Type": {
 						"Category": "Primitive",
 						"Name": "string"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "GetBundleUploadParts",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Instance"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "GetBundleUploadParts",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "GetBundleUploadParts",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 2,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 3,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Dictionary"
 					}
 				}
 			]
@@ -18838,6 +18994,32 @@
 					"Type": {
 						"Category": "Group",
 						"Name": "Dictionary"
+					}
+				},
+				{
+					"Class": "AssetService",
+					"Member": "GetComposedDecalLayers",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Decal"
+					}
+				},
+				{
+					"Class": "AssetService",
+					"Member": "GetComposedDecalLayers",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
 					}
 				},
 				{
@@ -20040,6 +20222,19 @@
 				{
 					"Class": "Atmosphere",
 					"Member": "Offset",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Class": "Atmosphere",
+					"Member": "StartDistance",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -24951,6 +25146,19 @@
 				},
 				{
 					"Class": "AudioRecorder",
+					"Member": "Layout",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "AudioChannelLayout"
+					}
+				},
+				{
+					"Class": "AudioRecorder",
 					"Member": "TimeLength",
 					"MemberType": "Property",
 					"Removed": false,
@@ -29322,6 +29530,19 @@
 				},
 				{
 					"Class": "AvatarAbilityRules",
+					"Member": "HighFidelityMotionEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "AvatarAbilityRules",
 					"Member": "EnableStrafing",
 					"MemberType": "Property",
 					"Removed": true,
@@ -29375,6 +29596,19 @@
 				{
 					"Class": "AvatarAccessoryRules",
 					"Member": "BackAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "BackAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -29673,7 +29907,33 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "FaceAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "FrontAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "FrontAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -29699,7 +29959,33 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "HairAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "HeadAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "HeadAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -29751,6 +30037,19 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "NeckAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "ShoulderAccessoryOverride",
 					"MemberType": "Property",
 					"Removed": false,
@@ -29764,7 +30063,33 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "ShoulderAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "WaistAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "WaistAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -29856,6 +30181,19 @@
 				{
 					"Class": "AvatarAnimationRules",
 					"Member": "ClimbAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "ClimbAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -30141,7 +30479,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "FallAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "IdleAltAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "IdleAltAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -30167,7 +30531,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "IdleAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "JumpAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "JumpAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -30193,7 +30583,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "MoodAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "RunAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "RunAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -30219,6 +30635,19 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "SwimAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "SwimIdleAnimationOverride",
 					"MemberType": "Property",
 					"Removed": false,
@@ -30232,7 +30661,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "SwimIdleAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "WalkAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "WalkAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -30752,6 +31207,19 @@
 				},
 				{
 					"Class": "AvatarBodyRules",
+					"Member": "HeadOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
 					"Member": "KeepPlayerHead",
 					"MemberType": "Property",
 					"Removed": false,
@@ -30778,7 +31246,33 @@
 				},
 				{
 					"Class": "AvatarBodyRules",
+					"Member": "LeftArmOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
 					"Member": "LeftLegOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
+					"Member": "LeftLegOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -30804,7 +31298,33 @@
 				},
 				{
 					"Class": "AvatarBodyRules",
+					"Member": "RightArmOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
 					"Member": "RightLegOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
+					"Member": "RightLegOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -30831,6 +31351,19 @@
 				{
 					"Class": "AvatarBodyRules",
 					"Member": "TorsoOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
+					"Member": "TorsoOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -31168,6 +31701,19 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "ClassicPantsOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "ClassicShirtOverride",
 					"MemberType": "Property",
 					"Removed": false,
@@ -31181,7 +31727,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "ClassicShirtOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "ClassicTShirtOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "ClassicTShirtOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -31545,6 +32117,19 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "DressSkirtAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "JacketAccessoryOverride",
 					"MemberType": "Property",
 					"Removed": false,
@@ -31558,7 +32143,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "JacketAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "LeftShoeAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "LeftShoeAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -31597,7 +32208,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "PantsAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "RightShoeAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "RightShoeAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -31623,7 +32260,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "ShirtAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "ShortsAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "ShortsAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -31649,7 +32312,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "SweaterAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "TShirtAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "TShirtAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -31932,6 +32621,19 @@
 					"Type": {
 						"Category": "Primitive",
 						"Name": "string"
+					}
+				},
+				{
+					"Class": "AvatarCreationService",
+					"Member": "ClearMockSelfieInput",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
 					}
 				},
 				{
@@ -32481,6 +33183,32 @@
 					"Type": {
 						"Category": "Group",
 						"Name": "Tuple"
+					}
+				},
+				{
+					"Class": "AvatarCreationService",
+					"Member": "SetMockSelfieInput",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "EditableImage"
+					}
+				},
+				{
+					"Class": "AvatarCreationService",
+					"Member": "SetMockSelfieInput",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
 					}
 				},
 				{
@@ -60002,6 +60730,111 @@
 				}
 			]
 		},
+		"CustomFaceControls": {
+			"Name": "CustomFaceControls",
+			"Removed": false,
+			"HasRemoved": false,
+			"Subclasses": [],
+			"Superclasses": [
+				"FaceControls",
+				"Instance",
+				"Object",
+				"<<<ROOT>>>"
+			],
+			"Related": [
+				{
+					"Class": "CustomFaceControls",
+					"Member": "CustomControlNames",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "GetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "GetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "GetControlNames",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "SetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "SetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "SetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				}
+			]
+		},
 		"CustomLog": {
 			"Name": "CustomLog",
 			"Removed": false,
@@ -63249,6 +64082,17 @@
 						"Name": "bool"
 					}
 				}
+			]
+		},
+		"DataModelChangeLogService": {
+			"Name": "DataModelChangeLogService",
+			"Removed": false,
+			"HasRemoved": false,
+			"Subclasses": [],
+			"Superclasses": [
+				"Instance",
+				"Object",
+				"<<<ROOT>>>"
 			]
 		},
 		"DataModelDiff": {
@@ -68323,6 +69167,19 @@
 					"Removed": false,
 					"Field": "ReturnType",
 					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Decal"
+					}
+				},
+				{
+					"Class": "AssetService",
+					"Member": "GetComposedDecalLayers",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
 					"Index": 0,
 					"Type": {
 						"Category": "Class",
@@ -73824,6 +74681,19 @@
 					"Removed": false,
 					"Field": "ReturnType",
 					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "EditableImage"
+					}
+				},
+				{
+					"Class": "AvatarCreationService",
+					"Member": "SetMockSelfieInput",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
 					"Index": 0,
 					"Type": {
 						"Category": "Class",
@@ -81595,6 +82465,97 @@
 						"Category": "Primitive",
 						"Name": "int64"
 					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Rect"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 2,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 3,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 4,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 5,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Rect"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 6,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
 				}
 			]
 		},
@@ -82564,7 +83525,9 @@
 			"Name": "FaceControls",
 			"Removed": false,
 			"HasRemoved": false,
-			"Subclasses": [],
+			"Subclasses": [
+				"CustomFaceControls"
+			],
 			"Superclasses": [
 				"Instance",
 				"Object",
@@ -87444,7 +88407,7 @@
 					"Index": -1,
 					"Type": {
 						"Category": "Primitive",
-						"Name": "int64"
+						"Name": "string"
 					}
 				},
 				{
@@ -91581,6 +92544,19 @@
 					"Type": {
 						"Category": "Primitive",
 						"Name": "string"
+					}
+				},
+				{
+					"Class": "GlobalSettings",
+					"Member": "SetFFlagOverrides",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
 					}
 				},
 				{
@@ -110564,6 +111540,19 @@
 				},
 				{
 					"Class": "InputBinding",
+					"Member": "ReleasedThresholdStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Class": "InputBinding",
 					"Member": "ResponseCurve",
 					"MemberType": "Property",
 					"Removed": false,
@@ -110708,6 +111697,19 @@
 				{
 					"Class": "InputBinding",
 					"Member": "Fire",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "InputBinding",
+					"Member": "Recalibrate",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -112373,6 +113375,7 @@
 				"CustomEvent",
 				"CustomEventReceiver",
 				"CustomLog",
+				"DataModelChangeLogService",
 				"DataModelMesh",
 				"DataModelPatchService",
 				"DataModelSession",
@@ -112595,6 +113598,9 @@
 				"Mouse",
 				"MouseService",
 				"MultipleDocumentInterfaceInstance",
+				"NavigationGenerator",
+				"NavigationLink",
+				"NavigationModifier",
 				"NavigationPath",
 				"NavigationService",
 				"NavigationWaypoint",
@@ -112687,6 +113693,7 @@
 				"ProximityPromptService",
 				"PseudoPlayer",
 				"PublishService",
+				"QueueMessage",
 				"QueueService",
 				"RTAnimationTracker",
 				"RbxAnalyticsService",
@@ -112739,6 +113746,7 @@
 				"ScriptContext",
 				"ScriptDebugger",
 				"ScriptDebuggerService",
+				"ScriptDiagnosticsService",
 				"ScriptDocument",
 				"ScriptEditorService",
 				"ScriptInformationProvider",
@@ -113232,6 +114240,45 @@
 					"Removed": false,
 					"Field": "ReturnType",
 					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Instance"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "CloneAndFixUpForUpload",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Instance"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "CloneAndFixUpForUpload",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Class",
+						"Name": "Instance"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "GetBundleUploadParts",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
 					"Index": 0,
 					"Type": {
 						"Category": "Class",
@@ -129654,6 +130701,19 @@
 				},
 				{
 					"Class": "LodDataEntity",
+					"Member": "NormalizationScale",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector3"
+					}
+				},
+				{
+					"Class": "LodDataEntity",
 					"Member": "SlimAnimationSource",
 					"MemberType": "Property",
 					"Removed": false,
@@ -144737,6 +145797,19 @@
 				},
 				{
 					"Class": "Model",
+					"Member": "SlimNormalizationData",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "SharedString"
+					}
+				},
+				{
+					"Class": "Model",
 					"Member": "WorldPivot",
 					"MemberType": "Property",
 					"Removed": false,
@@ -146590,6 +147663,39 @@
 				}
 			]
 		},
+		"NavigationGenerator": {
+			"Name": "NavigationGenerator",
+			"Removed": false,
+			"HasRemoved": false,
+			"Subclasses": [],
+			"Superclasses": [
+				"Instance",
+				"Object",
+				"<<<ROOT>>>"
+			]
+		},
+		"NavigationLink": {
+			"Name": "NavigationLink",
+			"Removed": false,
+			"HasRemoved": false,
+			"Subclasses": [],
+			"Superclasses": [
+				"Instance",
+				"Object",
+				"<<<ROOT>>>"
+			]
+		},
+		"NavigationModifier": {
+			"Name": "NavigationModifier",
+			"Removed": false,
+			"HasRemoved": false,
+			"Subclasses": [],
+			"Superclasses": [
+				"Instance",
+				"Object",
+				"<<<ROOT>>>"
+			]
+		},
 		"NavigationPath": {
 			"Name": "NavigationPath",
 			"Removed": true,
@@ -146631,7 +147737,7 @@
 		},
 		"NavigationService": {
 			"Name": "NavigationService",
-			"Removed": true,
+			"Removed": false,
 			"HasRemoved": false,
 			"Subclasses": [],
 			"Superclasses": [
@@ -152705,6 +153811,32 @@
 				},
 				{
 					"Class": "ParticleEmitter",
+					"Member": "AlphaErosion",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "BaseWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
 					"Member": "Brightness",
 					"MemberType": "Property",
 					"Removed": false,
@@ -152727,6 +153859,123 @@
 					"Type": {
 						"Category": "DataType",
 						"Name": "ColorSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailRotation",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailSquash",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
 					}
 				},
 				{
@@ -153173,6 +154422,110 @@
 				},
 				{
 					"Class": "ParticleEmitter",
+					"Member": "WarpContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpRotation",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpSquash",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
 					"Member": "WindAffectsDrag",
 					"MemberType": "Property",
 					"Removed": false,
@@ -153316,6 +154669,32 @@
 				},
 				{
 					"Class": "ParticleEmitter2D",
+					"Member": "AlphaErosion",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "BaseWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
 					"Member": "Blend",
 					"MemberType": "Property",
 					"Removed": false,
@@ -153351,6 +154730,123 @@
 					"Type": {
 						"Category": "DataType",
 						"Name": "ColorSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailRotation",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailSquash",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
 					}
 				},
 				{
@@ -153681,6 +155177,110 @@
 				{
 					"Class": "ParticleEmitter2D",
 					"Member": "Transparency",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpRotation",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpSquash",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -162910,6 +164510,19 @@
 					"Type": {
 						"Category": "Primitive",
 						"Name": "double"
+					}
+				},
+				{
+					"Class": "Player",
+					"Member": "InitialSpawnPredicted",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "DataType",
+						"Name": "CFrame"
 					}
 				},
 				{
@@ -175852,6 +177465,71 @@
 				}
 			]
 		},
+		"QueueMessage": {
+			"Name": "QueueMessage",
+			"Removed": false,
+			"HasRemoved": false,
+			"Subclasses": [],
+			"Superclasses": [
+				"Instance",
+				"Object",
+				"<<<ROOT>>>"
+			],
+			"Related": [
+				{
+					"Class": "QueueMessage",
+					"Member": "Id",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "QueueMessage",
+					"Member": "Key",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "QueueMessage",
+					"Member": "PublishedAt",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "QueueMessage",
+					"Member": "GetValue",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Variant"
+					}
+				}
+			]
+		},
 		"QueueService": {
 			"Name": "QueueService",
 			"Removed": false,
@@ -187060,6 +188738,162 @@
 					"Type": {
 						"Category": "Group",
 						"Name": "Dictionary"
+					}
+				}
+			]
+		},
+		"ScriptDiagnosticsService": {
+			"Name": "ScriptDiagnosticsService",
+			"Removed": false,
+			"HasRemoved": false,
+			"Subclasses": [],
+			"Superclasses": [
+				"Instance",
+				"Object",
+				"<<<ROOT>>>"
+			],
+			"Related": [
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "GetActiveDocumentUri",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "GetDiagnostics",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 2,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnosticDocumentation",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnosticDocumentation",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnosticDocumentation",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "ActiveDocumentChanged",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "DiagnosticsChanged",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
 					}
 				}
 			]
@@ -198639,6 +200473,19 @@
 				},
 				{
 					"Class": "StarterGui",
+					"Member": "InteractionMode",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "UIInteractionMode"
+					}
+				},
+				{
+					"Class": "StarterGui",
 					"Member": "ProcessUserInput",
 					"MemberType": "Property",
 					"Removed": false,
@@ -199496,6 +201343,45 @@
 				{
 					"Class": "StarterPlayer",
 					"Member": "ClearDefaults",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "StarterPlayer",
+					"Member": "GetLoadCharacterLayeredClothing",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Enum",
+						"Name": "LoadCharacterLayeredClothing"
+					}
+				},
+				{
+					"Class": "StarterPlayer",
+					"Member": "SetLoadCharacterLayeredClothing",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Enum",
+						"Name": "LoadCharacterLayeredClothing"
+					}
+				},
+				{
+					"Class": "StarterPlayer",
+					"Member": "SetLoadCharacterLayeredClothing",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -225522,6 +227408,19 @@
 				},
 				{
 					"Class": "TextChatCommand",
+					"Member": "DeliverMessage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "TextChatCommand",
 					"Member": "Enabled",
 					"MemberType": "Property",
 					"Removed": false,
@@ -225531,6 +227430,19 @@
 					"Type": {
 						"Category": "Primitive",
 						"Name": "bool"
+					}
+				},
+				{
+					"Class": "TextChatCommand",
+					"Member": "MatchMode",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "TextChatCommandMatchMode"
 					}
 				},
 				{
@@ -257370,19 +259282,6 @@
 				},
 				{
 					"Class": "Workspace",
-					"Member": "ReplicateInstanceDestroySetting",
-					"MemberType": "Property",
-					"Removed": false,
-					"Field": "ValueType",
-					"Kind": "Type",
-					"Index": -1,
-					"Type": {
-						"Category": "Enum",
-						"Name": "ReplicateInstanceDestroySetting"
-					}
-				},
-				{
-					"Class": "Workspace",
 					"Member": "ReplicationFrequency",
 					"MemberType": "Property",
 					"Removed": false,
@@ -258445,6 +260344,19 @@
 					"Type": {
 						"Category": "Enum",
 						"Name": "PrimalPhysicsSolver"
+					}
+				},
+				{
+					"Class": "Workspace",
+					"Member": "ReplicateInstanceDestroySetting",
+					"MemberType": "Property",
+					"Removed": true,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "ReplicateInstanceDestroySetting"
 					}
 				},
 				{
@@ -262810,6 +264722,12 @@
 				"MemberType": "Event",
 				"Removed": false
 			},
+			"GetInterstitialAdStatus": {
+				"Class": "AdService",
+				"Name": "GetInterstitialAdStatus",
+				"MemberType": "Function",
+				"Removed": false
+			},
 			"GetReportAdInfo": {
 				"Class": "AdService",
 				"Name": "GetReportAdInfo",
@@ -265425,6 +267343,12 @@
 			"GetDebugData": {
 				"Class": "AnimationTrack",
 				"Name": "GetDebugData",
+				"MemberType": "Function",
+				"Removed": false
+			},
+			"GetInternalDebugData": {
+				"Class": "AnimationTrack",
+				"Name": "GetInternalDebugData",
 				"MemberType": "Function",
 				"Removed": false
 			},
@@ -269332,6 +271256,40 @@
 			}
 		},
 		"AssetQualityService": {
+			"CloneAndFixUpForUpload": {
+				"Class": "AssetQualityService",
+				"Name": "CloneAndFixUpForUpload",
+				"MemberType": "Function",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "AssetQualityService",
+						"Member": "CloneAndFixUpForUpload",
+						"MemberType": "Function",
+						"Removed": false,
+						"Field": "Parameters",
+						"Kind": "Parameter",
+						"Index": 0,
+						"Type": {
+							"Category": "Class",
+							"Name": "Instance"
+						}
+					},
+					{
+						"Class": "AssetQualityService",
+						"Member": "CloneAndFixUpForUpload",
+						"MemberType": "Function",
+						"Removed": false,
+						"Field": "ReturnType",
+						"Kind": "Type",
+						"Index": 0,
+						"Type": {
+							"Category": "Class",
+							"Name": "Instance"
+						}
+					}
+				]
+			},
 			"FetchAssetQualitySummaryFromGltfAsync": {
 				"Class": "AssetQualityService",
 				"Name": "FetchAssetQualitySummaryFromGltfAsync",
@@ -269394,6 +271352,33 @@
 						}
 					}
 				]
+			},
+			"GetBundleUploadParts": {
+				"Class": "AssetQualityService",
+				"Name": "GetBundleUploadParts",
+				"MemberType": "Function",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "AssetQualityService",
+						"Member": "GetBundleUploadParts",
+						"MemberType": "Function",
+						"Removed": false,
+						"Field": "Parameters",
+						"Kind": "Parameter",
+						"Index": 0,
+						"Type": {
+							"Category": "Class",
+							"Name": "Instance"
+						}
+					}
+				]
+			},
+			"ValidateForUploadAsync": {
+				"Class": "AssetQualityService",
+				"Name": "ValidateForUploadAsync",
+				"MemberType": "Function",
+				"Removed": false
 			}
 		},
 		"AssetService": {
@@ -269951,6 +271936,27 @@
 				"MemberType": "Function",
 				"Removed": true
 			},
+			"GetComposedDecalLayers": {
+				"Class": "AssetService",
+				"Name": "GetComposedDecalLayers",
+				"MemberType": "Function",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "AssetService",
+						"Member": "GetComposedDecalLayers",
+						"MemberType": "Function",
+						"Removed": false,
+						"Field": "Parameters",
+						"Kind": "Parameter",
+						"Index": 0,
+						"Type": {
+							"Category": "Class",
+							"Name": "Decal"
+						}
+					}
+				]
+			},
 			"GetCreatorAssetID": {
 				"Class": "AssetService",
 				"Name": "GetCreatorAssetID",
@@ -270442,6 +272448,12 @@
 			"Offset": {
 				"Class": "Atmosphere",
 				"Name": "Offset",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"StartDistance": {
+				"Class": "Atmosphere",
+				"Name": "StartDistance",
 				"MemberType": "Property",
 				"Removed": false
 			}
@@ -272928,6 +274940,27 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"Layout": {
+				"Class": "AudioRecorder",
+				"Name": "Layout",
+				"MemberType": "Property",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "AudioRecorder",
+						"Member": "Layout",
+						"MemberType": "Property",
+						"Removed": false,
+						"Field": "ValueType",
+						"Kind": "Type",
+						"Index": -1,
+						"Type": {
+							"Category": "Enum",
+							"Name": "AudioChannelLayout"
+						}
+					}
+				]
+			},
 			"RecordAsync": {
 				"Class": "AudioRecorder",
 				"Name": "RecordAsync",
@@ -275191,6 +277224,12 @@
 				"Name": "EnableTurning",
 				"MemberType": "Property",
 				"Removed": false
+			},
+			"HighFidelityMotionEnabled": {
+				"Class": "AvatarAbilityRules",
+				"Name": "HighFidelityMotionEnabled",
+				"MemberType": "Property",
+				"Removed": false
 			}
 		},
 		"AvatarAccessoryRules": {
@@ -275218,6 +277257,12 @@
 			"BackAccessoryOverride": {
 				"Class": "AvatarAccessoryRules",
 				"Name": "BackAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"BackAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "BackAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275368,9 +277413,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"FaceAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "FaceAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"FrontAccessoryOverride": {
 				"Class": "AvatarAccessoryRules",
 				"Name": "FrontAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"FrontAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "FrontAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275380,9 +277437,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"HairAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "HairAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"HeadAccessoryOverride": {
 				"Class": "AvatarAccessoryRules",
 				"Name": "HeadAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"HeadAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "HeadAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275419,15 +277488,33 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"NeckAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "NeckAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"ShoulderAccessoryOverride": {
 				"Class": "AvatarAccessoryRules",
 				"Name": "ShoulderAccessoryOverride",
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"ShoulderAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "ShoulderAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"WaistAccessoryOverride": {
 				"Class": "AvatarAccessoryRules",
 				"Name": "WaistAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WaistAccessoryOverrideStorage": {
+				"Class": "AvatarAccessoryRules",
+				"Name": "WaistAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275512,6 +277599,12 @@
 			"ClimbAnimationOverride": {
 				"Class": "AvatarAnimationRules",
 				"Name": "ClimbAnimationOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"ClimbAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "ClimbAnimationOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275641,9 +277734,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"FallAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "FallAnimationOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"IdleAltAnimationOverride": {
 				"Class": "AvatarAnimationRules",
 				"Name": "IdleAltAnimationOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"IdleAltAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "IdleAltAnimationOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275653,9 +277758,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"IdleAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "IdleAnimationOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"JumpAnimationOverride": {
 				"Class": "AvatarAnimationRules",
 				"Name": "JumpAnimationOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"JumpAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "JumpAnimationOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275665,9 +277782,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"MoodAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "MoodAnimationOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"RunAnimationOverride": {
 				"Class": "AvatarAnimationRules",
 				"Name": "RunAnimationOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"RunAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "RunAnimationOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -275677,15 +277806,33 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"SwimAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "SwimAnimationOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"SwimIdleAnimationOverride": {
 				"Class": "AvatarAnimationRules",
 				"Name": "SwimIdleAnimationOverride",
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"SwimIdleAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "SwimIdleAnimationOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"WalkAnimationOverride": {
 				"Class": "AvatarAnimationRules",
 				"Name": "WalkAnimationOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WalkAnimationOverrideStorage": {
+				"Class": "AvatarAnimationRules",
+				"Name": "WalkAnimationOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			}
@@ -276000,6 +278147,12 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"HeadOverrideStorage": {
+				"Class": "AvatarBodyRules",
+				"Name": "HeadOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"KeepPlayerHead": {
 				"Class": "AvatarBodyRules",
 				"Name": "KeepPlayerHead",
@@ -276012,9 +278165,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"LeftArmOverrideStorage": {
+				"Class": "AvatarBodyRules",
+				"Name": "LeftArmOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"LeftLegOverride": {
 				"Class": "AvatarBodyRules",
 				"Name": "LeftLegOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"LeftLegOverrideStorage": {
+				"Class": "AvatarBodyRules",
+				"Name": "LeftLegOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276024,9 +278189,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"RightArmOverrideStorage": {
+				"Class": "AvatarBodyRules",
+				"Name": "RightArmOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"RightLegOverride": {
 				"Class": "AvatarBodyRules",
 				"Name": "RightLegOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"RightLegOverrideStorage": {
+				"Class": "AvatarBodyRules",
+				"Name": "RightLegOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276054,6 +278231,12 @@
 			"TorsoOverride": {
 				"Class": "AvatarBodyRules",
 				"Name": "TorsoOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"TorsoOverrideStorage": {
+				"Class": "AvatarBodyRules",
+				"Name": "TorsoOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			}
@@ -276214,9 +278397,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"ClassicPantsOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "ClassicPantsOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"ClassicShirtOverride": {
 				"Class": "AvatarClothingRules",
 				"Name": "ClassicShirtOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"ClassicShirtOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "ClassicShirtOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276229,6 +278424,12 @@
 			"ClassicTShirtOverride": {
 				"Class": "AvatarClothingRules",
 				"Name": "ClassicTShirtOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"ClassicTShirtOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "ClassicTShirtOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276430,15 +278631,33 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"DressSkirtAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "DressSkirtAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"JacketAccessoryOverride": {
 				"Class": "AvatarClothingRules",
 				"Name": "JacketAccessoryOverride",
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"JacketAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "JacketAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"LeftShoeAccessoryOverride": {
 				"Class": "AvatarClothingRules",
 				"Name": "LeftShoeAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"LeftShoeAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "LeftShoeAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276460,9 +278679,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"PantsAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "PantsAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"RightShoeAccessoryOverride": {
 				"Class": "AvatarClothingRules",
 				"Name": "RightShoeAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"RightShoeAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "RightShoeAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276478,9 +278709,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"ShirtAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "ShirtAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"ShortsAccessoryOverride": {
 				"Class": "AvatarClothingRules",
 				"Name": "ShortsAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"ShortsAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "ShortsAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276490,9 +278733,21 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"SweaterAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "SweaterAccessoryOverrideStorage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"TShirtAccessoryOverride": {
 				"Class": "AvatarClothingRules",
 				"Name": "TShirtAccessoryOverride",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"TShirtAccessoryOverrideStorage": {
+				"Class": "AvatarClothingRules",
+				"Name": "TShirtAccessoryOverrideStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -276753,6 +279008,12 @@
 						}
 					}
 				]
+			},
+			"ClearMockSelfieInput": {
+				"Class": "AvatarCreationService",
+				"Name": "ClearMockSelfieInput",
+				"MemberType": "Function",
+				"Removed": false
 			},
 			"CreateAvatar2DPreviewAsync": {
 				"Class": "AvatarCreationService",
@@ -277265,6 +279526,27 @@
 				"Name": "SendAnalyticsEvent",
 				"MemberType": "Function",
 				"Removed": true
+			},
+			"SetMockSelfieInput": {
+				"Class": "AvatarCreationService",
+				"Name": "SetMockSelfieInput",
+				"MemberType": "Function",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "AvatarCreationService",
+						"Member": "SetMockSelfieInput",
+						"MemberType": "Function",
+						"Removed": false,
+						"Field": "Parameters",
+						"Kind": "Parameter",
+						"Index": 0,
+						"Type": {
+							"Category": "Class",
+							"Name": "EditableImage"
+						}
+					}
+				]
 			},
 			"UgcValidationFailure": {
 				"Class": "AvatarCreationService",
@@ -288836,6 +291118,32 @@
 				"Removed": false
 			}
 		},
+		"CustomFaceControls": {
+			"CustomControlNames": {
+				"Class": "CustomFaceControls",
+				"Name": "CustomControlNames",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"GetControl": {
+				"Class": "CustomFaceControls",
+				"Name": "GetControl",
+				"MemberType": "Function",
+				"Removed": false
+			},
+			"GetControlNames": {
+				"Class": "CustomFaceControls",
+				"Name": "GetControlNames",
+				"MemberType": "Function",
+				"Removed": false
+			},
+			"SetControl": {
+				"Class": "CustomFaceControls",
+				"Name": "SetControl",
+				"MemberType": "Function",
+				"Removed": false
+			}
+		},
 		"CustomLog": {
 			"Close": {
 				"Class": "CustomLog",
@@ -297167,6 +299475,12 @@
 			"PlaybackStatusUpdated": {
 				"Class": "ExperienceStateRecordingService",
 				"Name": "PlaybackStatusUpdated",
+				"MemberType": "Event",
+				"Removed": false
+			},
+			"ScreenContextReplaying": {
+				"Class": "ExperienceStateRecordingService",
+				"Name": "ScreenContextReplaying",
 				"MemberType": "Event",
 				"Removed": false
 			},
@@ -311520,9 +313834,21 @@
 					}
 				]
 			},
+			"Recalibrate": {
+				"Class": "InputBinding",
+				"Name": "Recalibrate",
+				"MemberType": "Function",
+				"Removed": false
+			},
 			"ReleasedThreshold": {
 				"Class": "InputBinding",
 				"Name": "ReleasedThreshold",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"ReleasedThresholdStorage": {
+				"Class": "InputBinding",
+				"Name": "ReleasedThresholdStorage",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -315594,6 +317920,12 @@
 			"IsSlimEnabled": {
 				"Class": "LodDataEntity",
 				"Name": "IsSlimEnabled",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"NormalizationScale": {
+				"Class": "LodDataEntity",
+				"Name": "NormalizationScale",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -321990,6 +324322,12 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"SlimNormalizationData": {
+				"Class": "Model",
+				"Name": "SlimNormalizationData",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"TranslateBy": {
 				"Class": "Model",
 				"Name": "TranslateBy",
@@ -325251,6 +327589,18 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"AlphaErosion": {
+				"Class": "ParticleEmitter",
+				"Name": "AlphaErosion",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"BaseWarpStrength": {
+				"Class": "ParticleEmitter",
+				"Name": "BaseWarpStrength",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"Brightness": {
 				"Class": "ParticleEmitter",
 				"Name": "Brightness",
@@ -325266,6 +327616,60 @@
 			"Color": {
 				"Class": "ParticleEmitter",
 				"Name": "Color",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailContent": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailContent",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailEnabled": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailEnabled",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailRotSpeed": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailRotSpeed",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailRotation": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailRotation",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailScrollSpeedX": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailScrollSpeedX",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailScrollSpeedY": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailScrollSpeedY",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailSize": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailSize",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailSquash": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailSquash",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailWarpStrength": {
+				"Class": "ParticleEmitter",
+				"Name": "DetailWarpStrength",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -325623,6 +328027,54 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"WarpContent": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpContent",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpEnabled": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpEnabled",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpRotSpeed": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpRotSpeed",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpRotation": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpRotation",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpScrollSpeedX": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpScrollSpeedX",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpScrollSpeedY": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpScrollSpeedY",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpSize": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpSize",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpSquash": {
+				"Class": "ParticleEmitter",
+				"Name": "WarpSquash",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"WindAffectsDrag": {
 				"Class": "ParticleEmitter",
 				"Name": "WindAffectsDrag",
@@ -325640,6 +328092,18 @@
 			"Acceleration": {
 				"Class": "ParticleEmitter2D",
 				"Name": "Acceleration",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"AlphaErosion": {
+				"Class": "ParticleEmitter2D",
+				"Name": "AlphaErosion",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"BaseWarpStrength": {
+				"Class": "ParticleEmitter2D",
+				"Name": "BaseWarpStrength",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -325664,6 +328128,60 @@
 			"Color": {
 				"Class": "ParticleEmitter2D",
 				"Name": "Color",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailContent": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailContent",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailEnabled": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailEnabled",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailRotSpeed": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailRotSpeed",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailRotation": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailRotation",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailScrollSpeedX": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailScrollSpeedX",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailScrollSpeedY": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailScrollSpeedY",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailSize": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailSize",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailSquash": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailSquash",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"DetailWarpStrength": {
+				"Class": "ParticleEmitter2D",
+				"Name": "DetailWarpStrength",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -325895,6 +328413,54 @@
 			"Transparency": {
 				"Class": "ParticleEmitter2D",
 				"Name": "Transparency",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpContent": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpContent",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpEnabled": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpEnabled",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpRotSpeed": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpRotSpeed",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpRotation": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpRotation",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpScrollSpeedX": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpScrollSpeedX",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpScrollSpeedY": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpScrollSpeedY",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpSize": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpSize",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"WarpSquash": {
+				"Class": "ParticleEmitter2D",
+				"Name": "WarpSquash",
 				"MemberType": "Property",
 				"Removed": false
 			},
@@ -328647,6 +331213,12 @@
 				"MemberType": "Event",
 				"Removed": false
 			},
+			"InitialSpawnPredicted": {
+				"Class": "Player",
+				"Name": "InitialSpawnPredicted",
+				"MemberType": "Event",
+				"Removed": false
+			},
 			"InputLatency": {
 				"Class": "Player",
 				"Name": "InputLatency",
@@ -328733,6 +331305,12 @@
 						}
 					}
 				]
+			},
+			"JoinAdFinished": {
+				"Class": "Player",
+				"Name": "JoinAdFinished",
+				"MemberType": "Event",
+				"Removed": false
 			},
 			"JumpCharacter": {
 				"Class": "Player",
@@ -335502,6 +338080,32 @@
 				"Removed": false
 			}
 		},
+		"QueueMessage": {
+			"GetValue": {
+				"Class": "QueueMessage",
+				"Name": "GetValue",
+				"MemberType": "Function",
+				"Removed": false
+			},
+			"Id": {
+				"Class": "QueueMessage",
+				"Name": "Id",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"Key": {
+				"Class": "QueueMessage",
+				"Name": "Key",
+				"MemberType": "Property",
+				"Removed": false
+			},
+			"PublishedAt": {
+				"Class": "QueueMessage",
+				"Name": "PublishedAt",
+				"MemberType": "Property",
+				"Removed": false
+			}
+		},
 		"QueueService": {
 			"GetStandardQueue": {
 				"Class": "QueueService",
@@ -340132,6 +342736,44 @@
 						}
 					}
 				]
+			}
+		},
+		"ScriptDiagnosticsService": {
+			"ActiveDocumentChanged": {
+				"Class": "ScriptDiagnosticsService",
+				"Name": "ActiveDocumentChanged",
+				"MemberType": "Event",
+				"Removed": false
+			},
+			"DiagnosticsChanged": {
+				"Class": "ScriptDiagnosticsService",
+				"Name": "DiagnosticsChanged",
+				"MemberType": "Event",
+				"Removed": false
+			},
+			"GetActiveDocumentUri": {
+				"Class": "ScriptDiagnosticsService",
+				"Name": "GetActiveDocumentUri",
+				"MemberType": "Function",
+				"Removed": false
+			},
+			"GetDiagnostics": {
+				"Class": "ScriptDiagnosticsService",
+				"Name": "GetDiagnostics",
+				"MemberType": "Function",
+				"Removed": false
+			},
+			"OpenDiagnostic": {
+				"Class": "ScriptDiagnosticsService",
+				"Name": "OpenDiagnostic",
+				"MemberType": "Function",
+				"Removed": false
+			},
+			"OpenDiagnosticDocumentation": {
+				"Class": "ScriptDiagnosticsService",
+				"Name": "OpenDiagnosticDocumentation",
+				"MemberType": "Function",
+				"Removed": false
 			}
 		},
 		"ScriptDocument": {
@@ -345678,6 +348320,27 @@
 				"MemberType": "Property",
 				"Removed": true
 			},
+			"InteractionMode": {
+				"Class": "StarterGui",
+				"Name": "InteractionMode",
+				"MemberType": "Property",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "StarterGui",
+						"Member": "InteractionMode",
+						"MemberType": "Property",
+						"Removed": false,
+						"Field": "ValueType",
+						"Kind": "Type",
+						"Index": -1,
+						"Type": {
+							"Category": "Enum",
+							"Name": "UIInteractionMode"
+						}
+					}
+				]
+			},
 			"PlayerListGuiEnabled": {
 				"Class": "StarterGui",
 				"Name": "PlayerListGuiEnabled",
@@ -346394,6 +349057,27 @@
 				"MemberType": "Property",
 				"Removed": true
 			},
+			"GetLoadCharacterLayeredClothing": {
+				"Class": "StarterPlayer",
+				"Name": "GetLoadCharacterLayeredClothing",
+				"MemberType": "Function",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "StarterPlayer",
+						"Member": "GetLoadCharacterLayeredClothing",
+						"MemberType": "Function",
+						"Removed": false,
+						"Field": "ReturnType",
+						"Kind": "Type",
+						"Index": 0,
+						"Type": {
+							"Category": "Enum",
+							"Name": "LoadCharacterLayeredClothing"
+						}
+					}
+				]
+			},
 			"HealthDisplayDistance": {
 				"Class": "StarterPlayer",
 				"Name": "HealthDisplayDistance",
@@ -346567,6 +349251,27 @@
 						"Type": {
 							"Category": "Enum",
 							"Name": "ScreenOrientation"
+						}
+					}
+				]
+			},
+			"SetLoadCharacterLayeredClothing": {
+				"Class": "StarterPlayer",
+				"Name": "SetLoadCharacterLayeredClothing",
+				"MemberType": "Function",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "StarterPlayer",
+						"Member": "SetLoadCharacterLayeredClothing",
+						"MemberType": "Function",
+						"Removed": false,
+						"Field": "Parameters",
+						"Kind": "Parameter",
+						"Index": 0,
+						"Type": {
+							"Category": "Enum",
+							"Name": "LoadCharacterLayeredClothing"
 						}
 					}
 				]
@@ -357376,11 +360081,38 @@
 				"MemberType": "Property",
 				"Removed": false
 			},
+			"DeliverMessage": {
+				"Class": "TextChatCommand",
+				"Name": "DeliverMessage",
+				"MemberType": "Property",
+				"Removed": false
+			},
 			"Enabled": {
 				"Class": "TextChatCommand",
 				"Name": "Enabled",
 				"MemberType": "Property",
 				"Removed": false
+			},
+			"MatchMode": {
+				"Class": "TextChatCommand",
+				"Name": "MatchMode",
+				"MemberType": "Property",
+				"Removed": false,
+				"Related": [
+					{
+						"Class": "TextChatCommand",
+						"Member": "MatchMode",
+						"MemberType": "Property",
+						"Removed": false,
+						"Field": "ValueType",
+						"Kind": "Type",
+						"Index": -1,
+						"Type": {
+							"Category": "Enum",
+							"Name": "TextChatCommandMatchMode"
+						}
+					}
+				]
 			},
 			"PrimaryAlias": {
 				"Class": "TextChatCommand",
@@ -372423,13 +375155,13 @@
 				"Class": "Workspace",
 				"Name": "ReplicateInstanceDestroySetting",
 				"MemberType": "Property",
-				"Removed": false,
+				"Removed": true,
 				"Related": [
 					{
 						"Class": "Workspace",
 						"Member": "ReplicateInstanceDestroySetting",
 						"MemberType": "Property",
-						"Removed": false,
+						"Removed": true,
 						"Field": "ValueType",
 						"Kind": "Type",
 						"Index": -1,
@@ -377087,6 +379819,19 @@
 				},
 				{
 					"Class": "AudioChannelSplitter",
+					"Member": "Layout",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "AudioChannelLayout"
+					}
+				},
+				{
+					"Class": "AudioRecorder",
 					"Member": "Layout",
 					"MemberType": "Property",
 					"Removed": false,
@@ -383252,7 +385997,8 @@
 				"GROUP",
 				"Group",
 				"OAUTH",
-				"OAuth"
+				"OAuth",
+				"Global"
 			],
 			"ItemsByIndex": [
 				"EXPERIENCE",
@@ -383260,7 +386006,8 @@
 				"GROUP",
 				"Group",
 				"OAUTH",
-				"OAuth"
+				"OAuth",
+				"Global"
 			]
 		},
 		"DominantAxis": {
@@ -388433,7 +391180,8 @@
 				"Float",
 				"Direction2D",
 				"Direction3D",
-				"ViewportPosition"
+				"ViewportPosition",
+				"CFrame"
 			],
 			"ItemsByIndex": [
 				"Bool",
@@ -388441,7 +391189,8 @@
 				"Float",
 				"Direction2D",
 				"Direction3D",
-				"ViewportPosition"
+				"ViewportPosition",
+				"CFrame"
 			],
 			"Related": [
 				{
@@ -388740,13 +391489,15 @@
 				"Default",
 				"WatchPage",
 				"HomeCarousel",
-				"FeatureTileAd"
+				"FeatureTileAd",
+				"InterstitialAd"
 			],
 			"ItemsByIndex": [
 				"Default",
 				"WatchPage",
 				"HomeCarousel",
-				"FeatureTileAd"
+				"FeatureTileAd",
+				"InterstitialAd"
 			],
 			"Related": [
 				{
@@ -389257,7 +392008,16 @@
 				"ButtonUp",
 				"ButtonDown",
 				"ButtonLeft",
-				"ButtonRight"
+				"ButtonRight",
+				"RotationRate",
+				"PitchRate",
+				"YawRate",
+				"RollRate",
+				"LinearAcceleration",
+				"Gravity",
+				"PitchTilt",
+				"RollTilt",
+				"SpatialOrientation"
 			],
 			"ItemsByIndex": [
 				"None",
@@ -389544,7 +392304,16 @@
 				"ButtonUp",
 				"ButtonDown",
 				"ButtonLeft",
-				"ButtonRight"
+				"ButtonRight",
+				"RotationRate",
+				"PitchRate",
+				"YawRate",
+				"RollRate",
+				"LinearAcceleration",
+				"Gravity",
+				"PitchTilt",
+				"RollTilt",
+				"SpatialOrientation"
 			],
 			"Related": [
 				{
@@ -390634,6 +393403,32 @@
 					"Field": "ValueType",
 					"Kind": "Type",
 					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "LoadCharacterLayeredClothing"
+					}
+				},
+				{
+					"Class": "StarterPlayer",
+					"Member": "GetLoadCharacterLayeredClothing",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Enum",
+						"Name": "LoadCharacterLayeredClothing"
+					}
+				},
+				{
+					"Class": "StarterPlayer",
+					"Member": "SetLoadCharacterLayeredClothing",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
 					"Type": {
 						"Category": "Enum",
 						"Name": "LoadCharacterLayeredClothing"
@@ -392414,20 +395209,30 @@
 				"RomanticAndSexualContent",
 				"IllegalAndRegulatedGoodsAndActivities",
 				"Profanity",
+				"HighSeverity",
+				"Bullying",
+				"Discrimination",
+				"Violence",
+				"RomanticOrSexual",
 				"Other"
 			],
 			"ItemsByIndex": [
 				"ChildExploitation",
+				"Profanity",
+				"HighSeverity",
 				"SuicideSelfInjuryAndHarmfulBehavior",
+				"Bullying",
 				"ThreatsBullyingAndHarassment",
+				"Discrimination",
 				"TerrorismAndViolentExtremism",
 				"DiscriminationSlursAndHateSpeech",
+				"Violence",
 				"RealWorldSensitiveEvents",
+				"RomanticOrSexual",
+				"Other",
 				"ViolentContentAndGore",
 				"RomanticAndSexualContent",
-				"IllegalAndRegulatedGoodsAndActivities",
-				"Profanity",
-				"Other"
+				"IllegalAndRegulatedGoodsAndActivities"
 			]
 		},
 		"ModerationStatus": {
@@ -396736,7 +399541,7 @@
 					"Class": "Workspace",
 					"Member": "ReplicateInstanceDestroySetting",
 					"MemberType": "Property",
-					"Removed": false,
+					"Removed": true,
 					"Field": "ValueType",
 					"Kind": "Type",
 					"Index": -1,
@@ -402648,6 +405453,35 @@
 				}
 			]
 		},
+		"TextChatCommandMatchMode": {
+			"Name": "TextChatCommandMatchMode",
+			"Removed": false,
+			"ItemsByValue": [
+				"StartsWith",
+				"Exact",
+				"WholeWord"
+			],
+			"ItemsByIndex": [
+				"StartsWith",
+				"Exact",
+				"WholeWord"
+			],
+			"Related": [
+				{
+					"Class": "TextChatCommand",
+					"Member": "MatchMode",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "TextChatCommandMatchMode"
+					}
+				}
+			]
+		},
 		"TextChatMessageStatus": {
 			"Name": "TextChatMessageStatus",
 			"Removed": false,
@@ -404287,6 +407121,35 @@
 					"Type": {
 						"Category": "Enum",
 						"Name": "UIFlexMode"
+					}
+				}
+			]
+		},
+		"UIInteractionMode": {
+			"Name": "UIInteractionMode",
+			"Removed": false,
+			"ItemsByValue": [
+				"AllowUserChoice",
+				"FocusSelection",
+				"VirtualCursor"
+			],
+			"ItemsByIndex": [
+				"AllowUserChoice",
+				"FocusSelection",
+				"VirtualCursor"
+			],
+			"Related": [
+				{
+					"Class": "StarterGui",
+					"Member": "InteractionMode",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Enum",
+						"Name": "UIInteractionMode"
 					}
 				}
 			]
@@ -406656,6 +409519,24 @@
 						"Name": "WindSoundProfile"
 					}
 				}
+			]
+		},
+		"WindowFullscreenMethod": {
+			"Name": "WindowFullscreenMethod",
+			"Removed": false,
+			"ItemsByValue": [
+				"OsWindowControl",
+				"KeyboardShortcut",
+				"InGameMenu",
+				"TitleBar",
+				"Programmatic"
+			],
+			"ItemsByIndex": [
+				"OsWindowControl",
+				"KeyboardShortcut",
+				"InGameMenu",
+				"TitleBar",
+				"Programmatic"
 			]
 		},
 		"WindowState": {
@@ -413521,6 +416402,11 @@
 				"Name": "GROUP",
 				"Removed": true
 			},
+			"Global": {
+				"Enum": "DomainType",
+				"Name": "Global",
+				"Removed": false
+			},
 			"Group": {
 				"Enum": "DomainType",
 				"Name": "Group",
@@ -416957,6 +419843,11 @@
 				"Name": "Bool",
 				"Removed": false
 			},
+			"CFrame": {
+				"Enum": "InputActionType",
+				"Name": "CFrame",
+				"Removed": false
+			},
 			"Direction1D": {
 				"Enum": "InputActionType",
 				"Name": "Direction1D",
@@ -417144,6 +420035,11 @@
 			"HomeCarousel": {
 				"Enum": "InternalVideoUsage",
 				"Name": "HomeCarousel",
+				"Removed": false
+			},
+			"InterstitialAd": {
+				"Enum": "InternalVideoUsage",
+				"Name": "InterstitialAd",
 				"Removed": false
 			},
 			"WatchPage": {
@@ -417627,6 +420523,11 @@
 				"Name": "G",
 				"Removed": false
 			},
+			"Gravity": {
+				"Enum": "KeyCode",
+				"Name": "Gravity",
+				"Removed": false
+			},
 			"GreaterThan": {
 				"Enum": "KeyCode",
 				"Name": "GreaterThan",
@@ -417812,6 +420713,11 @@
 				"Name": "LessThan",
 				"Removed": false
 			},
+			"LinearAcceleration": {
+				"Enum": "KeyCode",
+				"Name": "LinearAcceleration",
+				"Removed": false
+			},
 			"M": {
 				"Enum": "KeyCode",
 				"Name": "M",
@@ -417947,6 +420853,16 @@
 				"Name": "Pipe",
 				"Removed": false
 			},
+			"PitchRate": {
+				"Enum": "KeyCode",
+				"Name": "PitchRate",
+				"Removed": false
+			},
+			"PitchTilt": {
+				"Enum": "KeyCode",
+				"Name": "PitchTilt",
+				"Removed": false
+			},
 			"Plus": {
 				"Enum": "KeyCode",
 				"Name": "Plus",
@@ -418037,6 +420953,21 @@
 				"Name": "RightSuper",
 				"Removed": false
 			},
+			"RollRate": {
+				"Enum": "KeyCode",
+				"Name": "RollRate",
+				"Removed": false
+			},
+			"RollTilt": {
+				"Enum": "KeyCode",
+				"Name": "RollTilt",
+				"Removed": false
+			},
+			"RotationRate": {
+				"Enum": "KeyCode",
+				"Name": "RotationRate",
+				"Removed": false
+			},
 			"S": {
 				"Enum": "KeyCode",
 				"Name": "S",
@@ -418070,6 +421001,11 @@
 			"Space": {
 				"Enum": "KeyCode",
 				"Name": "Space",
+				"Removed": false
+			},
+			"SpatialOrientation": {
+				"Enum": "KeyCode",
+				"Name": "SpatialOrientation",
 				"Removed": false
 			},
 			"SysReq": {
@@ -418705,6 +421641,11 @@
 			"Y": {
 				"Enum": "KeyCode",
 				"Name": "Y",
+				"Removed": false
+			},
+			"YawRate": {
+				"Enum": "KeyCode",
+				"Name": "YawRate",
 				"Removed": false
 			},
 			"Z": {
@@ -420205,20 +423146,35 @@
 			}
 		},
 		"ModerationResultLabel": {
+			"Bullying": {
+				"Enum": "ModerationResultLabel",
+				"Name": "Bullying",
+				"Removed": false
+			},
 			"ChildExploitation": {
 				"Enum": "ModerationResultLabel",
 				"Name": "ChildExploitation",
+				"Removed": true
+			},
+			"Discrimination": {
+				"Enum": "ModerationResultLabel",
+				"Name": "Discrimination",
 				"Removed": false
 			},
 			"DiscriminationSlursAndHateSpeech": {
 				"Enum": "ModerationResultLabel",
 				"Name": "DiscriminationSlursAndHateSpeech",
+				"Removed": true
+			},
+			"HighSeverity": {
+				"Enum": "ModerationResultLabel",
+				"Name": "HighSeverity",
 				"Removed": false
 			},
 			"IllegalAndRegulatedGoodsAndActivities": {
 				"Enum": "ModerationResultLabel",
 				"Name": "IllegalAndRegulatedGoodsAndActivities",
-				"Removed": false
+				"Removed": true
 			},
 			"Other": {
 				"Enum": "ModerationResultLabel",
@@ -420233,32 +423189,42 @@
 			"RealWorldSensitiveEvents": {
 				"Enum": "ModerationResultLabel",
 				"Name": "RealWorldSensitiveEvents",
-				"Removed": false
+				"Removed": true
 			},
 			"RomanticAndSexualContent": {
 				"Enum": "ModerationResultLabel",
 				"Name": "RomanticAndSexualContent",
+				"Removed": true
+			},
+			"RomanticOrSexual": {
+				"Enum": "ModerationResultLabel",
+				"Name": "RomanticOrSexual",
 				"Removed": false
 			},
 			"SuicideSelfInjuryAndHarmfulBehavior": {
 				"Enum": "ModerationResultLabel",
 				"Name": "SuicideSelfInjuryAndHarmfulBehavior",
-				"Removed": false
+				"Removed": true
 			},
 			"TerrorismAndViolentExtremism": {
 				"Enum": "ModerationResultLabel",
 				"Name": "TerrorismAndViolentExtremism",
-				"Removed": false
+				"Removed": true
 			},
 			"ThreatsBullyingAndHarassment": {
 				"Enum": "ModerationResultLabel",
 				"Name": "ThreatsBullyingAndHarassment",
+				"Removed": true
+			},
+			"Violence": {
+				"Enum": "ModerationResultLabel",
+				"Name": "Violence",
 				"Removed": false
 			},
 			"ViolentContentAndGore": {
 				"Enum": "ModerationResultLabel",
 				"Name": "ViolentContentAndGore",
-				"Removed": false
+				"Removed": true
 			}
 		},
 		"ModerationStatus": {
@@ -427362,6 +430328,23 @@
 				"Removed": false
 			}
 		},
+		"TextChatCommandMatchMode": {
+			"Exact": {
+				"Enum": "TextChatCommandMatchMode",
+				"Name": "Exact",
+				"Removed": false
+			},
+			"StartsWith": {
+				"Enum": "TextChatCommandMatchMode",
+				"Name": "StartsWith",
+				"Removed": false
+			},
+			"WholeWord": {
+				"Enum": "TextChatCommandMatchMode",
+				"Name": "WholeWord",
+				"Removed": false
+			}
+		},
 		"TextChatMessageStatus": {
 			"Floodchecked": {
 				"Enum": "TextChatMessageStatus",
@@ -428286,6 +431269,23 @@
 			"Shrink": {
 				"Enum": "UIFlexMode",
 				"Name": "Shrink",
+				"Removed": false
+			}
+		},
+		"UIInteractionMode": {
+			"AllowUserChoice": {
+				"Enum": "UIInteractionMode",
+				"Name": "AllowUserChoice",
+				"Removed": false
+			},
+			"FocusSelection": {
+				"Enum": "UIInteractionMode",
+				"Name": "FocusSelection",
+				"Removed": false
+			},
+			"VirtualCursor": {
+				"Enum": "UIInteractionMode",
+				"Name": "VirtualCursor",
 				"Removed": false
 			}
 		},
@@ -429602,6 +432602,33 @@
 				"Removed": false
 			}
 		},
+		"WindowFullscreenMethod": {
+			"InGameMenu": {
+				"Enum": "WindowFullscreenMethod",
+				"Name": "InGameMenu",
+				"Removed": false
+			},
+			"KeyboardShortcut": {
+				"Enum": "WindowFullscreenMethod",
+				"Name": "KeyboardShortcut",
+				"Removed": false
+			},
+			"OsWindowControl": {
+				"Enum": "WindowFullscreenMethod",
+				"Name": "OsWindowControl",
+				"Removed": false
+			},
+			"Programmatic": {
+				"Enum": "WindowFullscreenMethod",
+				"Name": "Programmatic",
+				"Removed": false
+			},
+			"TitleBar": {
+				"Enum": "WindowFullscreenMethod",
+				"Name": "TitleBar",
+				"Removed": false
+			}
+		},
 		"WindowState": {
 			"Maximized": {
 				"Enum": "WindowState",
@@ -430899,6 +433926,45 @@
 					}
 				},
 				{
+					"Class": "AssetQualityService",
+					"Member": "GetBundleUploadParts",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
 					"Class": "AssetService",
 					"Member": "CachePartOperationsAsync",
 					"MemberType": "Function",
@@ -430966,6 +434032,19 @@
 				{
 					"Class": "AssetService",
 					"Member": "GetAudioMetadataAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "AssetService",
+					"Member": "GetComposedDecalLayers",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -432478,6 +435557,19 @@
 					"Removed": false,
 					"Field": "Parameters",
 					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "GetControlNames",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
 					"Index": 0,
 					"Type": {
 						"Category": "Group",
@@ -435621,6 +438713,32 @@
 				{
 					"Class": "ScriptDebuggerService",
 					"Member": "Resumed",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "GetDiagnostics",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Array"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "DiagnosticsChanged",
 					"MemberType": "Event",
 					"Removed": false,
 					"Field": "Parameters",
@@ -441173,6 +444291,19 @@
 					}
 				},
 				{
+					"Class": "Player",
+					"Member": "InitialSpawnPredicted",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "DataType",
+						"Name": "CFrame"
+					}
+				},
+				{
 					"Class": "PlayerViewService",
 					"Member": "GetDeviceCameraCFrame",
 					"MemberType": "Function",
@@ -446445,7 +449576,46 @@
 				},
 				{
 					"Class": "ParticleEmitter",
+					"Member": "DetailContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
 					"Member": "TextureContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailContent",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -446459,6 +449629,19 @@
 				{
 					"Class": "ParticleEmitter2D",
 					"Member": "TextureContent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Content"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpContent",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -449808,6 +452991,19 @@
 				},
 				{
 					"Class": "AnimationTrack",
+					"Member": "GetInternalDebugData",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Dictionary"
+					}
+				},
+				{
+					"Class": "AnimationTrack",
 					"Member": "GetParameterDefaults",
 					"MemberType": "Function",
 					"Removed": false,
@@ -450134,6 +453330,19 @@
 				{
 					"Class": "AssetQualityService",
 					"Member": "FetchAssetQualityVisualizationDataFromUrlAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Dictionary"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -462989,6 +466198,32 @@
 				},
 				{
 					"Class": "ParticleEmitter",
+					"Member": "DetailRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailRotation",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
 					"Member": "FlipbookFramerate",
 					"MemberType": "Property",
 					"Removed": false,
@@ -463053,6 +466288,58 @@
 					}
 				},
 				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpRotation",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailRotation",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
 					"Class": "ParticleEmitter2D",
 					"Member": "FlipbookFramerate",
 					"MemberType": "Property",
@@ -463107,6 +466394,32 @@
 				{
 					"Class": "ParticleEmitter2D",
 					"Member": "Speed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpRotSpeed",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberRange"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpRotation",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -463321,6 +466634,97 @@
 				},
 				{
 					"Class": "ParticleEmitter",
+					"Member": "AlphaErosion",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "BaseWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailSquash",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "DetailWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
 					"Member": "Size",
 					"MemberType": "Property",
 					"Removed": false,
@@ -463359,6 +466763,149 @@
 					}
 				},
 				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
+					"Member": "WarpSquash",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "AlphaErosion",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "BaseWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailSquash",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailWarpStrength",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
 					"Class": "ParticleEmitter2D",
 					"Member": "Size",
 					"MemberType": "Property",
@@ -463387,6 +466934,58 @@
 				{
 					"Class": "ParticleEmitter2D",
 					"Member": "Transparency",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpScrollSpeedX",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpScrollSpeedY",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpSize",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "NumberSequence"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpSquash",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -465549,6 +469148,32 @@
 			"Removed": false,
 			"Related": [
 				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Rect"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 5,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Rect"
+					}
+				},
+				{
 					"Class": "GuiBase2d",
 					"Member": "ClippedRect",
 					"MemberType": "Property",
@@ -466648,6 +470273,19 @@
 				{
 					"Class": "Model",
 					"Member": "SlimHash",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "SharedString"
+					}
+				},
+				{
+					"Class": "Model",
+					"Member": "SlimNormalizationData",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -472845,6 +476483,19 @@
 					}
 				},
 				{
+					"Class": "QueueMessage",
+					"Member": "GetValue",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Group",
+						"Name": "Variant"
+					}
+				},
+				{
 					"Class": "ScriptDebugger",
 					"Member": "GetWatchValue",
 					"MemberType": "Function",
@@ -474629,6 +478280,58 @@
 					"Field": "Parameters",
 					"Kind": "Parameter",
 					"Index": 1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 2,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 3,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector2"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 4,
 					"Type": {
 						"Category": "DataType",
 						"Name": "Vector2"
@@ -479802,6 +483505,19 @@
 				{
 					"Class": "LodDataEntity",
 					"Member": "EntityScale",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "DataType",
+						"Name": "Vector3"
+					}
+				},
+				{
+					"Class": "LodDataEntity",
+					"Member": "NormalizationScale",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -485206,6 +488922,19 @@
 					}
 				},
 				{
+					"Class": "AvatarAbilityRules",
+					"Member": "HighFidelityMotionEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
 					"Class": "AvatarAccessoryRules",
 					"Member": "CustomBackAccessoryEnabled",
 					"MemberType": "Property",
@@ -489682,6 +493411,19 @@
 					"Member": "SetFFlagOverrides",
 					"MemberType": "Function",
 					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "GlobalSettings",
+					"Member": "SetFFlagOverrides",
+					"MemberType": "Function",
+					"Removed": false,
 					"Field": "ReturnType",
 					"Kind": "Type",
 					"Index": 0,
@@ -493839,6 +497581,19 @@
 				},
 				{
 					"Class": "ParticleEmitter",
+					"Member": "DetailEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
 					"Member": "Enabled",
 					"MemberType": "Property",
 					"Removed": false,
@@ -493891,7 +497646,33 @@
 				},
 				{
 					"Class": "ParticleEmitter",
+					"Member": "WarpEnabled",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter",
 					"Member": "WindAffectsDrag",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "DetailEnabled",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -493944,6 +497725,19 @@
 				{
 					"Class": "ParticleEmitter2D",
 					"Member": "LockedToParent",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ParticleEmitter2D",
+					"Member": "WarpEnabled",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -497303,6 +501097,19 @@
 					"Field": "ReturnType",
 					"Kind": "Type",
 					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 2,
 					"Type": {
 						"Category": "Primitive",
 						"Name": "bool"
@@ -501289,6 +505096,19 @@
 				{
 					"Class": "TextChatCommand",
 					"Member": "AutocompleteVisible",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "bool"
+					}
+				},
+				{
+					"Class": "TextChatCommand",
+					"Member": "DeliverMessage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -514889,6 +518709,19 @@
 					}
 				},
 				{
+					"Class": "Atmosphere",
+					"Member": "StartDistance",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
 					"Class": "AtmosphereSensor",
 					"Member": "AirDensity",
 					"MemberType": "Property",
@@ -517411,6 +521244,32 @@
 					}
 				},
 				{
+					"Class": "CustomFaceControls",
+					"Member": "GetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "SetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
 					"Class": "CylinderHandleAdornment",
 					"Member": "Angle",
 					"MemberType": "Property",
@@ -518277,6 +522136,19 @@
 					"Field": "Parameters",
 					"Kind": "Parameter",
 					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Class": "ExperienceStateRecordingService",
+					"Member": "ScreenContextReplaying",
+					"MemberType": "Event",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 6,
 					"Type": {
 						"Category": "Primitive",
 						"Name": "float"
@@ -520964,6 +524836,19 @@
 				{
 					"Class": "InputBinding",
 					"Member": "ReleasedThreshold",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "float"
+					}
+				},
+				{
+					"Class": "InputBinding",
+					"Member": "ReleasedThresholdStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -529681,6 +533566,32 @@
 					}
 				},
 				{
+					"Class": "AssetQualityService",
+					"Member": "GetBundleUploadParts",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 2,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
 					"Class": "AudioFocusService",
 					"Member": "AcquireFocus",
 					"MemberType": "Function",
@@ -535901,6 +539812,32 @@
 				{
 					"Class": "ScriptDebuggerService",
 					"Member": "RemoveBreakpoint",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnosticDocumentation",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "Parameters",
@@ -544715,6 +548652,19 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "BackAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "CustomBackAccessoryId",
 					"MemberType": "Property",
 					"Removed": false,
@@ -544832,7 +548782,33 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "FaceAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "FrontAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "FrontAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -544858,7 +548834,33 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "HairAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "HeadAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "HeadAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -544884,7 +548886,33 @@
 				},
 				{
 					"Class": "AvatarAccessoryRules",
+					"Member": "NeckAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
 					"Member": "ShoulderAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "ShoulderAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -544909,8 +548937,34 @@
 					}
 				},
 				{
+					"Class": "AvatarAccessoryRules",
+					"Member": "WaistAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
 					"Class": "AvatarAnimationRules",
 					"Member": "ClimbAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "ClimbAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545066,7 +549120,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "FallAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "IdleAltAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "IdleAltAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545092,7 +549172,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "IdleAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "JumpAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "JumpAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545118,7 +549224,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "MoodAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "RunAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "RunAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545144,6 +549276,19 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "SwimAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "SwimIdleAnimationOverride",
 					"MemberType": "Property",
 					"Removed": false,
@@ -545157,7 +549302,33 @@
 				},
 				{
 					"Class": "AvatarAnimationRules",
+					"Member": "SwimIdleAnimationOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
 					"Member": "WalkAnimationOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarAnimationRules",
+					"Member": "WalkAnimationOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545326,7 +549497,33 @@
 				},
 				{
 					"Class": "AvatarBodyRules",
+					"Member": "HeadOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
 					"Member": "LeftArmOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
+					"Member": "LeftArmOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545352,7 +549549,33 @@
 				},
 				{
 					"Class": "AvatarBodyRules",
+					"Member": "LeftLegOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
 					"Member": "RightArmOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
+					"Member": "RightArmOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545378,7 +549601,33 @@
 				},
 				{
 					"Class": "AvatarBodyRules",
+					"Member": "RightLegOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
 					"Member": "TorsoOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarBodyRules",
+					"Member": "TorsoOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545430,6 +549679,19 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "ClassicPantsOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "ClassicShirtOverride",
 					"MemberType": "Property",
 					"Removed": false,
@@ -545443,7 +549705,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "ClassicShirtOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "ClassicTShirtOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "ClassicTShirtOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545625,7 +549913,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "DressSkirtAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "JacketAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "JacketAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545651,7 +549965,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "LeftShoeAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "PantsAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "PantsAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545677,7 +550017,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "RightShoeAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "ShirtAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "ShirtAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -545703,6 +550069,19 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "ShortsAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "SweaterAccessoryOverride",
 					"MemberType": "Property",
 					"Removed": false,
@@ -545716,7 +550095,33 @@
 				},
 				{
 					"Class": "AvatarClothingRules",
+					"Member": "SweaterAccessoryOverrideStorage",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
 					"Member": "TShirtAccessoryOverride",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "AvatarClothingRules",
+					"Member": "TShirtAccessoryOverrideStorage",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -548578,19 +552983,6 @@
 				},
 				{
 					"Class": "FriendsCallingInstance",
-					"Member": "ConversationId",
-					"MemberType": "Property",
-					"Removed": false,
-					"Field": "ValueType",
-					"Kind": "Type",
-					"Index": -1,
-					"Type": {
-						"Category": "Primitive",
-						"Name": "int64"
-					}
-				},
-				{
-					"Class": "FriendsCallingInstance",
 					"Member": "InitiatorUserId",
 					"MemberType": "Property",
 					"Removed": false,
@@ -551354,6 +555746,19 @@
 					"Field": "Parameters",
 					"Kind": "Parameter",
 					"Index": 4,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "int64"
+					}
+				},
+				{
+					"Class": "QueueMessage",
+					"Member": "PublishedAt",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
 					"Type": {
 						"Category": "Primitive",
 						"Name": "int64"
@@ -556105,6 +560510,19 @@
 				},
 				{
 					"Class": "AvatarCreationService",
+					"Member": "ClearMockSelfieInput",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "AvatarCreationService",
 					"Member": "HandleSelfieConsentResult",
 					"MemberType": "Function",
 					"Removed": false,
@@ -556132,6 +560550,19 @@
 				{
 					"Class": "AvatarCreationService",
 					"Member": "PrepareAvatarForPreviewAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "AvatarCreationService",
+					"Member": "SetMockSelfieInput",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -558316,6 +562747,19 @@
 				{
 					"Class": "CustomEvent",
 					"Member": "SetValue",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "SetControl",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -561774,6 +566218,19 @@
 				{
 					"Class": "InputBinding",
 					"Member": "Fire",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "InputBinding",
+					"Member": "Recalibrate",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -567128,6 +571585,32 @@
 					}
 				},
 				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnosticDocumentation",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
 					"Class": "ScriptDocument",
 					"Member": "AddReadOnlyReasonsAsync",
 					"MemberType": "Function",
@@ -568274,6 +572757,19 @@
 				{
 					"Class": "StarterPlayer",
 					"Member": "ClearDefaults",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "null"
+					}
+				},
+				{
+					"Class": "StarterPlayer",
+					"Member": "SetLoadCharacterLayeredClothing",
 					"MemberType": "Function",
 					"Removed": false,
 					"Field": "ReturnType",
@@ -575105,6 +579601,19 @@
 				},
 				{
 					"Class": "AdService",
+					"Member": "GetInterstitialAdStatus",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "AdService",
 					"Member": "HandleWhyThisAdClicked",
 					"MemberType": "Function",
 					"Removed": false,
@@ -577230,6 +581739,19 @@
 					"Field": "ReturnType",
 					"Kind": "Type",
 					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "AssetQualityService",
+					"Member": "ValidateForUploadAsync",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 3,
 					"Type": {
 						"Category": "Primitive",
 						"Name": "string"
@@ -581326,6 +585848,45 @@
 					}
 				},
 				{
+					"Class": "CustomFaceControls",
+					"Member": "CustomControlNames",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "GetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "CustomFaceControls",
+					"Member": "SetControl",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
 					"Class": "CustomLog",
 					"Member": "GetLogPath",
 					"MemberType": "Function",
@@ -583099,6 +587660,19 @@
 				{
 					"Class": "FriendsCallingInstance",
 					"Member": "CallId",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "FriendsCallingInstance",
+					"Member": "ConversationId",
 					"MemberType": "Property",
 					"Removed": false,
 					"Field": "ValueType",
@@ -593687,6 +598261,32 @@
 					}
 				},
 				{
+					"Class": "QueueMessage",
+					"Member": "Id",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "QueueMessage",
+					"Member": "Key",
+					"MemberType": "Property",
+					"Removed": false,
+					"Field": "ValueType",
+					"Kind": "Type",
+					"Index": -1,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
 					"Class": "QueueService",
 					"Member": "GetStandardQueue",
 					"MemberType": "Function",
@@ -595523,6 +600123,58 @@
 					"Class": "ScriptDebuggerService",
 					"Member": "Evaluate",
 					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "GetActiveDocumentUri",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "ReturnType",
+					"Kind": "Type",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnostic",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "OpenDiagnosticDocumentation",
+					"MemberType": "Function",
+					"Removed": false,
+					"Field": "Parameters",
+					"Kind": "Parameter",
+					"Index": 0,
+					"Type": {
+						"Category": "Primitive",
+						"Name": "string"
+					}
+				},
+				{
+					"Class": "ScriptDiagnosticsService",
+					"Member": "ActiveDocumentChanged",
+					"MemberType": "Event",
 					"Removed": false,
 					"Field": "Parameters",
 					"Kind": "Parameter",
