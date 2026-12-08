@@ -8644,6 +8644,30 @@
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
+				"IsActive": {
+					"CanLoad": false,
+					"CanSave": false,
+					"Category": "Playback",
+					"Default": "false",
+					"MemberType": "Property",
+					"Name": "IsActive",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "RobloxScriptSecurity",
+					"Tags": [
+						"Hidden",
+						"ReadOnly",
+						"NotReplicated"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "RobloxScriptSecurity"
+				},
 				"IsPlaying": {
 					"CanLoad": false,
 					"CanSave": true,
@@ -23420,6 +23444,36 @@
 					],
 					"ThreadSafety": "Unsafe"
 				},
+				"ReadImageContentAsync": {
+					"MemberType": "Function",
+					"Name": "ReadImageContentAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Content"
+							},
+							"Name": "content",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "buffer"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"ReadTextContentAsync": {
 					"MemberType": "Function",
 					"Name": "ReadTextContentAsync",
@@ -24430,7 +24484,7 @@
 		"AudioAnalyzer": {
 			"Name": "AudioAnalyzer",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"GetConnectedWires": {
 					"MemberType": "Function",
@@ -24661,7 +24715,7 @@
 		"AudioChannelMixer": {
 			"Name": "AudioChannelMixer",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"GetConnectedWires": {
 					"MemberType": "Function",
@@ -24806,7 +24860,7 @@
 		"AudioChannelSplitter": {
 			"Name": "AudioChannelSplitter",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"GetConnectedWires": {
 					"MemberType": "Function",
@@ -24951,7 +25005,7 @@
 		"AudioChorus": {
 			"Name": "AudioChorus",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -25156,7 +25210,7 @@
 		"AudioCompressor": {
 			"Name": "AudioCompressor",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Attack": {
 					"CanLoad": true,
@@ -25423,7 +25477,7 @@
 		"AudioDeviceInput": {
 			"Name": "AudioDeviceInput",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"AccessList": {
 					"CanLoad": false,
@@ -25876,7 +25930,7 @@
 		"AudioDeviceOutput": {
 			"Name": "AudioDeviceOutput",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"GetConnectedWires": {
 					"MemberType": "Function",
@@ -26021,7 +26075,7 @@
 		"AudioDistortion": {
 			"Name": "AudioDistortion",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -26186,7 +26240,7 @@
 		"AudioEcho": {
 			"Name": "AudioEcho",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -26449,7 +26503,7 @@
 		"AudioEmitter": {
 			"Name": "AudioEmitter",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"AcousticSimulationEnabled": {
 					"CanLoad": true,
@@ -27003,7 +27057,7 @@
 		"AudioEqualizer": {
 			"Name": "AudioEqualizer",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -27250,7 +27304,7 @@
 		"AudioFader": {
 			"Name": "AudioFader",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -27415,7 +27469,7 @@
 		"AudioFilter": {
 			"Name": "AudioFilter",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -27690,7 +27744,7 @@
 		"AudioFlanger": {
 			"Name": "AudioFlanger",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -28128,7 +28182,7 @@
 		"AudioGate": {
 			"Name": "AudioGate",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Attack": {
 					"CanLoad": true,
@@ -28351,7 +28405,7 @@
 		"AudioLimiter": {
 			"Name": "AudioLimiter",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -28558,7 +28612,7 @@
 		"AudioListener": {
 			"Name": "AudioListener",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"AcousticSimulationEnabled": {
 					"CanLoad": true,
@@ -29132,7 +29186,7 @@
 		"AudioPitchShifter": {
 			"Name": "AudioPitchShifter",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -29317,7 +29371,7 @@
 		"AudioPlayer": {
 			"Name": "AudioPlayer",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Asset": {
 					"CanLoad": true,
@@ -29947,7 +30001,7 @@
 		"AudioRecorder": {
 			"Name": "AudioRecorder",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"CanRecordAsync": {
 					"MemberType": "Function",
@@ -30251,7 +30305,7 @@
 		"AudioReverb": {
 			"Name": "AudioReverb",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -30891,7 +30945,7 @@
 		"AudioSpeechToText": {
 			"Name": "AudioSpeechToText",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"DictationEnabled": {
 					"CanLoad": false,
@@ -31127,6 +31181,46 @@
 					},
 					"WriteSecurity": "None"
 				},
+				"TranscriptionFinished": {
+					"MemberType": "Event",
+					"Name": "TranscriptionFinished",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "status",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "text",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int"
+							},
+							"Name": "pendingCount",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"UsageType": {
 					"CanLoad": false,
 					"CanSave": false,
@@ -31253,7 +31347,7 @@
 		"AudioStreamReader": {
 			"Name": "AudioStreamReader",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"GetConnectedWires": {
 					"MemberType": "Function",
@@ -31526,7 +31620,7 @@
 		"AudioStreamWriter": {
 			"Name": "AudioStreamWriter",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"GetConnectedWires": {
 					"MemberType": "Function",
@@ -31787,7 +31881,7 @@
 		"AudioTextToSpeech": {
 			"Name": "AudioTextToSpeech",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"AutoLocalize": {
 					"CanLoad": true,
@@ -32315,7 +32409,7 @@
 		"AudioTremolo": {
 			"Name": "AudioTremolo",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Bypass": {
 					"CanLoad": true,
@@ -32580,7 +32674,7 @@
 		"AudioWindSynthesizer": {
 			"Name": "AudioWindSynthesizer",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Enabled": {
 					"CanLoad": true,
@@ -36541,6 +36635,26 @@
 					},
 					"WriteSecurity": "None"
 				},
+				"CheerEmoteOverride": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"MemberType": "Property",
+					"Name": "CheerEmoteOverride",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				},
 				"ClimbAnimationOverride": {
 					"CanLoad": false,
 					"CanSave": false,
@@ -37026,6 +37140,66 @@
 					},
 					"WriteSecurity": "RobloxScriptSecurity"
 				},
+				"Dance2EmoteOverride": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"MemberType": "Property",
+					"Name": "Dance2EmoteOverride",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				},
+				"Dance3EmoteOverride": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"MemberType": "Property",
+					"Name": "Dance3EmoteOverride",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				},
+				"DanceEmoteOverride": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"MemberType": "Property",
+					"Name": "DanceEmoteOverride",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				},
 				"FallAnimationOverride": {
 					"CanLoad": false,
 					"CanSave": false,
@@ -37206,6 +37380,26 @@
 					},
 					"WriteSecurity": "None"
 				},
+				"LaughEmoteOverride": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"MemberType": "Property",
+					"Name": "LaughEmoteOverride",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				},
 				"MoodAnimationOverride": {
 					"CanLoad": false,
 					"CanSave": false,
@@ -37244,6 +37438,26 @@
 						"Hidden",
 						"NotScriptable"
 					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				},
+				"PointEmoteOverride": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"MemberType": "Property",
+					"Name": "PointEmoteOverride",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
 					"ThreadSafety": "ReadSafe",
 					"ValueType": {
 						"Category": "Primitive",
@@ -37424,6 +37638,26 @@
 						"Hidden",
 						"NotScriptable"
 					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "int64"
+					},
+					"WriteSecurity": "None"
+				},
+				"WaveEmoteOverride": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "-1",
+					"MemberType": "Property",
+					"Name": "WaveEmoteOverride",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
 					"ThreadSafety": "ReadSafe",
 					"ValueType": {
 						"Category": "Primitive",
@@ -45491,6 +45725,26 @@
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
+				"PublishAsync": {
+					"MemberType": "Function",
+					"Name": "PublishAsync",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"RefreshPluginState": {
 					"MemberType": "Event",
 					"Name": "RefreshPluginState",
@@ -53493,6 +53747,54 @@
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
+				"ComputeDiffAsync": {
+					"MemberType": "Function",
+					"Name": "ComputeDiffAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "ancestorUrl",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "sourceUrl",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "uploadUrl",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"CreateBranchAsync": {
 					"MemberType": "Function",
 					"Name": "CreateBranchAsync",
@@ -57692,6 +57994,82 @@
 			"Superclass": "Instance",
 			"MemoryCategory": "Instances",
 			"Members": {
+				"ApplySnapshotEnvironment": {
+					"MemberType": "Function",
+					"Name": "ApplySnapshotEnvironment",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "SceneSnapshot"
+							},
+							"Name": "snapshot",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Class",
+							"Name": "Instance"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"AttachSnapshotAsync": {
+					"MemberType": "Function",
+					"Name": "AttachSnapshotAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Capture"
+							},
+							"Name": "capture",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "SceneSnapshot"
+							},
+							"Name": "snapshot",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Instances"
+							},
+							"Name": "extraRoots",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"CanCaptureVideo": {
 					"MemberType": "Function",
 					"Name": "CanCaptureVideo",
@@ -57979,6 +58357,25 @@
 							"Name": "includeNonArchivable",
 							"Optional": true,
 							"Default": "false"
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "includeEnvironment",
+							"Optional": true,
+							"Default": "false"
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Region3",
+								"Optional": true
+							},
+							"Name": "terrainRegion",
+							"Optional": true,
+							"Default": "nil"
 						}
 					],
 					"PreferredDescriptor": {
@@ -58355,6 +58752,62 @@
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
+				"GetTerrainRegionExtents": {
+					"MemberType": "Function",
+					"Name": "GetTerrainRegionExtents",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "TerrainRegion"
+							},
+							"Name": "region",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"HasSnapshot": {
+					"MemberType": "Function",
+					"Name": "HasSnapshot",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Capture"
+							},
+							"Name": "capture",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"InternalCheckPlayabilityAsync": {
 					"MemberType": "Function",
 					"Name": "InternalCheckPlayabilityAsync",
@@ -58431,6 +58884,36 @@
 					],
 					"Security": "RobloxScriptSecurity",
 					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"LoadSnapshotAsync": {
+					"MemberType": "Function",
+					"Name": "LoadSnapshotAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Capture"
+							},
+							"Name": "capture",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
 					"ThreadSafety": "Unsafe"
 				},
 				"OnCaptureAndMetadataSignatureResult": {
@@ -59283,6 +59766,34 @@
 						{
 							"Category": "Group",
 							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"RevertSnapshotEnvironment": {
+					"MemberType": "Function",
+					"Name": "RevertSnapshotEnvironment",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "handle",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
 						}
 					],
 					"Security": "RobloxScriptSecurity",
@@ -67162,6 +67673,442 @@
 			},
 			"Tags": []
 		},
+		"ComputeFunctionEditingService": {
+			"Name": "ComputeFunctionEditingService",
+			"Superclass": "Instance",
+			"MemoryCategory": "Instances",
+			"Members": null,
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"Service"
+			]
+		},
+		"ComputeFunctionService": {
+			"Name": "ComputeFunctionService",
+			"Superclass": "Instance",
+			"MemoryCategory": "Instances",
+			"Members": {
+				"ComputeFunctionAdded": {
+					"MemberType": "Event",
+					"Name": "ComputeFunctionAdded",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"ComputeFunctionChanged": {
+					"MemberType": "Event",
+					"Name": "ComputeFunctionChanged",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"ComputeFunctionRemoved": {
+					"MemberType": "Event",
+					"Name": "ComputeFunctionRemoved",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"CreateComputeFunctionAsync": {
+					"MemberType": "Function",
+					"Name": "CreateComputeFunctionAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "name",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"Exists": {
+					"MemberType": "Function",
+					"Name": "Exists",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"FileMoved": {
+					"MemberType": "Event",
+					"Name": "FileMoved",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "fromPath",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "toPath",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"FileRemoved": {
+					"MemberType": "Event",
+					"Name": "FileRemoved",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetComputeFunctions": {
+					"MemberType": "Function",
+					"Name": "GetComputeFunctions",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetPaths": {
+					"MemberType": "Function",
+					"Name": "GetPaths",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"MoveAsync": {
+					"MemberType": "Function",
+					"Name": "MoveAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "fromPath",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "toPath",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"RemoveComputeFunctionAsync": {
+					"MemberType": "Function",
+					"Name": "RemoveComputeFunctionAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"RemovePathAsync": {
+					"MemberType": "Function",
+					"Name": "RemovePathAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"RenameComputeFunctionAsync": {
+					"MemberType": "Function",
+					"Name": "RenameComputeFunctionAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "computeFunctionId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "name",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"Service",
+				"NotReplicated"
+			]
+		},
 		"ConeHandleAdornment": {
 			"Name": "ConeHandleAdornment",
 			"Superclass": "HandleAdornment",
@@ -72535,6 +73482,155 @@
 				"Service"
 			]
 		},
+		"CrossDMCommandService": {
+			"Name": "CrossDMCommandService",
+			"Superclass": "Instance",
+			"MemoryCategory": "Instances",
+			"Members": {
+				"GetActivePlaceSession": {
+					"MemberType": "Function",
+					"Name": "GetActivePlaceSession",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Variant"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"CustomLuaState"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"InstallAsync": {
+					"MemberType": "Function",
+					"Name": "InstallAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Variant"
+							},
+							"Name": "target",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "commandModule",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Tuple"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"CustomLuaState"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"PlaceSessionClosed": {
+					"MemberType": "Event",
+					"Name": "PlaceSessionClosed",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "session",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"PlaceSessionOpened": {
+					"MemberType": "Event",
+					"Name": "PlaceSessionOpened",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "session",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"Uninstall": {
+					"MemberType": "Function",
+					"Name": "Uninstall",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Variant"
+							},
+							"Name": "handle",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"CustomLuaState"
+					],
+					"ThreadSafety": "Unsafe"
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"Service",
+				"NotReplicated"
+			]
+		},
 		"CrossDMScriptChangeListener": {
 			"Name": "CrossDMScriptChangeListener",
 			"Superclass": "Instance",
@@ -73935,6 +75031,28 @@
 					"Security": "LocalUserSecurity",
 					"Tags": [],
 					"ThreadSafety": ""
+				},
+				"ClientMemoryPressureChanged": {
+					"MemberType": "Event",
+					"Name": "ClientMemoryPressureChanged",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "MemoryPressure"
+							},
+							"Name": "level",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
 				},
 				"CreatePlace": {
 					"MemberType": "Function",
@@ -77137,7 +78255,7 @@
 							"Name": "Array"
 						}
 					],
-					"Security": "RobloxScriptSecurity",
+					"Security": "None",
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
@@ -77166,7 +78284,7 @@
 							"Optional": true
 						}
 					],
-					"Security": "RobloxScriptSecurity",
+					"Security": "None",
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
@@ -77184,7 +78302,7 @@
 							"Name": "Array"
 						}
 					],
-					"Security": "RobloxScriptSecurity",
+					"Security": "None",
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
@@ -77212,7 +78330,7 @@
 							"Name": "Array"
 						}
 					],
-					"Security": "RobloxScriptSecurity",
+					"Security": "None",
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				}
@@ -97029,6 +98147,34 @@
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
+				"SetPlaybackFramesPerStep": {
+					"MemberType": "Function",
+					"Name": "SetPlaybackFramesPerStep",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int"
+							},
+							"Name": "framesPerStep",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"SetPlaybackMode": {
 					"MemberType": "Function",
 					"Name": "SetPlaybackMode",
@@ -104023,6 +105169,48 @@
 					],
 					"ThreadSafety": "Unsafe"
 				},
+				"RemoteFriendStatusBatchSignal": {
+					"MemberType": "Event",
+					"Name": "RemoteFriendStatusBatchSignal",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "userId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "otherUserIds",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "statuses",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxSecurity",
+					"Tags": [
+						"Hidden"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"RemoteFriendStatusSignal": {
 					"MemberType": "Event",
 					"Name": "RemoteFriendStatusSignal",
@@ -106339,6 +107527,123 @@
 					],
 					"ThreadSafety": "Unsafe"
 				},
+				"GetGenerationBalanceAsync": {
+					"MemberType": "Function",
+					"Name": "GetGenerationBalanceAsync",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetGenerationDetailsAsync": {
+					"MemberType": "Function",
+					"Name": "GetGenerationDetailsAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "modelIds",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "input",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetGenerationModelSchemaAsync": {
+					"MemberType": "Function",
+					"Name": "GetGenerationModelSchemaAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "modelId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetModelGenerationStatus": {
+					"MemberType": "Function",
+					"Name": "GetModelGenerationStatus",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "jobIdOrKey",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"GetVideoGenSessionAsync": {
 					"MemberType": "Function",
 					"Name": "GetVideoGenSessionAsync",
@@ -106456,6 +107761,36 @@
 					],
 					"ThreadSafety": "Unsafe"
 				},
+				"ListGenerationModelsAsync": {
+					"MemberType": "Function",
+					"Name": "ListGenerationModelsAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "query",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"LoadGeneratedMeshAsync": {
 					"MemberType": "Function",
 					"Name": "LoadGeneratedMeshAsync",
@@ -106541,6 +107876,36 @@
 						}
 					],
 					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"LoadModelGenerationResultAsync": {
+					"MemberType": "Function",
+					"Name": "LoadModelGenerationResultAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "jobIdOrKey",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Class",
+							"Name": "Instance"
+						}
+					],
+					"Security": "None",
 					"Tags": [
 						"Yields"
 					],
@@ -106653,6 +108018,36 @@
 						{
 							"Category": "Group",
 							"Name": "Tuple"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"StartModelGenerationAsync": {
+					"MemberType": "Function",
+					"Name": "StartModelGenerationAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "request",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
 						}
 					],
 					"Security": "None",
@@ -120394,7 +121789,7 @@
 							"Name": "Secret"
 						}
 					],
-					"Security": "LocalUserSecurity",
+					"Security": "None",
 					"Tags": [
 						"Yields"
 					],
@@ -133469,6 +134864,86 @@
 			},
 			"Tags": []
 		},
+		"InputDebugService": {
+			"Name": "InputDebugService",
+			"Superclass": "Instance",
+			"MemoryCategory": "Instances",
+			"Members": {
+				"GetDeviceStates": {
+					"MemberType": "Function",
+					"Name": "GetDeviceStates",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetDevices": {
+					"MemberType": "Function",
+					"Name": "GetDevices",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetDeviceMonitoringEnabled": {
+					"MemberType": "Function",
+					"Name": "SetDeviceMonitoringEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"Service",
+				"NotReplicated"
+			]
+		},
 		"InputObject": {
 			"Name": "InputObject",
 			"Superclass": "Instance",
@@ -137025,7 +138500,7 @@
 							"Optional": true
 						}
 					],
-					"Security": "RobloxScriptSecurity",
+					"Security": "None",
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				}
@@ -138888,6 +140363,26 @@
 					},
 					"WriteSecurity": "None"
 				},
+				"AmbientOcclusionIntensity": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Ambient Occlusion",
+					"Default": "1",
+					"MemberType": "Property",
+					"Name": "AmbientOcclusionIntensity",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "float"
+					},
+					"WriteSecurity": "None"
+				},
 				"Brightness": {
 					"CanLoad": true,
 					"CanSave": true,
@@ -139489,7 +140984,7 @@
 					"CanLoad": true,
 					"CanSave": true,
 					"Category": "Appearance",
-					"Default": "Future",
+					"Default": "Compatibility",
 					"MemberType": "Property",
 					"Name": "Technology",
 					"PreferredDescriptor": {
@@ -140257,6 +141752,388 @@
 				"ThreadSafety": ""
 			},
 			"Tags": []
+		},
+		"LinkedInstanceService": {
+			"Name": "LinkedInstanceService",
+			"Superclass": "Instance",
+			"MemoryCategory": "Instances",
+			"Members": {
+				"GetLinkedInstances": {
+					"MemberType": "Function",
+					"Name": "GetLinkedInstances",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Content"
+							},
+							"Name": "source",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": true,
+							"Default": "nil"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetOverrides": {
+					"MemberType": "Function",
+					"Name": "GetOverrides",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "scopeRoot",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Class",
+							"Name": "DataModelDiff"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"IsLinked": {
+					"MemberType": "Function",
+					"Name": "IsLinked",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "instance",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"OverrideStateChanged": {
+					"MemberType": "Event",
+					"Name": "OverrideStateChanged",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "scopeRoot",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "ScopedInstanceIdentity"
+							},
+							"Name": "identity",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "DataModelChangeType"
+							},
+							"Name": "changeType",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "propertyNames",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"OverridesCleared": {
+					"MemberType": "Event",
+					"Name": "OverridesCleared",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "scopeRoot",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "ScopedInstanceIdentity"
+							},
+							"Name": "identity",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"RevertAttributeOverridesAsync": {
+					"MemberType": "Function",
+					"Name": "RevertAttributeOverridesAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "scopeRoot",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "identities",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "attributeNames",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"RevertInstanceOverridesAsync": {
+					"MemberType": "Function",
+					"Name": "RevertInstanceOverridesAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "scopeRoot",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "identities",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"RevertPackageOverridesAsync": {
+					"MemberType": "Function",
+					"Name": "RevertPackageOverridesAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "packageRoots",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"RevertPropertyOverridesAsync": {
+					"MemberType": "Function",
+					"Name": "RevertPropertyOverridesAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "scopeRoot",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "identities",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Array"
+							},
+							"Name": "propertyNames",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"Unlink": {
+					"MemberType": "Function",
+					"Name": "Unlink",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "Instance"
+							},
+							"Name": "root",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"Service",
+				"NotReplicated"
+			]
 		},
 		"LinkingService": {
 			"Name": "LinkingService",
@@ -141185,6 +143062,191 @@
 					},
 					"Security": "None",
 					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"Service",
+				"NotReplicated"
+			]
+		},
+		"LoadedFile": {
+			"Name": "LoadedFile",
+			"Superclass": "Object",
+			"MemoryCategory": "Instances",
+			"Members": {
+				"CreateDataModelContentAsync": {
+					"MemberType": "Function",
+					"Name": "CreateDataModelContentAsync",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "Content"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"Destroy": {
+					"MemberType": "Function",
+					"Name": "Destroy",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetMimeType": {
+					"MemberType": "Function",
+					"Name": "GetMimeType",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetSizeBytes": {
+					"MemberType": "Function",
+					"Name": "GetSizeBytes",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"ReadBytesAsync": {
+					"MemberType": "Function",
+					"Name": "ReadBytesAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64",
+								"Optional": true
+							},
+							"Name": "start",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64",
+								"Optional": true
+							},
+							"Name": "length",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "buffer"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"NotReplicated"
+			]
+		},
+		"LoadedFileService": {
+			"Name": "LoadedFileService",
+			"Superclass": "Instance",
+			"MemoryCategory": "Instances",
+			"Members": {
+				"CompressImageAsync": {
+					"MemberType": "Function",
+					"Name": "CompressImageAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Class",
+								"Name": "LoadedFile"
+							},
+							"Name": "loadedFile",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
 					"ThreadSafety": "Unsafe"
 				}
 			},
@@ -174548,6 +176610,26 @@
 			"Superclass": "Instance",
 			"MemoryCategory": "Instances",
 			"Members": {
+				"GetFileAccessGrantsAsync": {
+					"MemberType": "Function",
+					"Name": "GetFileAccessGrantsAsync",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"GetIsThirdPartyAssetAllowed": {
 					"MemberType": "Function",
 					"Name": "GetIsThirdPartyAssetAllowed",
@@ -174628,6 +176710,57 @@
 					],
 					"Security": "RobloxScriptSecurity",
 					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"PermissionsChanged": {
+					"MemberType": "Event",
+					"Name": "PermissionsChanged",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"RemoveFileAccessGrantAsync": {
+					"MemberType": "Function",
+					"Name": "RemoveFileAccessGrantAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "pluginId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
 					"ThreadSafety": "Unsafe"
 				},
 				"SetPermissions": {
@@ -177340,6 +179473,1626 @@
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
+				"GetAnimationClipsMode": {
+					"MemberType": "Function",
+					"Name": "GetAnimationClipsMode",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Enum",
+							"Name": "AvatarSettingsAnimationClipsMode"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetAppearanceMode": {
+					"MemberType": "Function",
+					"Name": "GetAppearanceMode",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Enum",
+							"Name": "AvatarSettingsAppearanceMode"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetAvatarType": {
+					"MemberType": "Function",
+					"Name": "GetAvatarType",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Enum",
+							"Name": "GameAvatarType"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomAccessoryMode": {
+					"MemberType": "Function",
+					"Name": "GetCustomAccessoryMode",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Enum",
+							"Name": "AvatarSettingsCustomAccessoryMode"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomBackAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomBackAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomBackAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomBackAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomBodyTypeScale": {
+					"MemberType": "Function",
+					"Name": "GetCustomBodyTypeScale",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "NumberRange"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClassicPantsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomClassicPantsAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClassicPantsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomClassicPantsAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClassicShirtsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomClassicShirtsAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClassicShirtsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomClassicShirtsAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClassicTShirtsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomClassicTShirtsAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClassicTShirtsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomClassicTShirtsAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClimbAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomClimbAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClimbAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomClimbAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomClothingMode": {
+					"MemberType": "Function",
+					"Name": "GetCustomClothingMode",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Enum",
+							"Name": "AvatarSettingsCustomClothingMode"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomDressSkirtAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomDressSkirtAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomDressSkirtAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomDressSkirtAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomEyebrowEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomEyebrowEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomEyebrowId": {
+					"MemberType": "Function",
+					"Name": "GetCustomEyebrowId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomEyelashEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomEyelashEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomEyelashId": {
+					"MemberType": "Function",
+					"Name": "GetCustomEyelashId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFaceAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomFaceAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFaceAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomFaceAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFaceEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomFaceEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFaceId": {
+					"MemberType": "Function",
+					"Name": "GetCustomFaceId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFallAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomFallAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFallAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomFallAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFrontAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomFrontAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomFrontAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomFrontAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHairAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomHairAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHairAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomHairAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHeadAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomHeadAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHeadAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomHeadAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHeadEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomHeadEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHeadId": {
+					"MemberType": "Function",
+					"Name": "GetCustomHeadId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHeadScale": {
+					"MemberType": "Function",
+					"Name": "GetCustomHeadScale",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "NumberRange"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHeight": {
+					"MemberType": "Function",
+					"Name": "GetCustomHeight",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "NumberRange"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomHeightScale": {
+					"MemberType": "Function",
+					"Name": "GetCustomHeightScale",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "NumberRange"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomIdleAlt1AnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomIdleAlt1AnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomIdleAlt1AnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomIdleAlt1AnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomIdleAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomIdleAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomIdleAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomIdleAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomJacketAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomJacketAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomJacketAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomJacketAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomJumpAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomJumpAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomJumpAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomJumpAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomLeftArmEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomLeftArmEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomLeftArmId": {
+					"MemberType": "Function",
+					"Name": "GetCustomLeftArmId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomLeftLegEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomLeftLegEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomLeftLegId": {
+					"MemberType": "Function",
+					"Name": "GetCustomLeftLegId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomLeftShoesAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomLeftShoesAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomLeftShoesAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomLeftShoesAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomMoodEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomMoodEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomMoodId": {
+					"MemberType": "Function",
+					"Name": "GetCustomMoodId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomNeckAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomNeckAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomNeckAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomNeckAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomPantsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomPantsAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomPantsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomPantsAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomProportionsScale": {
+					"MemberType": "Function",
+					"Name": "GetCustomProportionsScale",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "NumberRange"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRightArmEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomRightArmEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRightArmId": {
+					"MemberType": "Function",
+					"Name": "GetCustomRightArmId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRightLegEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomRightLegEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRightLegId": {
+					"MemberType": "Function",
+					"Name": "GetCustomRightLegId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRightShoesAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomRightShoesAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRightShoesAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomRightShoesAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRunAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomRunAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomRunAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomRunAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomShirtAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomShirtAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomShirtAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomShirtAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomShortsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomShortsAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomShortsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomShortsAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomShoulderAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomShoulderAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomShoulderAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomShoulderAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomSweaterAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomSweaterAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomSweaterAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomSweaterAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomSwimAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomSwimAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomSwimAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomSwimAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomSwimIdleAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomSwimIdleAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomSwimIdleAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomSwimIdleAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomTShirtAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomTShirtAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomTShirtAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomTShirtAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomTorsoEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomTorsoEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomTorsoId": {
+					"MemberType": "Function",
+					"Name": "GetCustomTorsoId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomWaistAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomWaistAccessoryEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomWaistAccessoryId": {
+					"MemberType": "Function",
+					"Name": "GetCustomWaistAccessoryId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomWalkAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "GetCustomWalkAnimationEnabled",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomWalkAnimationId": {
+					"MemberType": "Function",
+					"Name": "GetCustomWalkAnimationId",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "int64"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetCustomWidthScale": {
+					"MemberType": "Function",
+					"Name": "GetCustomWidthScale",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "NumberRange"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetHitAndTouchDetectionMode": {
+					"MemberType": "Function",
+					"Name": "GetHitAndTouchDetectionMode",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Enum",
+							"Name": "AvatarSettingsHitAndTouchDetectionMode"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"GetRolloutState": {
 					"MemberType": "Function",
 					"Name": "GetRolloutState",
@@ -177362,6 +181115,2544 @@
 						{
 							"Category": "Group",
 							"Name": "Variant"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"PublishToExperience": {
+					"MemberType": "Function",
+					"Name": "PublishToExperience",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetAnimationClipsMode": {
+					"MemberType": "Function",
+					"Name": "SetAnimationClipsMode",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "AvatarSettingsAnimationClipsMode"
+							},
+							"Name": "animationClipsMode",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetAppearanceMode": {
+					"MemberType": "Function",
+					"Name": "SetAppearanceMode",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "AvatarSettingsAppearanceMode"
+							},
+							"Name": "appearanceMode",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetAvatarType": {
+					"MemberType": "Function",
+					"Name": "SetAvatarType",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "GameAvatarType"
+							},
+							"Name": "avatarType",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomAccessoryMode": {
+					"MemberType": "Function",
+					"Name": "SetCustomAccessoryMode",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "AvatarSettingsCustomAccessoryMode"
+							},
+							"Name": "customAccessoryMode",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomBackAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomBackAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomBackAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomBackAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomBodyTypeScale": {
+					"MemberType": "Function",
+					"Name": "SetCustomBodyTypeScale",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "NumberRange"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClassicPantsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomClassicPantsAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClassicPantsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomClassicPantsAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClassicShirtsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomClassicShirtsAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClassicShirtsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomClassicShirtsAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClassicTShirtsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomClassicTShirtsAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClassicTShirtsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomClassicTShirtsAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClimbAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomClimbAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClimbAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomClimbAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomClothingMode": {
+					"MemberType": "Function",
+					"Name": "SetCustomClothingMode",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "AvatarSettingsCustomClothingMode"
+							},
+							"Name": "customClothingMode",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomDressSkirtAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomDressSkirtAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomDressSkirtAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomDressSkirtAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomEyebrowEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomEyebrowEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomEyebrowId": {
+					"MemberType": "Function",
+					"Name": "SetCustomEyebrowId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomEyelashEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomEyelashEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomEyelashId": {
+					"MemberType": "Function",
+					"Name": "SetCustomEyelashId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFaceAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomFaceAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFaceAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomFaceAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFaceEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomFaceEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFaceId": {
+					"MemberType": "Function",
+					"Name": "SetCustomFaceId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFallAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomFallAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFallAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomFallAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFrontAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomFrontAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomFrontAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomFrontAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHairAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomHairAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHairAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomHairAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHeadAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomHeadAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHeadAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomHeadAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHeadEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomHeadEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHeadId": {
+					"MemberType": "Function",
+					"Name": "SetCustomHeadId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHeadScale": {
+					"MemberType": "Function",
+					"Name": "SetCustomHeadScale",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "NumberRange"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHeight": {
+					"MemberType": "Function",
+					"Name": "SetCustomHeight",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "NumberRange"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomHeightScale": {
+					"MemberType": "Function",
+					"Name": "SetCustomHeightScale",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "NumberRange"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomIdleAlt1AnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomIdleAlt1AnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomIdleAlt1AnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomIdleAlt1AnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomIdleAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomIdleAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomIdleAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomIdleAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomJacketAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomJacketAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomJacketAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomJacketAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomJumpAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomJumpAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomJumpAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomJumpAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomLeftArmEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomLeftArmEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomLeftArmId": {
+					"MemberType": "Function",
+					"Name": "SetCustomLeftArmId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomLeftLegEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomLeftLegEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomLeftLegId": {
+					"MemberType": "Function",
+					"Name": "SetCustomLeftLegId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomLeftShoesAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomLeftShoesAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomLeftShoesAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomLeftShoesAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomMoodEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomMoodEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomMoodId": {
+					"MemberType": "Function",
+					"Name": "SetCustomMoodId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomNeckAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomNeckAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomNeckAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomNeckAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomPantsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomPantsAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomPantsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomPantsAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomProportionsScale": {
+					"MemberType": "Function",
+					"Name": "SetCustomProportionsScale",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "NumberRange"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRightArmEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomRightArmEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRightArmId": {
+					"MemberType": "Function",
+					"Name": "SetCustomRightArmId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRightLegEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomRightLegEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRightLegId": {
+					"MemberType": "Function",
+					"Name": "SetCustomRightLegId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRightShoesAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomRightShoesAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRightShoesAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomRightShoesAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRunAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomRunAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomRunAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomRunAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomShirtAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomShirtAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomShirtAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomShirtAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomShortsAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomShortsAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomShortsAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomShortsAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomShoulderAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomShoulderAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomShoulderAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomShoulderAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomSweaterAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomSweaterAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomSweaterAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomSweaterAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomSwimAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomSwimAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomSwimAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomSwimAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomSwimIdleAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomSwimIdleAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomSwimIdleAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomSwimIdleAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomTShirtAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomTShirtAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomTShirtAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomTShirtAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomTorsoEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomTorsoEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomTorsoId": {
+					"MemberType": "Function",
+					"Name": "SetCustomTorsoId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomWaistAccessoryEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomWaistAccessoryEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomWaistAccessoryId": {
+					"MemberType": "Function",
+					"Name": "SetCustomWaistAccessoryId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomWalkAnimationEnabled": {
+					"MemberType": "Function",
+					"Name": "SetCustomWalkAnimationEnabled",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "enabled",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomWalkAnimationId": {
+					"MemberType": "Function",
+					"Name": "SetCustomWalkAnimationId",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int64"
+							},
+							"Name": "assetId",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetCustomWidthScale": {
+					"MemberType": "Function",
+					"Name": "SetCustomWidthScale",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "NumberRange"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetHitAndTouchDetectionMode": {
+					"MemberType": "Function",
+					"Name": "SetHitAndTouchDetectionMode",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "AvatarSettingsHitAndTouchDetectionMode"
+							},
+							"Name": "hitAndTouchDetectionMode",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
 						}
 					],
 					"Security": "None",
@@ -178560,6 +184851,20 @@
 					],
 					"Security": "None",
 					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"ClientLoaded": {
+					"MemberType": "Event",
+					"Name": "ClientLoaded",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxSecurity",
+					"Tags": [
+						"Hidden"
+					],
 					"ThreadSafety": "Unsafe"
 				},
 				"CloudEditCameraCoordinateFrame": {
@@ -181458,6 +187763,26 @@
 						"Name": "PlayerJoinData"
 					},
 					"WriteSecurity": "None"
+				},
+				"Presence": {
+					"CanLoad": false,
+					"CanSave": false,
+					"Category": "Data",
+					"Default": "__api_dump_skipped_class__",
+					"MemberType": "Property",
+					"Name": "Presence",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Enum",
+						"Name": "PlayerPresence"
+					},
+					"WriteSecurity": "RobloxSecurity"
 				},
 				"PromptAgeCheck": {
 					"MemberType": "Function",
@@ -185259,6 +191584,29 @@
 					},
 					"WriteSecurity": "RobloxScriptSecurity"
 				},
+				"PrerollAdEnabled": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Behavior",
+					"Default": "false",
+					"MemberType": "Property",
+					"Name": "PrerollAdEnabled",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "RobloxScriptSecurity",
+					"Tags": [
+						"Hidden",
+						"NotReplicated"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "RobloxScriptSecurity"
+				},
 				"PseudolocalizationEnabled": {
 					"CanLoad": true,
 					"CanSave": true,
@@ -186213,6 +192561,28 @@
 			"Superclass": "Instance",
 			"MemoryCategory": "Instances",
 			"Members": {
+				"AdPlayingChanged": {
+					"MemberType": "Event",
+					"Name": "AdPlayingChanged",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "bool"
+							},
+							"Name": "isAdPlaying",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"AddLeaderboardKey": {
 					"MemberType": "Function",
 					"Name": "AddLeaderboardKey",
@@ -187244,6 +193614,24 @@
 					"Tags": [
 						"Yields"
 					],
+					"ThreadSafety": "Unsafe"
+				},
+				"IsAdPlaying": {
+					"MemberType": "Function",
+					"Name": "IsAdPlaying",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
 				"LocalPlayer": {
@@ -195241,6 +201629,26 @@
 					"ValueType": {
 						"Category": "Primitive",
 						"Name": "bool"
+					},
+					"WriteSecurity": "None"
+				},
+				"CollisionGroup": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "Default",
+					"MemberType": "Property",
+					"Name": "CollisionGroup",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "string"
 					},
 					"WriteSecurity": "None"
 				},
@@ -206286,6 +212694,24 @@
 					"Tags": [],
 					"ThreadSafety": "Unsafe"
 				},
+				"GetRobloxArchitecture": {
+					"MemberType": "Function",
+					"Name": "GetRobloxArchitecture",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"GetRobloxClientChannel": {
 					"MemberType": "Function",
 					"Name": "GetRobloxClientChannel",
@@ -208011,6 +214437,24 @@
 			"Superclass": "Object",
 			"MemoryCategory": "Instances",
 			"Members": {
+				"GetEnvironment": {
+					"MemberType": "Function",
+					"Name": "GetEnvironment",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"GetRoots": {
 					"MemberType": "Function",
 					"Name": "GetRoots",
@@ -215195,7 +221639,9 @@
 						}
 					],
 					"Security": "None",
-					"Tags": [],
+					"Tags": [
+						"CustomLuaState"
+					],
 					"ThreadSafety": "Unsafe"
 				}
 			},
@@ -221098,7 +227544,7 @@
 		"Sound": {
 			"Name": "Sound",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"AcousticSimulationEnabled": {
 					"CanLoad": true,
@@ -222443,7 +228889,7 @@
 		"SoundGroup": {
 			"Name": "SoundGroup",
 			"Superclass": "Instance",
-			"MemoryCategory": "Internal",
+			"MemoryCategory": "Instances",
 			"Members": {
 				"Volume": {
 					"CanLoad": true,
@@ -222475,7 +228921,7 @@
 		"SoundService": {
 			"Name": "SoundService",
 			"Superclass": "Instance",
-			"MemoryCategory": "Instances",
+			"MemoryCategory": "Internal",
 			"Members": {
 				"AcousticSimulationEnabled": {
 					"CanLoad": true,
@@ -223745,7 +230191,7 @@
 		"SoundShimService": {
 			"Name": "SoundShimService",
 			"Superclass": "Instance",
-			"MemoryCategory": "Instances",
+			"MemoryCategory": "Internal",
 			"Members": null,
 			"PreferredDescriptor": {
 				"Name": "",
@@ -238083,6 +244529,36 @@
 					],
 					"ThreadSafety": "Unsafe"
 				},
+				"GetSimulatorStateAsync": {
+					"MemberType": "Function",
+					"Name": "GetSimulatorStateAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "simulatorName",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "None",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
 				"RegisterSimulator": {
 					"MemberType": "Function",
 					"Name": "RegisterSimulator",
@@ -238304,6 +244780,54 @@
 						}
 					],
 					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"SetSimulatorControlAsync": {
+					"MemberType": "Function",
+					"Name": "SetSimulatorControlAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "simulatorName",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "controlId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Variant"
+							},
+							"Name": "value",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
 					"Tags": [
 						"Yields"
 					],
@@ -239361,6 +245885,28 @@
 			"Superclass": "Instance",
 			"MemoryCategory": "Instances",
 			"Members": {
+				"AccessRevoked": {
+					"MemberType": "Event",
+					"Name": "AccessRevoked",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Security": "PluginSecurity",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
 				"ActiveScript": {
 					"CanLoad": false,
 					"CanSave": false,
@@ -240909,6 +247455,104 @@
 					"Security": "RobloxScriptSecurity",
 					"Tags": [],
 					"ThreadSafety": ""
+				},
+				"PromptAccessDirectoryAsync": {
+					"MemberType": "Function",
+					"Name": "PromptAccessDirectoryAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "reason",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "mountDir",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": true,
+							"Default": "nil"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string",
+							"Optional": true
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"PromptAccessFilesAsync": {
+					"MemberType": "Function",
+					"Name": "PromptAccessFilesAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "reason",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "mountDir",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": true,
+							"Default": "nil"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array",
+							"Optional": true
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
 				},
 				"PromptForLocalSave": {
 					"MemberType": "Function",
@@ -258743,6 +265387,26 @@
 					},
 					"WriteSecurity": "RobloxScriptSecurity"
 				},
+				"ShowAvatars": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Appearance",
+					"Default": "false",
+					"MemberType": "Property",
+					"Name": "ShowAvatars",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "bool"
+					},
+					"WriteSecurity": "None"
+				},
 				"Target": {
 					"CanLoad": true,
 					"CanSave": true,
@@ -267774,6 +274438,43 @@
 						}
 					],
 					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Safe"
+				},
+				"GetValueFromTweenInfo": {
+					"MemberType": "Function",
+					"Name": "GetValueFromTweenInfo",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "TweenInfo"
+							},
+							"Name": "tweenInfo",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "float"
+							},
+							"Name": "alpha",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "float"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
 					"Tags": [],
 					"ThreadSafety": "Safe"
 				},
@@ -284776,6 +291477,28 @@
 					},
 					"WriteSecurity": "None"
 				},
+				"InternalVideoUsageLabel": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Video",
+					"Default": "Default",
+					"MemberType": "Property",
+					"Name": "InternalVideoUsageLabel",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "string"
+					},
+					"WriteSecurity": "None"
+				},
 				"IsLoaded": {
 					"CanLoad": false,
 					"CanSave": false,
@@ -285514,6 +292237,28 @@
 					"ValueType": {
 						"Category": "Enum",
 						"Name": "InternalVideoUsage"
+					},
+					"WriteSecurity": "None"
+				},
+				"InternalVideoUsageLabel": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Playback",
+					"Default": "Default",
+					"MemberType": "Property",
+					"Name": "InternalVideoUsageLabel",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [
+						"Hidden"
+					],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Primitive",
+						"Name": "string"
 					},
 					"WriteSecurity": "None"
 				},
@@ -286475,11 +293220,451 @@
 			},
 			"Tags": []
 		},
+		"VirtualFileSystem": {
+			"Name": "VirtualFileSystem",
+			"Superclass": "Instance",
+			"MemoryCategory": "Instances",
+			"Members": {
+				"CreateDirectoryAsync": {
+					"MemberType": "Function",
+					"Name": "CreateDirectoryAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": true,
+							"Default": "nil"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"ExistsAsync": {
+					"MemberType": "Function",
+					"Name": "ExistsAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "bool"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetInfoAsync": {
+					"MemberType": "Function",
+					"Name": "GetInfoAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Dictionary"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetMountsAsync": {
+					"MemberType": "Function",
+					"Name": "GetMountsAsync",
+					"Parameters": [],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"GetRealPathAsync": {
+					"MemberType": "Function",
+					"Name": "GetRealPathAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"ListAsync": {
+					"MemberType": "Function",
+					"Name": "ListAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"ListInfoAsync": {
+					"MemberType": "Function",
+					"Name": "ListInfoAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Group",
+							"Name": "Array"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"MountAsync": {
+					"MemberType": "Function",
+					"Name": "MountAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "realPath",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "pluginPath",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": true,
+							"Default": "nil"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "string"
+						}
+					],
+					"Security": "RobloxScriptSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"ReadAsync": {
+					"MemberType": "Function",
+					"Name": "ReadAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "DataType",
+							"Name": "buffer"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"RemoveAsync": {
+					"MemberType": "Function",
+					"Name": "RemoveAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": true,
+							"Default": "nil"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"UnmountAsync": {
+					"MemberType": "Function",
+					"Name": "UnmountAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "pluginPath",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				},
+				"WriteAsync": {
+					"MemberType": "Function",
+					"Name": "WriteAsync",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "string"
+							},
+							"Name": "path",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "buffer"
+							},
+							"Name": "contents",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Group",
+								"Name": "Dictionary"
+							},
+							"Name": "options",
+							"Optional": true,
+							"Default": "nil"
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "PluginSecurity",
+					"Tags": [
+						"Yields"
+					],
+					"ThreadSafety": "Unsafe"
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": [
+				"NotCreatable",
+				"Service",
+				"NotReplicated"
+			]
+		},
 		"VirtualInput": {
 			"Name": "VirtualInput",
 			"Superclass": "Object",
 			"MemoryCategory": "Instances",
 			"Members": {
+				"ScreenInsets": {
+					"CanLoad": true,
+					"CanSave": true,
+					"Category": "Data",
+					"Default": "__api_dump_failed_to_create_class__",
+					"MemberType": "Property",
+					"Name": "ScreenInsets",
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReadSecurity": "None",
+					"Tags": [],
+					"ThreadSafety": "ReadSafe",
+					"ValueType": {
+						"Category": "Enum",
+						"Name": "ScreenInsets"
+					},
+					"WriteSecurity": "None"
+				},
 				"SendKey": {
 					"MemberType": "Function",
 					"Name": "SendKey",
@@ -286684,6 +293869,52 @@
 								"Name": "string"
 							},
 							"Name": "text",
+							"Optional": false,
+							"Default": ""
+						}
+					],
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"ReturnType": [
+						{
+							"Category": "Primitive",
+							"Name": "null"
+						}
+					],
+					"Security": "None",
+					"Tags": [],
+					"ThreadSafety": "Unsafe"
+				},
+				"SendTouch": {
+					"MemberType": "Function",
+					"Name": "SendTouch",
+					"Parameters": [
+						{
+							"Type": {
+								"Category": "Primitive",
+								"Name": "int"
+							},
+							"Name": "touchId",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "Enum",
+								"Name": "UserInputState"
+							},
+							"Name": "state",
+							"Optional": false,
+							"Default": ""
+						},
+						{
+							"Type": {
+								"Category": "DataType",
+								"Name": "Vector2"
+							},
+							"Name": "position",
 							"Optional": false,
 							"Default": ""
 						}
@@ -303938,6 +311169,17 @@
 					},
 					"Tags": []
 				},
+				"CompositeNode": {
+					"Name": "CompositeNode",
+					"Value": 15,
+					"Index": 15,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				},
 				"GraphOutput": {
 					"Name": "GraphOutput",
 					"Value": 6,
@@ -304051,7 +311293,7 @@
 				"StateMachineNode": {
 					"Name": "StateMachineNode",
 					"Value": 16,
-					"Index": 15,
+					"Index": 16,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312593,7 +319835,7 @@
 				"AndroidAnticheatKick": {
 					"Name": "AndroidAnticheatKick",
 					"Value": 304,
-					"Index": 57,
+					"Index": 58,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312604,7 +319846,7 @@
 				"AndroidEmulatorKick": {
 					"Name": "AndroidEmulatorKick",
 					"Value": 305,
-					"Index": 58,
+					"Index": 59,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312615,7 +319857,7 @@
 				"AndroidRootedKick": {
 					"Name": "AndroidRootedKick",
 					"Value": 306,
-					"Index": 59,
+					"Index": 60,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312714,7 +319956,7 @@
 				"DisconnectCollaboratorNotAgeVerified": {
 					"Name": "DisconnectCollaboratorNotAgeVerified",
 					"Value": 310,
-					"Index": 63,
+					"Index": 64,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312725,7 +319967,7 @@
 				"DisconnectCollaboratorOwnerActionRequired": {
 					"Name": "DisconnectCollaboratorOwnerActionRequired",
 					"Value": 312,
-					"Index": 65,
+					"Index": 66,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312736,7 +319978,7 @@
 				"DisconnectCollaboratorPermissionRevoked": {
 					"Name": "DisconnectCollaboratorPermissionRevoked",
 					"Value": 294,
-					"Index": 47,
+					"Index": 48,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312747,7 +319989,7 @@
 				"DisconnectCollaboratorRequestedEviction": {
 					"Name": "DisconnectCollaboratorRequestedEviction",
 					"Value": 315,
-					"Index": 68,
+					"Index": 69,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312758,7 +320000,7 @@
 				"DisconnectCollaboratorTooManyCollaborators": {
 					"Name": "DisconnectCollaboratorTooManyCollaborators",
 					"Value": 313,
-					"Index": 66,
+					"Index": 67,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312769,7 +320011,7 @@
 				"DisconnectCollaboratorTrustedConnectionsRequired": {
 					"Name": "DisconnectCollaboratorTrustedConnectionsRequired",
 					"Value": 311,
-					"Index": 64,
+					"Index": 65,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312780,7 +320022,7 @@
 				"DisconnectCollaboratorTrustedConnectionsRequiredPC": {
 					"Name": "DisconnectCollaboratorTrustedConnectionsRequiredPC",
 					"Value": 316,
-					"Index": 69,
+					"Index": 70,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312791,7 +320033,7 @@
 				"DisconnectCollaboratorUnderage": {
 					"Name": "DisconnectCollaboratorUnderage",
 					"Value": 295,
-					"Index": 48,
+					"Index": 49,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312802,7 +320044,7 @@
 				"DisconnectCollaboratorUnknownError": {
 					"Name": "DisconnectCollaboratorUnknownError",
 					"Value": 314,
-					"Index": 67,
+					"Index": 68,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -312989,7 +320231,7 @@
 				"DisconnectOutOfMemoryKeepPlayingLeave": {
 					"Name": "DisconnectOutOfMemoryKeepPlayingLeave",
 					"Value": 292,
-					"Index": 45,
+					"Index": 46,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313079,7 +320321,7 @@
 				"DisconnectRemoteAttestationBootValidationFailure": {
 					"Name": "DisconnectRemoteAttestationBootValidationFailure",
 					"Value": 321,
-					"Index": 74,
+					"Index": 75,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313090,7 +320332,7 @@
 				"DisconnectRemoteAttestationGeneralFailure": {
 					"Name": "DisconnectRemoteAttestationGeneralFailure",
 					"Value": 318,
-					"Index": 71,
+					"Index": 72,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313101,7 +320343,7 @@
 				"DisconnectRemoteAttestationOSOutOfDate": {
 					"Name": "DisconnectRemoteAttestationOSOutOfDate",
 					"Value": 320,
-					"Index": 73,
+					"Index": 74,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313112,7 +320354,7 @@
 				"DisconnectRemoteAttestationTimeout": {
 					"Name": "DisconnectRemoteAttestationTimeout",
 					"Value": 319,
-					"Index": 72,
+					"Index": 73,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313123,7 +320365,7 @@
 				"DisconnectRemoteAttestationUnsupported": {
 					"Name": "DisconnectRemoteAttestationUnsupported",
 					"Value": 317,
-					"Index": 70,
+					"Index": 71,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313145,7 +320387,7 @@
 				"DisconnectRomarkEndOfTest": {
 					"Name": "DisconnectRomarkEndOfTest",
 					"Value": 293,
-					"Index": 46,
+					"Index": 47,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313189,7 +320431,7 @@
 				"DisconnectTransportIoError": {
 					"Name": "DisconnectTransportIoError",
 					"Value": 1025,
-					"Index": 107,
+					"Index": 108,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313200,7 +320442,7 @@
 				"DisconnectTransportIoInternetError": {
 					"Name": "DisconnectTransportIoInternetError",
 					"Value": 1026,
-					"Index": 108,
+					"Index": 109,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313211,7 +320453,7 @@
 				"DisconnectTransportNgtcp2Error": {
 					"Name": "DisconnectTransportNgtcp2Error",
 					"Value": 1028,
-					"Index": 110,
+					"Index": 111,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313222,7 +320464,7 @@
 				"DisconnectTransportProtocolError": {
 					"Name": "DisconnectTransportProtocolError",
 					"Value": 1027,
-					"Index": 109,
+					"Index": 110,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313233,7 +320475,7 @@
 				"DisconnectTransportQuicError": {
 					"Name": "DisconnectTransportQuicError",
 					"Value": 1029,
-					"Index": 111,
+					"Index": 112,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313244,7 +320486,7 @@
 				"DisconnectTransportRnaError": {
 					"Name": "DisconnectTransportRnaError",
 					"Value": 1030,
-					"Index": 112,
+					"Index": 113,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313255,7 +320497,7 @@
 				"DisconnectVerboselyModeratedGame": {
 					"Name": "DisconnectVerboselyModeratedGame",
 					"Value": 309,
-					"Index": 62,
+					"Index": 63,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313277,7 +320519,7 @@
 				"DisconnectionNotification": {
 					"Name": "DisconnectionNotification",
 					"Value": 308,
-					"Index": 61,
+					"Index": 62,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313321,7 +320563,7 @@
 				"NetworkInternal": {
 					"Name": "NetworkInternal",
 					"Value": 296,
-					"Index": 49,
+					"Index": 50,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313332,7 +320574,7 @@
 				"NetworkMisbehavior": {
 					"Name": "NetworkMisbehavior",
 					"Value": 299,
-					"Index": 52,
+					"Index": 53,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313343,7 +320585,7 @@
 				"NetworkSecurity": {
 					"Name": "NetworkSecurity",
 					"Value": 300,
-					"Index": 53,
+					"Index": 54,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313354,7 +320596,7 @@
 				"NetworkSend": {
 					"Name": "NetworkSend",
 					"Value": 297,
-					"Index": 50,
+					"Index": 51,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313365,7 +320607,7 @@
 				"NetworkTimeout": {
 					"Name": "NetworkTimeout",
 					"Value": 298,
-					"Index": 51,
+					"Index": 52,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313409,7 +320651,7 @@
 				"PhantomFreeze": {
 					"Name": "PhantomFreeze",
 					"Value": 303,
-					"Index": 56,
+					"Index": 57,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313431,7 +320673,7 @@
 				"PlacelaunchAgeVerificationRequired": {
 					"Name": "PlacelaunchAgeVerificationRequired",
 					"Value": 542,
-					"Index": 90,
+					"Index": 91,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313442,7 +320684,7 @@
 				"PlacelaunchCollaborationCoreGated": {
 					"Name": "PlacelaunchCollaborationCoreGated",
 					"Value": 545,
-					"Index": 93,
+					"Index": 94,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313453,7 +320695,7 @@
 				"PlacelaunchCoreGated": {
 					"Name": "PlacelaunchCoreGated",
 					"Value": 544,
-					"Index": 92,
+					"Index": 93,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313464,7 +320706,7 @@
 				"PlacelaunchCreatorBan": {
 					"Name": "PlacelaunchCreatorBan",
 					"Value": 600,
-					"Index": 94,
+					"Index": 95,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313475,7 +320717,7 @@
 				"PlacelaunchCustomMessage": {
 					"Name": "PlacelaunchCustomMessage",
 					"Value": 610,
-					"Index": 96,
+					"Index": 97,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313486,7 +320728,7 @@
 				"PlacelaunchDeviceBlock": {
 					"Name": "PlacelaunchDeviceBlock",
 					"Value": 601,
-					"Index": 95,
+					"Index": 96,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313497,7 +320739,7 @@
 				"PlacelaunchDisabled": {
 					"Name": "PlacelaunchDisabled",
 					"Value": 515,
-					"Index": 76,
+					"Index": 77,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313508,7 +320750,7 @@
 				"PlacelaunchError": {
 					"Name": "PlacelaunchError",
 					"Value": 516,
-					"Index": 77,
+					"Index": 78,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313519,7 +320761,7 @@
 				"PlacelaunchErrors": {
 					"Name": "PlacelaunchErrors",
 					"Value": 512,
-					"Index": 75,
+					"Index": 76,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313530,7 +320772,7 @@
 				"PlacelaunchFlooded": {
 					"Name": "PlacelaunchFlooded",
 					"Value": 525,
-					"Index": 83,
+					"Index": 84,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313541,7 +320783,7 @@
 				"PlacelaunchGameEnded": {
 					"Name": "PlacelaunchGameEnded",
 					"Value": 517,
-					"Index": 78,
+					"Index": 79,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313552,7 +320794,7 @@
 				"PlacelaunchGameFull": {
 					"Name": "PlacelaunchGameFull",
 					"Value": 518,
-					"Index": 79,
+					"Index": 80,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313563,7 +320805,7 @@
 				"PlacelaunchHashException": {
 					"Name": "PlacelaunchHashException",
 					"Value": 527,
-					"Index": 85,
+					"Index": 86,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313574,7 +320816,7 @@
 				"PlacelaunchHashExpired": {
 					"Name": "PlacelaunchHashExpired",
 					"Value": 526,
-					"Index": 84,
+					"Index": 85,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313585,7 +320827,7 @@
 				"PlacelaunchHttpError": {
 					"Name": "PlacelaunchHttpError",
 					"Value": 529,
-					"Index": 87,
+					"Index": 88,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313596,7 +320838,7 @@
 				"PlacelaunchOtherError": {
 					"Name": "PlacelaunchOtherError",
 					"Value": 611,
-					"Index": 97,
+					"Index": 98,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313607,7 +320849,7 @@
 				"PlacelaunchParentalApprovalRequired": {
 					"Name": "PlacelaunchParentalApprovalRequired",
 					"Value": 543,
-					"Index": 91,
+					"Index": 92,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313618,7 +320860,7 @@
 				"PlacelaunchPartyCannotFit": {
 					"Name": "PlacelaunchPartyCannotFit",
 					"Value": 528,
-					"Index": 86,
+					"Index": 87,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313629,7 +320871,7 @@
 				"PlacelaunchRestricted": {
 					"Name": "PlacelaunchRestricted",
 					"Value": 523,
-					"Index": 81,
+					"Index": 82,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313640,7 +320882,7 @@
 				"PlacelaunchUnauthorized": {
 					"Name": "PlacelaunchUnauthorized",
 					"Value": 524,
-					"Index": 82,
+					"Index": 83,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313651,7 +320893,7 @@
 				"PlacelaunchUserLeft": {
 					"Name": "PlacelaunchUserLeft",
 					"Value": 522,
-					"Index": 80,
+					"Index": 81,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313662,7 +320904,7 @@
 				"PlacelaunchUserPrivacyUnauthorized": {
 					"Name": "PlacelaunchUserPrivacyUnauthorized",
 					"Value": 533,
-					"Index": 88,
+					"Index": 89,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313673,7 +320915,7 @@
 				"PlacelaunchVipOwnerNotPresent": {
 					"Name": "PlacelaunchVipOwnerNotPresent",
 					"Value": 541,
-					"Index": 89,
+					"Index": 90,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313684,7 +320926,7 @@
 				"PlayerRemoved": {
 					"Name": "PlayerRemoved",
 					"Value": 291,
-					"Index": 44,
+					"Index": 45,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313695,7 +320937,7 @@
 				"ReplacementReady": {
 					"Name": "ReplacementReady",
 					"Value": 301,
-					"Index": 54,
+					"Index": 55,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313706,7 +320948,7 @@
 				"ReplicatorTimeout": {
 					"Name": "ReplicatorTimeout",
 					"Value": 290,
-					"Index": 43,
+					"Index": 44,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313717,7 +320959,7 @@
 				"ScreentimeLockoutKick": {
 					"Name": "ScreentimeLockoutKick",
 					"Value": 307,
-					"Index": 60,
+					"Index": 61,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313739,7 +320981,18 @@
 				"ServerEmpty": {
 					"Name": "ServerEmpty",
 					"Value": 302,
-					"Index": 55,
+					"Index": 56,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				},
+				"ServerOutOfMemory": {
+					"Name": "ServerOutOfMemory",
+					"Value": 289,
+					"Index": 43,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313761,7 +321014,7 @@
 				"TeleportErrors": {
 					"Name": "TeleportErrors",
 					"Value": 768,
-					"Index": 98,
+					"Index": 99,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313772,7 +321025,7 @@
 				"TeleportFailure": {
 					"Name": "TeleportFailure",
 					"Value": 769,
-					"Index": 99,
+					"Index": 100,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313783,7 +321036,7 @@
 				"TeleportFlooded": {
 					"Name": "TeleportFlooded",
 					"Value": 774,
-					"Index": 104,
+					"Index": 105,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313794,7 +321047,7 @@
 				"TeleportGameEnded": {
 					"Name": "TeleportGameEnded",
 					"Value": 771,
-					"Index": 101,
+					"Index": 102,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313805,7 +321058,7 @@
 				"TeleportGameFull": {
 					"Name": "TeleportGameFull",
 					"Value": 772,
-					"Index": 102,
+					"Index": 103,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313816,7 +321069,7 @@
 				"TeleportGameNotFound": {
 					"Name": "TeleportGameNotFound",
 					"Value": 770,
-					"Index": 100,
+					"Index": 101,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313827,7 +321080,7 @@
 				"TeleportIsTeleporting": {
 					"Name": "TeleportIsTeleporting",
 					"Value": 775,
-					"Index": 105,
+					"Index": 106,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313838,7 +321091,7 @@
 				"TeleportUnauthorized": {
 					"Name": "TeleportUnauthorized",
 					"Value": 773,
-					"Index": 103,
+					"Index": 104,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -313849,7 +321102,7 @@
 				"TransportErrors": {
 					"Name": "TransportErrors",
 					"Value": 1024,
-					"Index": 106,
+					"Index": 107,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",
@@ -332443,6 +339696,49 @@
 			},
 			"Tags": []
 		},
+		"MemoryPressure": {
+			"Name": "MemoryPressure",
+			"Items": {
+				"Critical": {
+					"Name": "Critical",
+					"Value": 1,
+					"Index": 1,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				},
+				"Normal": {
+					"Name": "Normal",
+					"Value": 0,
+					"Index": 0,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				},
+				"Severe": {
+					"Name": "Severe",
+					"Value": 2,
+					"Index": 2,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": []
+		},
 		"MergeResolution": {
 			"Name": "MergeResolution",
 			"Items": {
@@ -337179,6 +344475,38 @@
 			},
 			"Tags": []
 		},
+		"PlayerPresence": {
+			"Name": "PlayerPresence",
+			"Items": {
+				"Connected": {
+					"Name": "Connected",
+					"Value": 1,
+					"Index": 1,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				},
+				"Loading": {
+					"Name": "Loading",
+					"Value": 0,
+					"Index": 0,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": []
+		},
 		"PluginConnectionTargetType": {
 			"Name": "PluginConnectionTargetType",
 			"Items": {
@@ -339064,7 +346392,9 @@
 						"Name": "",
 						"ThreadSafety": ""
 					},
-					"Tags": []
+					"Tags": [
+						"Deprecated"
+					]
 				}
 			},
 			"PreferredDescriptor": {
@@ -342477,7 +349807,9 @@
 						"Name": "",
 						"ThreadSafety": ""
 					},
-					"Tags": []
+					"Tags": [
+						"Deprecated"
+					]
 				}
 			},
 			"PreferredDescriptor": {
@@ -355381,6 +362713,38 @@
 					"Name": "Enabled",
 					"Value": 2,
 					"Index": 2,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				}
+			},
+			"PreferredDescriptor": {
+				"Name": "",
+				"ThreadSafety": ""
+			},
+			"Tags": []
+		},
+		"VirtualFileAccessMode": {
+			"Name": "VirtualFileAccessMode",
+			"Items": {
+				"Read": {
+					"Name": "Read",
+					"Value": 0,
+					"Index": 0,
+					"LegacyNames": null,
+					"PreferredDescriptor": {
+						"Name": "",
+						"ThreadSafety": ""
+					},
+					"Tags": []
+				},
+				"ReadWrite": {
+					"Name": "ReadWrite",
+					"Value": 1,
+					"Index": 1,
 					"LegacyNames": null,
 					"PreferredDescriptor": {
 						"Name": "",

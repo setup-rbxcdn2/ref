@@ -871,7 +871,13 @@ Add <a class="entity-link deco" href=/ref/class/VRService.html#member-AutomaticS
 using their controllers and headset. Set this to <code>false</code> for experiences
 where VR hand and head tracking conflicts with custom game mechanics, such
 as bespoke avatar rigs or weapon systems incompatible with IK-driven
-gestures.</p><p>This property must be set on the server.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>ReadSafe</td></tr><tr class=pair><th class=name>Category</th><td class=value>Behavior</td></tr><tr class=pair><th class=name>Loaded/Saved</th><td class=value>true</td></tr></table><details><summary><h4>History <span class=element-count>2</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Property data-field=Tags><a class="history-tag changed" href=/ref/updates/2024.html#version-978d9411adb149ff-2 title="Changed on 2024-05-03T12:05:17-07:00
+gestures.</p><p>This property must be set on the server.</p><h4>Server Authority</h4><p><code>AvatarGestures</code> is not supported when <a href=/ref/class/Workspace.html#member-AuthorityMode>Workspace.AuthorityMode</a> is
+set to <a href=/ref/enum/AuthorityMode.html>Server</a>, because it relies on the VR
+player's client having network ownership of the parts that track their
+head and hands. Set <code>AvatarGestures</code> to <code>false</code> in those places. For
+details and a way to send VR head and hand tracking to the server
+yourself, see
+<a href=https://create.roblox.com/docs/projects/server-authority#vr-avatargestures>Server Authority</a>.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>ReadSafe</td></tr><tr class=pair><th class=name>Category</th><td class=value>Behavior</td></tr><tr class=pair><th class=name>Loaded/Saved</th><td class=value>true</td></tr></table><details><summary><h4>History <span class=element-count>2</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Property data-field=Tags><a class="history-tag changed" href=/ref/updates/2024.html#version-978d9411adb149ff-2 title="Changed on 2024-05-03T12:05:17-07:00
 v0.623.4.6230559
 version-978d9411adb149ff">623</a>
 Change Tags of <a class="entity-link deco" href=/ref/class/VRService.html#member-AvatarGestures><span class=picture title=Property data-type=Property><span class=icon style="--light:url('/ref/icons/light/ACProperty.png');--dark:url('/ref/icons/dark/ACProperty.png')"></span></span>AvatarGestures</a>
