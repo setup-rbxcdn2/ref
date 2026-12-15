@@ -431,14 +431,16 @@ version-b215b632ea4841a0">707</a>
 Add <a class="entity-link deco" href=/ref/class/ReflectionService.html#member-GetEventsOfClass><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>GetEventsOfClass</a></li></ul></details><div class=tags>Tags: [CustomLuaState]</div></section><section id=member-GetMethodsOfClass class=set><header><h3><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>GetMethodsOfClass<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/ReflectionService#GetMethodsOfClass target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>2</span>)</th><th class=col-default>Default</th></tr></thead><tbody><tr class=row-className><td class=col-name>className</td><td class=col-type><a class="entity-link deco" href=/ref/type/string.html>string</a></td><td class=col-default><span class=api-none></span></td></tr><tr class=row-filter><td class=col-name>filter</td><td class=col-type><a class="entity-link deco" href=/ref/type/Dictionary.html>Dictionary</a></td><td class=col-default>nil</td></tr></tbody><thead><tr><th class=col-return colspan=3>Returns (<span class=element-count>1</span>)</th></tr></thead><tbody><tr><td class=col-return colspan=3><a class="entity-link deco" href=/ref/type/Array.html><span class=picture title="Group type" data-type=Type><span class=icon style="--light:url('/ref/icons/light/Group.png');--dark:url('/ref/icons/dark/Group.png')"></span></span>Array</a></td></tr></tbody></table><div class=docs><p>Given a class name in the Roblox API, returns a list of <code>ReflectedMethod</code>
 dictionaries for all methods of that class that match the provided filter
 criteria. If no such class name exists, returns <code>nil</code>.</p><p>If you pass in a <code>ReflectionMemberFilter</code> dictionary, you can adjust the
-set of eligible methods and adjust the output behavior:</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td class=_lntd><pre class="_chroma _light"><span class=_lnt>1
-</span><span class=_lnt>2
-</span><span class=_lnt>3
-</span><span class=_lnt>4
-</span><span class=_lnt>5
-</span><span class=_lnt>6
-</span><span class=_lnt>7
-</span><span class=_lnt>8
+set of eligible methods and adjust the output behavior:</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td class=_lntd><pre class="_chroma _light"><span class=_lnt> 1
+</span><span class=_lnt> 2
+</span><span class=_lnt> 3
+</span><span class=_lnt> 4
+</span><span class=_lnt> 5
+</span><span class=_lnt> 6
+</span><span class=_lnt> 7
+</span><span class=_lnt> 8
+</span><span class=_lnt> 9
+</span><span class=_lnt>10
 </span></pre></td><td class=_lntd><pre class="_chroma _light"><code><span class=_line><span class=_cl><span class=_p>{</span>
 </span></span><span class=_line><span class=_cl>	<span class=_c1>-- The security context to use; can be more expansive than the current script&#39;s security</span>
 </span></span><span class=_line><span class=_cl>	<span class=_n>Security</span><span class=_p>:</span> <span class=_n>SecurityCapabilities</span><span class=_err>?</span><span class=_p>,</span> <span class=_c1>-- default: SecurityCapabilities.fromCurrent()</span>
@@ -446,6 +448,8 @@ set of eligible methods and adjust the output behavior:</p><div class="_chroma _
 </span></span><span class=_line><span class=_cl>	<span class=_n>ExcludeInherited</span><span class=_p>:</span> <span class=_n>boolean</span><span class=_err>?</span><span class=_p>,</span> <span class=_c1>-- default: false</span>
 </span></span><span class=_line><span class=_cl>	<span class=_c1>-- Whether to exclude Studio display information about the methods</span>
 </span></span><span class=_line><span class=_cl>	<span class=_n>ExcludeDisplay</span><span class=_p>:</span> <span class=_n>boolean</span><span class=_err>?</span><span class=_p>,</span> <span class=_c1>-- default: false</span>
+</span></span><span class=_line><span class=_cl>	<span class=_c1>-- Whether to exclude ephemeral methods</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>ExcludeEphemeral</span><span class=_p>:</span> <span class=_n>boolean</span><span class=_err>?</span><span class=_p>,</span> <span class=_c1>-- default: false</span>
 </span></span><span class=_line><span class=_cl><span class=_p>}</span>
 </span></span></code></pre></td></tr></tbody></table></div><p>If the class name is valid and that class has methods, you'll get a list
 of <code>ReflectedMethod</code> dictionaries as output, each with the following
@@ -482,6 +486,10 @@ structure:</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td c
 </span><span class=_lnt>31
 </span><span class=_lnt>32
 </span><span class=_lnt>33
+</span><span class=_lnt>34
+</span><span class=_lnt>35
+</span><span class=_lnt>36
+</span><span class=_lnt>37
 </span></pre></td><td class=_lntd><pre class="_chroma _light"><code><span class=_line><span class=_cl><span class=_p>{</span>
 </span></span><span class=_line><span class=_cl>	<span class=_c1>-- The name of the method</span>
 </span></span><span class=_line><span class=_cl>	<span class=_n>Name</span><span class=_p>:</span> <span class=_n>string</span><span class=_p>,</span>
@@ -514,8 +522,18 @@ structure:</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td c
 </span></span><span class=_line><span class=_cl>		<span class=_c1>-- The security permissions required to call the method in a parallel context</span>
 </span></span><span class=_line><span class=_cl>		<span class=_n>CallParallel</span><span class=_p>:</span> <span class=_n>SecurityCapabilities</span><span class=_err>?</span><span class=_p>,</span>
 </span></span><span class=_line><span class=_cl>	<span class=_p>},</span>
+</span></span><span class=_line><span class=_cl>	<span class=_c1>-- &#34;Ephemeral&#34; if the method is temporary; otherwise &#34;Stable&#34;</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>ReleaseState</span><span class=_p>:</span> <span class=_n>string</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>	<span class=_c1>-- For an ephemeral method, a note on what the method is for</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>Context</span><span class=_p>:</span> <span class=_n>string</span><span class=_err>?</span><span class=_p>,</span>
 </span></span><span class=_line><span class=_cl><span class=_p>}</span>
-</span></span></code></pre></td></tr></tbody></table></div></div><div class=status-list><div class="status-box low"><span class=header>This function has a custom internal state.</span> It may behave in a non-standard way.</div></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>1</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Function><a class="history-tag added" href=/ref/updates/2026.html#version-b215b632ea4841a0-10 title="Added on 2026-02-02T15:15:43-08:00
+</span></span></code></pre></td></tr></tbody></table></div><p>An ephemeral method is temporary: it may change or be removed in any
+release, without a deprecation period. Plugins and tools that call one
+should check that the method still exists, for example by looking it up
+with this method, and shouldn't store its name for later sessions. Game
+scripts can't call ephemeral methods. Set <code>ExcludeEphemeral</code> to <code>true</code> to
+leave them out of the result. For more information, see
+<a href=https://create.roblox.com/docs/scripting/ephemeral-apis>Ephemeral APIs</a>.</p></div><div class=status-list><div class="status-box low"><span class=header>This function has a custom internal state.</span> It may behave in a non-standard way.</div></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>1</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Function><a class="history-tag added" href=/ref/updates/2026.html#version-b215b632ea4841a0-10 title="Added on 2026-02-02T15:15:43-08:00
 v0.707.0.7070728
 version-b215b632ea4841a0">707</a>
 Add <a class="entity-link deco" href=/ref/class/ReflectionService.html#member-GetMethodsOfClass><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>GetMethodsOfClass</a></li></ul></details><div class=tags>Tags: [CustomLuaState]</div></section><section id=member-GetPropertiesOfClass class=set><header><h3><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>GetPropertiesOfClass<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/ReflectionService#GetPropertiesOfClass target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>2</span>)</th><th class=col-default>Default</th></tr></thead><tbody><tr class=row-className><td class=col-name>className</td><td class=col-type><a class="entity-link deco" href=/ref/type/string.html>string</a></td><td class=col-default><span class=api-none></span></td></tr><tr class=row-filter><td class=col-name>filter</td><td class=col-type><a class="entity-link deco" href=/ref/type/Dictionary.html>Dictionary</a></td><td class=col-default>nil</td></tr></tbody><thead><tr><th class=col-return colspan=3>Returns (<span class=element-count>1</span>)</th></tr></thead><tbody><tr><td class=col-return colspan=3><a class="entity-link deco" href=/ref/type/Array.html><span class=picture title="Group type" data-type=Type><span class=icon style="--light:url('/ref/icons/light/Group.png');--dark:url('/ref/icons/dark/Group.png')"></span></span>Array</a></td></tr></tbody></table><div class=docs><p>Given a class name in the Roblox API, returns a list of

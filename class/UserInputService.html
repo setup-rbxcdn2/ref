@@ -3800,7 +3800,16 @@ Add <a class="entity-link deco" href=/ref/class/UserInputService.html#member-Tex
 to detect the start of a deliberate directional gesture (for example,
 sliding an element left or right to reveal contextual actions) before the
 user commits to a direction; for detecting a completed swipe or fling
-gesture, use <a href=/ref/class/UserInputService.html#member-TouchSwipe>TouchSwipe</a> instead.</p><p>Note that this event only fires when the Roblox client window is in focus.
+gesture, use <a href=/ref/class/UserInputService.html#member-TouchSwipe>TouchSwipe</a> instead.</p><h4>About gameProcessedEvent</h4><p><code>gameProcessedEvent</code> is <code>true</code> only when a UI element in your experience's
+UI or in Roblox's core UI sank the gesture. This requires an
+<a href=/ref/class/GuiObject.html#member-Active>Active</a> element under the gesture and a connected
+gesture event on any <a href=/ref/class/GuiObject.html>GuiObject</a> in the same <a href=/ref/class/ScreenGui.html>ScreenGui</a>. For
+example, that connection can use <a href=/ref/class/GuiObject.html#member-TouchTap>TouchTap</a> or
+<a href=/ref/class/GuiObject.html#member-TouchPan>TouchPan</a>. Connections on
+<a href=/ref/class/UserInputService.html>UserInputService</a> do not count.</p><p>Without a <a href=/ref/class/GuiObject.html>GuiObject</a> gesture connection, <code>gameProcessedEvent</code>
+remains <code>false</code>, even when the gesture scrolls a <a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a>.
+<a href=/ref/class/GuiButton.html>GuiButtons</a> are active by default, but <a href=/ref/class/Frame.html>Frame</a> and
+<a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a> are not.</p><p>Note that this event only fires when the Roblox client window is in focus.
 It will not fire when the window is minimized.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>2</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Event data-field=Security><a class="history-tag changed" href=/ref/updates/2024.html#version-ea4e72f3b3894847-23 title="Changed on 2024-11-05T11:00:15-08:00
 v0.650.0.6500742
 version-ea4e72f3b3894847">650</a>
@@ -3898,7 +3907,16 @@ v0.113.0.36052
 version-e96db44aa3a848f3">113</a>
 Add <a class="entity-link deco" href=/ref/class/UserInputService.html#member-TouchEnded><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchEnded</a></li></ul></details></section><section id=member-TouchLongPress class=set><header><h3><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchLongPress<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/UserInputService#TouchLongPress target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>3</span>)</th></tr></thead><tbody><tr class=row-touchPositions><td class=col-name>touchPositions</td><td class=col-type><a class="entity-link deco" href=/ref/type/Array.html>Array</a></td></tr><tr class=row-state><td class=col-name>state</td><td class=col-type><a class="entity-link deco" href=/ref/enum/UserInputState.html>UserInputState</a></td></tr><tr class=row-gameProcessedEvent><td class=col-name>gameProcessedEvent</td><td class=col-type><a class="entity-link deco" href=/ref/type/bool.html>bool</a></td></tr></tbody></table><div class=docs><p>This event fires when a user holds at least one finger for a short amount
 of time on the screen of a
-<a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><p>Note that this event only fires when the Roblox client window is in focus.
+<a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><h4>About gameProcessedEvent</h4><p><code>gameProcessedEvent</code> is <code>true</code> only when a UI element in your experience's
+UI or in Roblox's core UI sank the gesture. This requires an
+<a href=/ref/class/GuiObject.html#member-Active>Active</a> element under the gesture and a connected
+gesture event on any <a href=/ref/class/GuiObject.html>GuiObject</a> in the same <a href=/ref/class/ScreenGui.html>ScreenGui</a>. For
+example, that connection can use <a href=/ref/class/GuiObject.html#member-TouchTap>TouchTap</a> or
+<a href=/ref/class/GuiObject.html#member-TouchPan>TouchPan</a>. Connections on
+<a href=/ref/class/UserInputService.html>UserInputService</a> do not count.</p><p>Without a <a href=/ref/class/GuiObject.html>GuiObject</a> gesture connection, <code>gameProcessedEvent</code>
+remains <code>false</code>, even when the gesture scrolls a <a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a>.
+<a href=/ref/class/GuiButton.html>GuiButtons</a> are active by default, but <a href=/ref/class/Frame.html>Frame</a> and
+<a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a> are not.</p><p>Note that this event only fires when the Roblox client window is in focus.
 It will not fire when the window is minimized.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>8</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Event data-field=ThreadSafety><a class="history-tag changed" href=/ref/updates/2021.html#version-49b4e2a90c9a455c-3088 title="Changed on 2021-01-15T15:56:17-08:00
 v0.462.0.416719
 version-49b4e2a90c9a455c">462</a>
@@ -4005,7 +4023,16 @@ Change Security of <a class="entity-link deco" href=/ref/class/UserInputService.
 v0.113.0.36052
 version-e96db44aa3a848f3">113</a>
 Add <a class="entity-link deco" href=/ref/class/UserInputService.html#member-TouchMoved><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchMoved</a></li></ul></details></section><section id=member-TouchPan class=set><header><h3><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchPan<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/UserInputService#TouchPan target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>5</span>)</th></tr></thead><tbody><tr class=row-touchPositions><td class=col-name>touchPositions</td><td class=col-type><a class="entity-link deco" href=/ref/type/Array.html>Array</a></td></tr><tr class=row-totalTranslation><td class=col-name>totalTranslation</td><td class=col-type><a class="entity-link deco" href=/ref/type/Vector2.html>Vector2</a></td></tr><tr class=row-velocity><td class=col-name>velocity</td><td class=col-type><a class="entity-link deco" href=/ref/type/Vector2.html>Vector2</a></td></tr><tr class=row-state><td class=col-name>state</td><td class=col-type><a class="entity-link deco" href=/ref/enum/UserInputState.html>UserInputState</a></td></tr><tr class=row-gameProcessedEvent><td class=col-name>gameProcessedEvent</td><td class=col-type><a class="entity-link deco" href=/ref/type/bool.html>bool</a></td></tr></tbody></table><div class=docs><p>This event fires when the user drags at least one finger on the screen of
-a <a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><p>Note that this event only fires when the Roblox client window is in focus.
+a <a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><h4>About gameProcessedEvent</h4><p><code>gameProcessedEvent</code> is <code>true</code> only when a UI element in your experience's
+UI or in Roblox's core UI sank the gesture. This requires an
+<a href=/ref/class/GuiObject.html#member-Active>Active</a> element under the gesture and a connected
+gesture event on any <a href=/ref/class/GuiObject.html>GuiObject</a> in the same <a href=/ref/class/ScreenGui.html>ScreenGui</a>. For
+example, that connection can use <a href=/ref/class/GuiObject.html#member-TouchTap>TouchTap</a> or
+<a href=/ref/class/GuiObject.html#member-TouchPan>TouchPan</a>. Connections on
+<a href=/ref/class/UserInputService.html>UserInputService</a> do not count.</p><p>Without a <a href=/ref/class/GuiObject.html>GuiObject</a> gesture connection, <code>gameProcessedEvent</code>
+remains <code>false</code>, even when the gesture scrolls a <a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a>.
+<a href=/ref/class/GuiButton.html>GuiButtons</a> are active by default, but <a href=/ref/class/Frame.html>Frame</a> and
+<a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a> are not.</p><p>Note that this event only fires when the Roblox client window is in focus.
 It will not fire when the window is minimized.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>5</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Event data-field=ThreadSafety><a class="history-tag changed" href=/ref/updates/2021.html#version-49b4e2a90c9a455c-3090 title="Changed on 2021-01-15T15:56:17-08:00
 v0.462.0.416719
 version-49b4e2a90c9a455c">462</a>
@@ -4038,7 +4065,16 @@ Change Parameters of <a class="entity-link deco" href=/ref/class/UserInputServic
 v0.130.0.40578
 version-e4be089b108348a6">130</a>
 Add <a class="entity-link deco" href=/ref/class/UserInputService.html#member-TouchPan><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchPan</a></li></ul></details></section><section id=member-TouchPinch class=set><header><h3><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchPinch<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/UserInputService#TouchPinch target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>5</span>)</th></tr></thead><tbody><tr class=row-touchPositions><td class=col-name>touchPositions</td><td class=col-type><a class="entity-link deco" href=/ref/type/Array.html>Array</a></td></tr><tr class=row-scale><td class=col-name>scale</td><td class=col-type><a class="entity-link deco" href=/ref/type/float.html>float</a></td></tr><tr class=row-velocity><td class=col-name>velocity</td><td class=col-type><a class="entity-link deco" href=/ref/type/float.html>float</a></td></tr><tr class=row-state><td class=col-name>state</td><td class=col-type><a class="entity-link deco" href=/ref/enum/UserInputState.html>UserInputState</a></td></tr><tr class=row-gameProcessedEvent><td class=col-name>gameProcessedEvent</td><td class=col-type><a class="entity-link deco" href=/ref/type/bool.html>bool</a></td></tr></tbody></table><div class=docs><p>This event fires when a user performs a pinch gesture on the screen of a
-<a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><p>Note that this event only fires when the Roblox client window is in focus.
+<a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><h4>About gameProcessedEvent</h4><p><code>gameProcessedEvent</code> is <code>true</code> only when a UI element in your experience's
+UI or in Roblox's core UI sank the gesture. This requires an
+<a href=/ref/class/GuiObject.html#member-Active>Active</a> element under the gesture and a connected
+gesture event on any <a href=/ref/class/GuiObject.html>GuiObject</a> in the same <a href=/ref/class/ScreenGui.html>ScreenGui</a>. For
+example, that connection can use <a href=/ref/class/GuiObject.html#member-TouchTap>TouchTap</a> or
+<a href=/ref/class/GuiObject.html#member-TouchPan>TouchPan</a>. Connections on
+<a href=/ref/class/UserInputService.html>UserInputService</a> do not count.</p><p>Without a <a href=/ref/class/GuiObject.html>GuiObject</a> gesture connection, <code>gameProcessedEvent</code>
+remains <code>false</code>, even when the gesture scrolls a <a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a>.
+<a href=/ref/class/GuiButton.html>GuiButtons</a> are active by default, but <a href=/ref/class/Frame.html>Frame</a> and
+<a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a> are not.</p><p>Note that this event only fires when the Roblox client window is in focus.
 It will not fire when the window is minimized.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>7</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Event data-field=ThreadSafety><a class="history-tag changed" href=/ref/updates/2021.html#version-49b4e2a90c9a455c-3091 title="Changed on 2021-01-15T15:56:17-08:00
 v0.462.0.416719
 version-49b4e2a90c9a455c">462</a>
@@ -4085,7 +4121,16 @@ Change Security of <a class="entity-link deco" href=/ref/class/UserInputService.
 v0.113.0.36052
 version-e96db44aa3a848f3">113</a>
 Add <a class="entity-link deco" href=/ref/class/UserInputService.html#member-TouchPinch><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchPinch</a></li></ul></details></section><section id=member-TouchRotate class=set><header><h3><span class=picture title=Event data-type=Event><span class=icon style="--light:url('/ref/icons/light/ACEvent_hu_518570ccdd589bbc.png');--dark:url('/ref/icons/dark/ACEvent_hu_4842df059a1b804b.png')"></span></span>TouchRotate<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/UserInputService#TouchRotate target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>5</span>)</th></tr></thead><tbody><tr class=row-touchPositions><td class=col-name>touchPositions</td><td class=col-type><a class="entity-link deco" href=/ref/type/Array.html>Array</a></td></tr><tr class=row-rotation><td class=col-name>rotation</td><td class=col-type><a class="entity-link deco" href=/ref/type/float.html>float</a></td></tr><tr class=row-velocity><td class=col-name>velocity</td><td class=col-type><a class="entity-link deco" href=/ref/type/float.html>float</a></td></tr><tr class=row-state><td class=col-name>state</td><td class=col-type><a class="entity-link deco" href=/ref/enum/UserInputState.html>UserInputState</a></td></tr><tr class=row-gameProcessedEvent><td class=col-name>gameProcessedEvent</td><td class=col-type><a class="entity-link deco" href=/ref/type/bool.html>bool</a></td></tr></tbody></table><div class=docs><p>This event fires when a user rotates two fingers on the screen of a
-<a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><p>Note that this event only fires when the Roblox client window is in focus.
+<a href=/ref/class/UserInputService.html#member-TouchEnabled>TouchEnabled</a> device.</p><h4>About gameProcessedEvent</h4><p><code>gameProcessedEvent</code> is <code>true</code> only when a UI element in your experience's
+UI or in Roblox's core UI sank the gesture. This requires an
+<a href=/ref/class/GuiObject.html#member-Active>Active</a> element under the gesture and a connected
+gesture event on any <a href=/ref/class/GuiObject.html>GuiObject</a> in the same <a href=/ref/class/ScreenGui.html>ScreenGui</a>. For
+example, that connection can use <a href=/ref/class/GuiObject.html#member-TouchTap>TouchTap</a> or
+<a href=/ref/class/GuiObject.html#member-TouchPan>TouchPan</a>. Connections on
+<a href=/ref/class/UserInputService.html>UserInputService</a> do not count.</p><p>Without a <a href=/ref/class/GuiObject.html>GuiObject</a> gesture connection, <code>gameProcessedEvent</code>
+remains <code>false</code>, even when the gesture scrolls a <a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a>.
+<a href=/ref/class/GuiButton.html>GuiButtons</a> are active by default, but <a href=/ref/class/Frame.html>Frame</a> and
+<a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a> are not.</p><p>Note that this event only fires when the Roblox client window is in focus.
 It will not fire when the window is minimized.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>7</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Event data-field=ThreadSafety><a class="history-tag changed" href=/ref/updates/2021.html#version-49b4e2a90c9a455c-3092 title="Changed on 2021-01-15T15:56:17-08:00
 v0.462.0.416719
 version-49b4e2a90c9a455c">462</a>
@@ -4193,7 +4238,16 @@ Add <a class="entity-link deco" href=/ref/class/UserInputService.html#member-Tou
 device when a user places their finger(s) down on the screen, pans across
 the screen, and lifts their finger(s) off with a certain speed of
 movement.</p><p>For more precise tracking of touch input movement, use
-<a href=/ref/class/UserInputService.html#member-TouchMoved>TouchMoved</a>.</p><p>Note that this event only fires when the Roblox client window is in focus.
+<a href=/ref/class/UserInputService.html#member-TouchMoved>TouchMoved</a>.</p><h4>About gameProcessedEvent</h4><p><code>gameProcessedEvent</code> is <code>true</code> only when a UI element in your experience's
+UI or in Roblox's core UI sank the gesture. This requires an
+<a href=/ref/class/GuiObject.html#member-Active>Active</a> element under the gesture and a connected
+gesture event on any <a href=/ref/class/GuiObject.html>GuiObject</a> in the same <a href=/ref/class/ScreenGui.html>ScreenGui</a>. For
+example, that connection can use <a href=/ref/class/GuiObject.html#member-TouchTap>TouchTap</a> or
+<a href=/ref/class/GuiObject.html#member-TouchPan>TouchPan</a>. Connections on
+<a href=/ref/class/UserInputService.html>UserInputService</a> do not count.</p><p>Without a <a href=/ref/class/GuiObject.html>GuiObject</a> gesture connection, <code>gameProcessedEvent</code>
+remains <code>false</code>, even when the gesture scrolls a <a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a>.
+<a href=/ref/class/GuiButton.html>GuiButtons</a> are active by default, but <a href=/ref/class/Frame.html>Frame</a> and
+<a href=/ref/class/ScrollingFrame.html>ScrollingFrame</a> are not.</p><p>Note that this event only fires when the Roblox client window is in focus.
 It will not fire when the window is minimized.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>6</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Event data-field=ThreadSafety><a class="history-tag changed" href=/ref/updates/2021.html#version-49b4e2a90c9a455c-3094 title="Changed on 2021-01-15T15:56:17-08:00
 v0.462.0.416719
 version-49b4e2a90c9a455c">462</a>

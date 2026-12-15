@@ -4046,11 +4046,12 @@ returns <code>false</code>. For example, when the
 <a href=/ref/enum/AvatarSettingsCollisionMode.html>SingleCollider</a> collider
 does the character's colliding, they return whether the rules make body
 parts collidable on death. When the rules turn off body-part collision on
-death, they return <code>false</code>. When the character's avatar collider keeps
-body parts from colliding on death, as legacy R6 colliders do, they return
-<code>false</code>, except a <a href=/ref/class/MeshPart.html>MeshPart</a> head which returns <code>fallback</code>. When the
-rules keep the humanoid's normal death collision, every part returns
-<code>fallback</code>.</p><p>Every other part always returns <code>fallback</code>, including parts of R6
+death, they return <code>false</code>. When the rules leave the normal Dead state in
+control, the head, torso, and limbs return <code>fallback</code>; <code>HumanoidRootPart</code>
+returns <code>false</code> if an avatar collider is active, and <code>fallback</code> otherwise.
+If the rules request body-part collisions on death but an avatar
+collider's Dead override keeps them off, the head returns <code>fallback</code> and
+the other body parts return <code>false</code>.</p><p>Every other part always returns <code>fallback</code>, including parts of R6
 characters, the avatar collider, accessories, tools, custom parts, and
 parts that aren't children of the humanoid's character. Body parts are
 recognized by name. Errors if <code>part</code> is nil.</p><p>The answer doesn't depend on the humanoid's current state, so it can be
