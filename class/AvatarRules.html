@@ -185,10 +185,15 @@ character with it.</li><li>Parent it to a <a href=/ref/class/HumanoidDescription
 the tree is used whenever that description is applied. The description can
 have at most one <strong>AvatarRules</strong> child.</li></ul><p>An applied tree replaces the experience's Avatar Settings for that character.
 It isn't merged with them, so a category the tree omits uses that category's
-default values rather than the experience's settings.</p><p>Rules are read only when they're applied. Changing a property afterward
+default values rather than the experience's settings. The exception is the rig
+type: a character loaded with a tree that has no <a href=/ref/class/AvatarBodyRules.html>AvatarBodyRules</a>
+spawns with the experience's avatar type.</p><p>Rules are read only when they're applied. Changing a property afterward
 doesn't affect characters that already have the rules; apply the tree again or
-respawn the character.</p><p>The properties on these objects take effect only on characters with an R15
-rig.</p><p>Instead of an <strong>AvatarRules</strong> instance, both methods also accept a table with
+respawn the character.</p><p><a href=/ref/class/AvatarBodyRules.html#member-AvatarType>AvatarBodyRules.AvatarType</a> picks the rig a character spawns with. On a
+character with an R6 rig, only the body part overrides on
+<a href=/ref/class/AvatarBodyRules.html>AvatarBodyRules</a> and the classic clothing overrides on
+<a href=/ref/class/AvatarClothingRules.html>AvatarClothingRules</a> take effect. Every other property takes effect
+only on characters with an R15 rig.</p><p>Instead of an <strong>AvatarRules</strong> instance, both methods also accept a table with
 the same structure, keyed by class and property name:</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td class=_lntd><pre class="_chroma _light"><span class=_lnt> 1
 </span><span class=_lnt> 2
 </span><span class=_lnt> 3

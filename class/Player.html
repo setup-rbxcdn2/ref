@@ -6782,7 +6782,10 @@ Add <a class="entity-link deco" href=/ref/class/Player.html#member-IsInGroupAsyn
 <a href=/ref/enum/VerifiedLevel.html>VerifiedLevel.Low</a>. Note that this is a distinct check from the
 verified badge.</p><p>Verification uses concrete, real-world signals, including, but not limited
 to, phone number or government ID verification.</p><p>When implementing <code>IsVerified</code>, exercise caution to ensure that the
-implementation does not inadvertently block all unverified users.</p><p>Note that the method can only be called on the backend server. Calling it
+implementation does not inadvertently block all unverified users.</p><p>If a player doesn't meet the level that a feature requires, tell them that
+the feature needs a verified account and that they can verify from
+<strong>Settings</strong> > <strong>Account Info</strong> on Roblox. See <a href=/ref/enum/VerifiedLevel.html>VerifiedLevel</a> for
+what each level means.</p><p>Note that the method can only be called on the backend server. Calling it
 client-side results in an error. Additionally, this method will always
 return <code>false</code> in Studio.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>2</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Function data-field=Parameters><a class="history-tag changed" href=/ref/updates/2026.html#version-b2d03e4efaa04174-69 title="Changed on 2026-08-05T12:35:21-07:00
 v0.733.0.7330989
@@ -7032,12 +7035,15 @@ Add <a class="entity-link deco deprecated sec-LocalUserSecurity" href=/ref/class
 <a href=/ref/class/Player.html#member-LoadCharacterAsync>LoadCharacterAsync()</a>, with the
 player's own avatar, but applies <code>avatarRules</code> in place of the
 experience's <a href=https://create.roblox.com/docs/studio/avatar-settings>Avatar Settings</a>. A
-category that <code>avatarRules</code> omits uses that category's default values. It
-can only be called from the server.</p><p><code>avatarRules</code> can be an <a href=/ref/class/AvatarRules.html>AvatarRules</a> instance or a table with the
+category that <code>avatarRules</code> omits uses that category's default values,
+except the rig type described below. It can only be called from the
+server.</p><p><code>avatarRules</code> can be an <a href=/ref/class/AvatarRules.html>AvatarRules</a> instance or a table with the
 same structure, keyed by class and property name, as described in
 <a href=/ref/class/Humanoid.html#member-ApplyAvatarRulesAsync>Humanoid:ApplyAvatarRulesAsync()</a>. The method raises an error if
-<code>avatarRules</code> is <code>nil</code> or isn't a valid tree.</p><p>Without a <code>StarterCharacter</code>, the character is always loaded as R15. The
-rules aren't applied when <a href=/ref/class/StarterPlayer.html#member-LoadCharacterAppearance>StarterPlayer.LoadCharacterAppearance</a> or
+<code>avatarRules</code> is <code>nil</code> or isn't a valid tree.</p><p>Without a <code>StarterCharacter</code>, the character's rig type follows
+<a href=/ref/class/AvatarBodyRules.html#member-AvatarType>AvatarBodyRules.AvatarType</a> in <code>avatarRules</code>, or the experience's
+avatar type when <code>avatarRules</code> has no <a href=/ref/class/AvatarBodyRules.html>AvatarBodyRules</a>. The rules
+aren't applied when <a href=/ref/class/StarterPlayer.html#member-LoadCharacterAppearance>StarterPlayer.LoadCharacterAppearance</a> or
 <a href=/ref/class/Player.html#member-CanLoadCharacterAppearance>CanLoadCharacterAppearance</a> is
 <code>false</code>, or when the experience uses a <code>StarterCharacter</code>. The rules apply
 to this spawn only: later spawns, including automatic respawns, use the
@@ -7138,7 +7144,14 @@ Change ThreadSafety of <a class="entity-link deco deprecated" href=/ref/class/Pl
 v0.363.0.258465
 version-611b181e41fb4b47">363</a>
 Add <a class="entity-link deco deprecated" href=/ref/class/Player.html#member-LoadCharacterWithHumanoidDescription><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>LoadCharacterWithHumanoidDescription</a></li></ul></details><div class=tags>Tags: [Yields, Deprecated]</div></section><section id=member-LoadCharacterWithHumanoidDescriptionAsync class=set><header><h3><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>LoadCharacterWithHumanoidDescriptionAsync<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/Player#LoadCharacterWithHumanoidDescriptionAsync target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>2</span>)</th><th class=col-default>Default</th></tr></thead><tbody><tr class=row-humanoidDescription><td class=col-name>humanoidDescription</td><td class=col-type><a class="entity-link deco" href=/ref/class/HumanoidDescription.html>HumanoidDescription</a></td><td class=col-default><span class=api-none></span></td></tr><tr class=row-assetTypeVerification><td class=col-name>assetTypeVerification</td><td class=col-type><a class="entity-link deco" href=/ref/enum/AssetTypeVerification.html>AssetTypeVerification</a></td><td class=col-default><a class="entity-link deco" href=/ref/enum/AssetTypeVerification.html#member-Default><span class=picture title=EnumItem data-type=EnumItem><span class=icon style="--light:url('/ref/icons/light/EnumMember_hu_c381802548dfd0de.png');--dark:url('/ref/icons/light/EnumMember_hu_1358ad6eafa04632.png')"></span></span>Default</a></td></tr></tbody><thead><tr><th class=col-return colspan=3>Returns (<span class=element-count>1</span>)</th></tr></thead><tbody><tr><td class=col-return colspan=3><a class="entity-link deco" href=/ref/type/null.html><span class=picture title="Primitive type" data-type=Type><span class=icon style="--light:url('/ref/icons/light/Value.png');--dark:url('/ref/icons/dark/Value.png')"></span></span>null</a></td></tr></tbody></table><div class=docs><p>This method spawns a player character with everything equipped in the
-passed in <a href=/ref/class/HumanoidDescription.html>HumanoidDescription</a>.</p><p>After calling this method for an individual player, it is not recommended
+passed in <a href=/ref/class/HumanoidDescription.html>HumanoidDescription</a>.</p><p>This method always applies avatar rules to the character. If the
+description's
+<a href=/ref/class/HumanoidDescription.html#member-UseAvatarSettings>UseAvatarSettings</a> is <code>true</code>
+and it has an <a href=/ref/class/AvatarRules.html>AvatarRules</a> child, that child is used in place of
+the experience's <a href=https://create.roblox.com/docs/studio/avatar-settings>Avatar Settings</a>.
+Otherwise, including whenever <code>UseAvatarSettings</code> is <code>false</code>, the
+experience's Avatar Settings are applied and any <a href=/ref/class/AvatarRules.html>AvatarRules</a> child
+is ignored.</p><p>After calling this method for an individual player, it is not recommended
 to call it again for the same player until after that player's
 <a href=/ref/class/Player.html#member-CharacterAppearanceLoaded>CharacterAppearanceLoaded</a> event
 has fired.</p><p>See also

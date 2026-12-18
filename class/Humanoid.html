@@ -3148,11 +3148,12 @@ listing every problem and applies nothing.</p><div class="_chroma _light"><table
 </span></span><span class=_line><span class=_cl>		<span class=_p>})</span>
 </span></span><span class=_line><span class=_cl>	<span class=_kr>end</span><span class=_p>)</span>
 </span></span><span class=_line><span class=_cl><span class=_kr>end</span><span class=_p>)</span>
-</span></span></code></pre></td></tr></tbody></table></div><p>Applying rules doesn't change the character's rig type, and the properties
-on the rules objects have no effect on an R6 rig. The rules aren't kept:
-when the character respawns, or a <a href=/ref/class/HumanoidDescription.html>HumanoidDescription</a> is applied
-with <a href=/ref/class/HumanoidDescription.html#member-UseAvatarSettings>UseAvatarSettings</a> set
-to <code>true</code>, the experience's Avatar Settings, or that description's own
+</span></span></code></pre></td></tr></tbody></table></div><p>Applying rules doesn't change the character's rig type, and on an R6 rig
+only the body part and classic clothing overrides take effect. The rules
+aren't kept: when the character respawns, or a <a href=/ref/class/HumanoidDescription.html>HumanoidDescription</a>
+is applied with
+<a href=/ref/class/HumanoidDescription.html#member-UseAvatarSettings>UseAvatarSettings</a> set to
+<code>true</code>, the experience's Avatar Settings, or that description's own
 <a href=/ref/class/AvatarRules.html>AvatarRules</a> child, are used instead.</p><p>This method raises an error if:</p><ul><li><code>avatarRules</code> isn't a valid <a href=/ref/class/AvatarRules.html>AvatarRules</a> tree, or the table
 describing one is invalid. See <a href=/ref/class/AvatarRules.html>AvatarRules</a> for what a valid tree
 contains.</li><li>The character is R15 and has no <code>HumanoidRootPart</code>.</li><li>It's called from a client on a <a href=/ref/class/Humanoid.html>Humanoid</a> that the server created.
@@ -3272,7 +3273,13 @@ version-02a48b5b924048f2">366</a>
 Add <a class="entity-link deco deprecated" href=/ref/class/Humanoid.html#member-ApplyDescription><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>ApplyDescription</a></li></ul></details><div class=tags>Tags: [Yields, Deprecated]</div></section><section id=member-ApplyDescriptionAsync class=set><header><h3><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>ApplyDescriptionAsync<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/Humanoid#ApplyDescriptionAsync target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>2</span>)</th><th class=col-default>Default</th></tr></thead><tbody><tr class=row-humanoidDescription><td class=col-name>humanoidDescription</td><td class=col-type><a class="entity-link deco" href=/ref/class/HumanoidDescription.html>HumanoidDescription</a></td><td class=col-default><span class=api-none></span></td></tr><tr class=row-assetTypeVerification><td class=col-name>assetTypeVerification</td><td class=col-type><a class="entity-link deco" href=/ref/enum/AssetTypeVerification.html>AssetTypeVerification</a></td><td class=col-default><a class="entity-link deco" href=/ref/enum/AssetTypeVerification.html#member-Default><span class=picture title=EnumItem data-type=EnumItem><span class=icon style="--light:url('/ref/icons/light/EnumMember_hu_c381802548dfd0de.png');--dark:url('/ref/icons/light/EnumMember_hu_1358ad6eafa04632.png')"></span></span>Default</a></td></tr></tbody><thead><tr><th class=col-return colspan=3>Returns (<span class=element-count>1</span>)</th></tr></thead><tbody><tr><td class=col-return colspan=3><a class="entity-link deco" href=/ref/type/null.html><span class=picture title="Primitive type" data-type=Type><span class=icon style="--light:url('/ref/icons/light/Value.png');--dark:url('/ref/icons/dark/Value.png')"></span></span>null</a></td></tr></tbody></table><div class=docs><p>This yielding method makes the character's look match that of the passed
 in <a href=/ref/class/HumanoidDescription.html>HumanoidDescription</a>. A copy of the passed
 <a href=/ref/class/HumanoidDescription.html>HumanoidDescription</a> is cached as the <a href=/ref/class/HumanoidDescription.html>HumanoidDescription</a>
-for the <a href=/ref/class/Humanoid.html>Humanoid</a>.</p><p>This method is optimized through making the assumption that only this
+for the <a href=/ref/class/Humanoid.html>Humanoid</a>.</p><p>If the description's
+<a href=/ref/class/HumanoidDescription.html#member-UseAvatarSettings>UseAvatarSettings</a> is <code>true</code>,
+avatar rules are also applied: the description's <a href=/ref/class/AvatarRules.html>AvatarRules</a> child
+if it has one, or the experience's
+<a href=https://create.roblox.com/docs/studio/avatar-settings>Avatar Settings</a> otherwise. If it's
+<code>false</code>, no avatar rules are applied and any <a href=/ref/class/AvatarRules.html>AvatarRules</a> child is
+ignored.</p><p>This method is optimized through making the assumption that only this
 method is used to change the appearance of the character, and no changes
 are made through other means between calls. If changes are made to the
 character between calls, then this method may not make the character

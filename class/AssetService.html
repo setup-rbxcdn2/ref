@@ -1405,7 +1405,212 @@ Change Parameters of <a class="entity-link deco" href=/ref/class/AssetService.ht
 <span class=col-value><span class="parameters open">(</span><span class="parameters parameter">player: <a class="entity-link deco unbrowsable" href=/ref/class/Instance.html>Instance</a><span class="parameters sep">, </span></span><span class="parameters parameter">placeName: <a class="entity-link deco" href=/ref/type/string.html>string</a><span class="parameters sep">, </span></span><span class="parameters parameter">templatePlaceID: <a class="entity-link deco" href=/ref/type/int64.html>int64</a><span class="parameters sep">, </span></span><span class="parameters parameter">description: <a class="entity-link deco" href=/ref/type/string.html>string</a> = <span class=api-string></span></span><span class="parameters close">)</span></span></span></span></li><li class=filter-element data-entity=Function><a class="history-tag added" href=/ref/updates/2014.html#version-7cb30356092f43ac-1 title="Added on 2014-02-19T23:47:29-08:00
 v0.138.0.43576
 version-7cb30356092f43ac">138</a>
-Add <a class="entity-link deco" href=/ref/class/AssetService.html#member-CreatePlaceInPlayerInventoryAsync><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>CreatePlaceInPlayerInventoryAsync</a></li></ul></details><div class=tags>Tags: [Yields]</div></section><section id=member-CreatePlatformContentAsync class=set><header><h3><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>CreatePlatformContentAsync<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/AssetService#CreatePlatformContentAsync target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>3</span>)</th></tr></thead><tbody><tr class=row-object><td class=col-name>object</td><td class=col-type><a class="entity-link deco" href=/ref/class/Object.html>Object</a></td></tr><tr class=row-assetType><td class=col-name>assetType</td><td class=col-type><a class="entity-link deco" href=/ref/enum/AssetType.html>AssetType</a></td></tr><tr class=row-options><td class=col-name>options</td><td class=col-type><a class="entity-link deco" href=/ref/type/Dictionary.html>Dictionary?</a></td></tr></tbody><thead><tr><th class=col-return colspan=3>Returns (<span class=element-count>1</span>)</th></tr></thead><tbody><tr><td class=col-return colspan=3><a class="entity-link deco" href=/ref/type/Content.html><span class=picture title="DataType type" data-type=Type><span class=icon style="--light:url('/ref/icons/light/ACCodeSnippet.png');--dark:url('/ref/icons/dark/ACCodeSnippet.png')"></span></span>Content</a></td></tr></tbody></table><div class=docs><span class=no-desc></span></div><div class=status-list><div class="status-box medium"><span class=header>This function yields.</span> It will block the calling thread until completion.</div></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>1</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Function><a class="history-tag added" href=/ref/updates/2026.html#version-9b2d1d8c74404035-3 title="Added on 2026-12-14T13:30:38-08:00
+Add <a class="entity-link deco" href=/ref/class/AssetService.html#member-CreatePlaceInPlayerInventoryAsync><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>CreatePlaceInPlayerInventoryAsync</a></li></ul></details><div class=tags>Tags: [Yields]</div></section><section id=member-CreatePlatformContentAsync class=set><header><h3><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>CreatePlatformContentAsync<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/AssetService#CreatePlatformContentAsync target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>3</span>)</th></tr></thead><tbody><tr class=row-object><td class=col-name>object</td><td class=col-type><a class="entity-link deco" href=/ref/class/Object.html>Object</a></td></tr><tr class=row-assetType><td class=col-name>assetType</td><td class=col-type><a class="entity-link deco" href=/ref/enum/AssetType.html>AssetType</a></td></tr><tr class=row-options><td class=col-name>options</td><td class=col-type><a class="entity-link deco" href=/ref/type/Dictionary.html>Dictionary?</a></td></tr></tbody><thead><tr><th class=col-return colspan=3>Returns (<span class=element-count>1</span>)</th></tr></thead><tbody><tr><td class=col-return colspan=3><a class="entity-link deco" href=/ref/type/Content.html><span class=picture title="DataType type" data-type=Type><span class=icon style="--light:url('/ref/icons/light/ACCodeSnippet.png');--dark:url('/ref/icons/dark/ACCodeSnippet.png')"></span></span>Content</a></td></tr></tbody></table><div class=docs><p>Publishes <code>object</code> as a new Roblox asset of type <code>assetType</code>, or as a new
+version of the asset given by <code>options.UpdateTarget</code>. The method returns
+<a href=/ref/type/Content.html>Content</a> pinned to the version it created, such as
+<code>rbxassetid://123&amp;version=1</code>. You can assign the result to a
+<a href=/ref/type/Content.html>Content</a> property such as <a href=/ref/class/MeshPart.html#member-MeshContent>MeshPart.MeshContent</a>, pass it
+to another API that accepts <a href=/ref/type/Content.html>Content</a>, or pass it back as
+<code>UpdateTarget</code>.</p><p>This method replaces <a href=/ref/class/AssetService.html#member-CreateAssetAsync>AssetService:CreateAssetAsync()</a> and
+<a href=/ref/class/AssetService.html#member-CreateAssetVersionAsync>AssetService:CreateAssetVersionAsync()</a>. It doesn't prompt the user
+before it uploads, except for the one-time permission prompt for Creator
+Store plugins (see <strong>Security</strong>).</p><p>A successful call returns one new asset or version of <code>assetType</code>, and
+also publishes the assets described in
+<a href=https://create.roblox.com/docs/reference/engine/classes#derived-data-and-nested-content>Derived Data and Nested Content</a>.</p><h4>Asset Types</h4><table><thead><tr><th><code>assetType</code></th><th><code>object</code></th><th>New asset</th><th><code>UpdateTarget</code></th></tr></thead><tbody><tr><td>Model</td><td>any <a href=/ref/class/Instance.html>Instance</a></td><td>Yes</td><td>Studio only</td></tr><tr><td>Plugin</td><td>any <a href=/ref/class/Instance.html>Instance</a></td><td>Yes</td><td>Studio only</td></tr><tr><td>Animation</td><td>any <a href=/ref/class/AnimationClip.html>AnimationClip</a></td><td>Yes</td><td>Studio only</td></tr><tr><td>Mesh</td><td><a href=/ref/class/EditableMesh.html>EditableMesh</a></td><td>Yes</td><td>Not yet supported</td></tr><tr><td>Image</td><td><a href=/ref/class/EditableImage.html>EditableImage</a></td><td>Yes</td><td>Not yet supported</td></tr><tr><td>Audio</td><td><a href=/ref/class/AudioTextToSpeech.html>AudioTextToSpeech</a></td><td>Studio only</td><td>Not yet supported</td></tr></tbody></table><p><code>UpdateTarget</code> on a type that doesn't support versions yet raises
+<code>InvalidArgument</code>.</p><h4>Publishing a New Version</h4><p>Set <code>options.UpdateTarget</code> to the asset that gets the new version:</p><ul><li><code>UpdateTarget</code> accepts a URI-backed <a href=/ref/type/Content.html>Content</a> or an
+<code>rbxassetid</code> string. Only the asset ID is used; any <code>&amp;version=</code> is
+ignored, so you can pass an earlier result of this method or the value
+of a <a href=/ref/type/Content.html>Content</a> property directly.</li><li>A non-URI <a href=/ref/type/Content.html>Content</a>, a scheme other than <code>rbxassetid</code>, or a URI
+without a positive asset ID raises <code>InvalidArgument</code>.</li><li><code>UpdateTarget</code> isn't available in Open Cloud Luau tasks yet and raises
+<code>UnsupportedContext</code> there; Open Cloud pipelines should keep using
+<a href=/ref/class/AssetService.html#member-CreateAssetVersionAsync>AssetService:CreateAssetVersionAsync()</a> for new versions for now.</li><li>The caller needs permission to edit the target asset. A target that the
+caller can't edit, or that doesn't exist, raises <code>PermissionDenied</code>. A
+target of a different type than <code>assetType</code> raises <code>InvalidArgument</code>
+with <code>Argument</code> set to <code>"UpdateTarget"</code>.</li><li>The new version keeps the asset's creator, name, description, and
+package setting. The engine uses the target asset's creator for
+permission checks and as the owner of any side assets and nested assets
+it publishes.</li></ul><h4>Security</h4><table><thead><tr><th>Caller</th><th>Access</th></tr></thead><tbody><tr><td>Command bar</td><td>Allowed.</td></tr><tr><td>Local plugins</td><td>Allowed when the Studio setting <strong>Allow Local Plugins To Create Assets</strong> is on. The setting is off by default and covers all local plugins.</td></tr><tr><td>Creator Store plugins</td><td>Allowed after the user allows the plugin. The first call raises <code>NotAllowed</code> with <code>Reason</code> set to <code>"Prompted"</code>, and Studio asks the user whether to allow the plugin to create and update assets on Roblox. The call doesn't wait for the answer. Calls made while the prompt is open raise <code>NotAllowed</code> with <code>Reason</code> set to <code>"Declined"</code>. After the user selects <strong>Allow</strong>, later calls succeed. Dismissing the prompt counts as <strong>Don't allow</strong>. Studio saves the answer per user and plugin, and the user can change it in <strong>Manage Plugins</strong>. The answer also applies to <a href=/ref/class/AssetService.html#member-CreateAssetAsync>AssetService:CreateAssetAsync()</a> and <a href=/ref/class/AssetService.html#member-CreateAssetVersionAsync>AssetService:CreateAssetVersionAsync()</a>.</td></tr><tr><td>MCP</td><td>Follows the user's Open Cloud <code>asset:write</code> permission in Assistant permissions for the current experience, which the default Balanced preset includes. When it isn't granted, this method raises <code>NotAllowed</code> with <code>Reason</code> set to <code>"Declined"</code> (<code>"Unavailable"</code> when Studio can't read the user's Assistant permissions), and <a href=/ref/class/AssetService.html#member-CreateAssetAsync>AssetService:CreateAssetAsync()</a> and <a href=/ref/class/AssetService.html#member-CreateAssetVersionAsync>AssetService:CreateAssetVersionAsync()</a> raise a string error; both messages name <code>asset:write</code>.</td></tr><tr><td>Roblox built-in plugins, including Assistant</td><td>Allowed.</td></tr><tr><td>Open Cloud Luau tasks</td><td>Allowed. The task publishes with its own credentials, and <code>CreatorId</code> is required for new assets.</td></tr><tr><td>Experiences</td><td>Not available. The call raises <code>UnsupportedContext</code>.</td></tr></tbody></table><h4>Errors</h4><p>Failures inside the method raise a Structured Error: a table with a <code>Code</code>
+string, a <code>Message</code> string, and the extra fields listed below. Call the
+method with <code>pcall()</code> and branch on <code>Code</code>. <code>Message</code> gives the detail,
+including the reason the Roblox backend returned. Its text may change, so
+don't parse it.</p><table><thead><tr><th><code>Code</code></th><th>When</th><th>Extra fields</th></tr></thead><tbody><tr><td><code>UnsupportedContext</code></td><td>The call isn't made in Studio's Edit or Standalone <a href=/ref/class/DataModel.html>DataModel</a> or in an Open Cloud Luau task, for example in an experience or a play test. Also raised for callers that run with an execution grant, such as some MCP executions, for Audio outside Studio, and for <code>UpdateTarget</code> in Open Cloud Luau tasks.</td><td></td></tr><tr><td><code>NotAllowed</code></td><td>The local-plugin setting is off, the user hasn't allowed this Creator Store plugin, or MCP code runs without <code>asset:write</code>.</td><td><code>Reason</code>: <code>"SettingOff"</code>, <code>"Prompted"</code>, <code>"Declined"</code>, or <code>"Unavailable"</code> (Studio couldn't load a plugin's saved answers, or couldn't read the user's Assistant permissions for MCP code).</td></tr><tr><td><code>InvalidArgument</code></td><td>An unsupported pair of object and asset type, an unknown, mistyped, or inapplicable option, a missing name or creator, an invalid <code>UpdateTarget</code>, or nested content that can't be published.</td><td><code>Argument</code>: <code>"object"</code> for a <code>nil</code> object, a mismatch between object and type, or rejected nested content; <code>"assetType"</code> for an unsupported type; otherwise the name of the option at fault.</td></tr><tr><td><code>RateLimited</code></td><td>Studio's per-minute upload limit is reached, or the Roblox backend rate-limited the request. The Studio limit is shared by all callers in the session, and Audio has a lower limit of its own.</td><td><code>RetryAfter</code>: a <code>number</code> of seconds until Studio's per-minute limit admits the upload. Not set when the backend rate-limited the request.</td></tr><tr><td><code>TooLarge</code></td><td>The upload exceeds the size limit of the current context or of the backend. In Open Cloud Luau tasks, an upload of 20 MiB or more raises this error.</td><td></td></tr><tr><td><code>PermissionDenied</code></td><td>The Roblox backend refused the request: the caller can't create assets for that creator, or can't edit or find the <code>UpdateTarget</code> asset.</td><td></td></tr><tr><td><code>ContentRejected</code></td><td>Validation or moderation rejected the asset during upload. Moderation after the call works as for any other asset.</td><td></td></tr><tr><td><code>UploadFailed</code></td><td>A backend or network failure.</td><td><code>Retryable</code>: a best-effort hint. <code>true</code> when the upload failed before the backend could accept it; <code>false</code> when the backend may have accepted it, so a retry could create a second asset, for example when checking the upload status timed out.</td></tr></tbody></table><p>Some calls are rejected before the method runs and raise a string error
+instead: a script without the <code>AssetCreateUpdate</code> capability, and a call
+with an argument of the wrong Luau type.</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td class=_lntd><pre class="_chroma _light"><span class=_lnt> 1
+</span><span class=_lnt> 2
+</span><span class=_lnt> 3
+</span><span class=_lnt> 4
+</span><span class=_lnt> 5
+</span><span class=_lnt> 6
+</span><span class=_lnt> 7
+</span><span class=_lnt> 8
+</span><span class=_lnt> 9
+</span><span class=_lnt>10
+</span><span class=_lnt>11
+</span><span class=_lnt>12
+</span><span class=_lnt>13
+</span><span class=_lnt>14
+</span><span class=_lnt>15
+</span><span class=_lnt>16
+</span><span class=_lnt>17
+</span><span class=_lnt>18
+</span><span class=_lnt>19
+</span><span class=_lnt>20
+</span><span class=_lnt>21
+</span><span class=_lnt>22
+</span><span class=_lnt>23
+</span><span class=_lnt>24
+</span><span class=_lnt>25
+</span><span class=_lnt>26
+</span><span class=_lnt>27
+</span><span class=_lnt>28
+</span><span class=_lnt>29
+</span><span class=_lnt>30
+</span><span class=_lnt>31
+</span><span class=_lnt>32
+</span><span class=_lnt>33
+</span><span class=_lnt>34
+</span><span class=_lnt>35
+</span><span class=_lnt>36
+</span><span class=_lnt>37
+</span><span class=_lnt>38
+</span><span class=_lnt>39
+</span></pre></td><td class=_lntd><pre class="_chroma _light"><code><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>AssetService</span> <span class=_o>=</span> <span class=_n>game</span><span class=_p>:</span><span class=_n>GetService</span><span class=_p>(</span><span class=_s2>&#34;AssetService&#34;</span><span class=_p>)</span>
+</span></span><span class=_line><span class=_cl>
+</span></span><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_kr>function</span> <span class=_nf>publishModel</span><span class=_p>(</span><span class=_n>model</span><span class=_p>:</span> <span class=_n>Model</span><span class=_p>):</span> <span class=_n>Content</span><span class=_err>?</span>
+</span></span><span class=_line><span class=_cl>	<span class=_kr>for</span> <span class=_n>_</span> <span class=_o>=</span> <span class=_mi>1</span><span class=_p>,</span> <span class=_mi>3</span> <span class=_kr>do</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kd>local</span> <span class=_n>ok</span><span class=_p>,</span> <span class=_n>result</span> <span class=_o>=</span> <span class=_n>pcall</span><span class=_p>(</span><span class=_n>AssetService.CreatePlatformContentAsync</span><span class=_p>,</span> <span class=_n>AssetService</span><span class=_p>,</span> <span class=_n>model</span><span class=_p>,</span> <span class=_n>Enum.AssetType</span><span class=_p>.</span><span class=_n>Model</span><span class=_p>,</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>Name</span> <span class=_o>=</span> <span class=_n>model.Name</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_p>})</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>if</span> <span class=_n>ok</span> <span class=_kr>then</span>
+</span></span><span class=_line><span class=_cl>			<span class=_kr>return</span> <span class=_n>result</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>end</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>if</span> <span class=_n>typeof</span><span class=_p>(</span><span class=_n>result</span><span class=_p>)</span> <span class=_o>~=</span> <span class=_s2>&#34;table&#34;</span> <span class=_kr>then</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>warn</span><span class=_p>(</span><span class=_err>`</span><span class=_n>publish</span> <span class=_n>rejected</span><span class=_p>:</span> <span class=_p>{</span><span class=_n>result</span><span class=_p>}</span><span class=_err>`</span><span class=_p>)</span>
+</span></span><span class=_line><span class=_cl>			<span class=_kr>return</span> <span class=_kc>nil</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>end</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>if</span> <span class=_n>result.Code</span> <span class=_o>==</span> <span class=_s2>&#34;RateLimited&#34;</span> <span class=_kr>then</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>task.wait</span><span class=_p>(</span><span class=_n>result.RetryAfter</span> <span class=_ow>or</span> <span class=_mi>60</span><span class=_p>)</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>elseif</span> <span class=_n>result.Code</span> <span class=_o>==</span> <span class=_s2>&#34;UploadFailed&#34;</span> <span class=_ow>and</span> <span class=_n>result.Retryable</span> <span class=_kr>then</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>task.wait</span><span class=_p>(</span><span class=_mi>5</span><span class=_p>)</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>elseif</span> <span class=_n>result.Code</span> <span class=_o>==</span> <span class=_s2>&#34;NotAllowed&#34;</span> <span class=_ow>and</span> <span class=_n>result.Reason</span> <span class=_o>==</span> <span class=_s2>&#34;Prompted&#34;</span> <span class=_kr>then</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>warn</span><span class=_p>(</span><span class=_s2>&#34;Allow this plugin to create assets, then try again.&#34;</span><span class=_p>)</span>
+</span></span><span class=_line><span class=_cl>			<span class=_kr>return</span> <span class=_kc>nil</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>else</span>
+</span></span><span class=_line><span class=_cl>			<span class=_n>warn</span><span class=_p>(</span><span class=_err>`</span><span class=_n>publish</span> <span class=_n>failed</span><span class=_p>:</span> <span class=_p>{</span><span class=_n>result.Code</span><span class=_p>}:</span> <span class=_p>{</span><span class=_n>result.Message</span><span class=_p>}</span><span class=_err>`</span><span class=_p>)</span>
+</span></span><span class=_line><span class=_cl>			<span class=_kr>return</span> <span class=_kc>nil</span>
+</span></span><span class=_line><span class=_cl>		<span class=_kr>end</span>
+</span></span><span class=_line><span class=_cl>	<span class=_kr>end</span>
+</span></span><span class=_line><span class=_cl>	<span class=_kr>return</span> <span class=_kc>nil</span>
+</span></span><span class=_line><span class=_cl><span class=_kr>end</span>
+</span></span><span class=_line><span class=_cl>
+</span></span><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>treeContent</span> <span class=_o>=</span> <span class=_n>publishModel</span><span class=_p>(</span><span class=_n>workspace.Tree</span><span class=_p>)</span>
+</span></span><span class=_line><span class=_cl><span class=_kr>if</span> <span class=_n>treeContent</span> <span class=_kr>then</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>print</span><span class=_p>(</span><span class=_n>treeContent.Uri</span><span class=_p>)</span> <span class=_c1>-- rbxassetid://123&amp;version=1</span>
+</span></span><span class=_line><span class=_cl>
+</span></span><span class=_line><span class=_cl>	<span class=_kd>local</span> <span class=_n>ok</span><span class=_p>,</span> <span class=_n>newVersion</span> <span class=_o>=</span> <span class=_n>pcall</span><span class=_p>(</span><span class=_n>AssetService.CreatePlatformContentAsync</span><span class=_p>,</span> <span class=_n>AssetService</span><span class=_p>,</span> <span class=_n>workspace.Tree</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>Enum.AssetType</span><span class=_p>.</span><span class=_n>Model</span><span class=_p>,</span> <span class=_p>{</span> <span class=_n>UpdateTarget</span> <span class=_o>=</span> <span class=_n>treeContent</span> <span class=_p>})</span>
+</span></span><span class=_line><span class=_cl>	<span class=_kr>if</span> <span class=_n>ok</span> <span class=_kr>then</span>
+</span></span><span class=_line><span class=_cl>		<span class=_n>print</span><span class=_p>(</span><span class=_n>newVersion.Uri</span><span class=_p>)</span> <span class=_c1>-- rbxassetid://123&amp;version=2</span>
+</span></span><span class=_line><span class=_cl>	<span class=_kr>end</span>
+</span></span><span class=_line><span class=_cl><span class=_kr>end</span>
+</span></span></code></pre></td></tr></tbody></table></div><h4>Derived Data and Nested Content</h4><p>The method works on its copy of <code>object</code>. It never changes an instance in
+your <a href=/ref/class/DataModel.html>DataModel</a> or an <a href=/ref/class/EditableImage.html>EditableImage</a> or <a href=/ref/class/EditableMesh.html>EditableMesh</a>
+that the tree uses. Your instances keep their references. To point your
+own tree at the new assets, assign them in a separate step.</p><p><strong>Derived data</strong> is data the engine or Studio generates from the object to
+store or render it: the geometry of unions, <a href=/ref/class/SurfaceAppearance.html>SurfaceAppearance</a>
+texture packs, layered clothing data such as hidden surface removal and
+temporary cages, and <a href=/ref/class/WrapDeformer.html>WrapDeformer</a> data. The engine publishes it as
+side assets, in Studio and in Open Cloud Luau tasks, after the nested
+content below. Side assets are owned by the same creator, except hidden
+surface removal data, which the hidden surface removal service publishes.
+If an item of derived data can't be uploaded at all, for example because
+hidden surface removal data can't be generated or the item is too large,
+the method skips that item, uploads the rest of the asset, and prints one
+warning to the Output window for each skipped item, naming the instance
+and the reason. In Open Cloud Luau tasks, the warnings appear in the
+task's logs. If an upload of derived data fails, the call fails with that
+upload's error before it uploads the root, as for nested content. Assets
+the call already created stay, and a retry uploads them again.</p><p><strong>Nested content</strong> is content in the tree that could be an asset by
+itself. When <code>object</code> is an <a href=/ref/class/Instance.html>Instance</a> tree, the engine publishes
+each nested item as a new asset before it uploads the root, and replaces
+the reference in its copy with the new asset's URI: the pinned
+<code>rbxassetid://&lt;id>&amp;version=1</code> for Image and Mesh assets, and
+<code>rbxassetid://&lt;id></code> for TexturePack assets, which have no versions:</p><table><thead><tr><th>Nested content</th><th>Result</th></tr></thead><tbody><tr><td>An <a href=/ref/class/EditableImage.html>EditableImage</a> in any <a href=/ref/type/Content.html>Content</a> property, such as <a href=/ref/class/ImageLabel.html#member-ImageContent>ImageLabel.ImageContent</a> or <a href=/ref/class/MeshPart.html#member-TextureContent>MeshPart.TextureContent</a></td><td>One new Image asset per distinct image. Images with identical size and pixels share one asset.</td></tr><tr><td>An <a href=/ref/class/EditableMesh.html>EditableMesh</a> in any <a href=/ref/type/Content.html>Content</a> property, such as <a href=/ref/class/MeshPart.html#member-MeshContent>MeshPart.MeshContent</a></td><td>One new Mesh asset per distinct <a href=/ref/class/EditableMesh.html>EditableMesh</a>.</td></tr><tr><td>Opaque <a href=/ref/type/Content.html>Content</a> with mesh, image, or texture pack data, such as a result of <a href=/ref/class/AssetService.html#member-CreateDataModelContentAsync>AssetService:CreateDataModelContentAsync()</a></td><td>One new Mesh, Image, or TexturePack asset per distinct <a href=/ref/type/Content.html>Content</a>.</td></tr><tr><td>An <a href=/ref/class/EditableMesh.html>EditableMesh</a> or opaque mesh <a href=/ref/type/Content.html>Content</a> on a <a href=/ref/class/WrapDeformer.html>WrapDeformer</a>, or on a <a href=/ref/class/MeshPart.html>MeshPart</a> or wrap that a <a href=/ref/class/WrapDeformer.html>WrapDeformer</a> deforms</td><td>Not published as its own asset. The <a href=/ref/class/WrapDeformer.html>WrapDeformer</a> output replaces it and is published as derived data. If the <a href=/ref/class/WrapDeformer.html>WrapDeformer</a> can't publish, for example because its <a href=/ref/class/MeshPart.html>MeshPart</a> has no <a href=/ref/class/WrapTarget.html>WrapTarget</a> or <a href=/ref/class/WrapLayer.html>WrapLayer</a> for it to deform, the method skips its output with a warning and publishes the mesh as ordinary nested content. If its output fails to publish, the call fails.</td></tr><tr><td>Opaque <a href=/ref/type/Content.html>Content</a> that the engine can't copy into an asset, such as text, a kind of content other than mesh, image, or texture pack, image data that isn't PNG, or <a href=/ref/type/Content.html>Content</a> that can't be loaded into an <a href=/ref/class/EditableImage.html>EditableImage</a> or <a href=/ref/class/EditableMesh.html>EditableMesh</a></td><td>Skipped with a warning. The property is empty in the uploaded asset.</td></tr><tr><td>An <a href=/ref/class/EditableMesh.html>EditableMesh</a> with no faces, or any other object in a <a href=/ref/type/Content.html>Content</a> property</td><td><code>InvalidArgument</code></td></tr></tbody></table><p>The method checks all nested content when it copies <code>object</code>, before it
+uploads anything. A rejection raises <code>InvalidArgument</code> with <code>Argument</code> set
+to <code>"object"</code>, and <code>Message</code> names each rejected property by its path from
+<code>object</code>, such as <code>Crate.Body.MeshContent</code>. Each skipped item prints one
+warning to the Output window, naming the property by the same path; in
+Open Cloud Luau tasks, the warnings appear in the task's logs.</p><ul><li><strong>Ownership</strong> - Nested assets belong to the root asset's creator:
+<code>CreatorId</code> and <code>CreatorType</code> for a new asset, or the target asset's
+creator with <code>UpdateTarget</code>. Nested content is always published as new
+assets, never as new versions, including when you use <code>UpdateTarget</code>.</li><li><strong>Names</strong> - Each nested asset uses the <code>Name</code> option, or else
+<code>object.Name</code>, or else its asset type (<code>"Image"</code>, <code>"Mesh"</code>, or
+<code>"TexturePack"</code>) when both are empty. It uses the <code>Description</code> option,
+or else the default description. With <code>UpdateTarget</code>, that means
+<code>object.Name</code> and the default description. Validation and moderation
+apply to each nested asset as to any new asset.</li><li><strong>Snapshot</strong> - The engine encodes each <a href=/ref/class/EditableImage.html>EditableImage</a> and
+<a href=/ref/class/EditableMesh.html>EditableMesh</a> when it copies <code>object</code>, so later edits don't
+affect the upload.</li><li><strong>Open Cloud Luau tasks</strong> - Creating an <a href=/ref/class/EditableImage.html>EditableImage</a> or
+<a href=/ref/class/EditableMesh.html>EditableMesh</a> in a task has the same requirements as anywhere
+else (see <a href=/ref/class/EditableImage.html>EditableImage</a> and <a href=/ref/class/EditableMesh.html>EditableMesh</a>). To give a
+<a href=/ref/class/SurfaceAppearance.html>SurfaceAppearance</a> Editable maps in a task, create it with
+<a href=/ref/class/AssetService.html#member-CreateSurfaceAppearanceAsync>AssetService:CreateSurfaceAppearanceAsync()</a>; its map properties
+can't be set directly, because they need the Plugin capability.</li><li><strong>Result</strong> - The method returns only the root asset's
+<a href=/ref/type/Content.html>Content</a>. To reuse one <a href=/ref/class/EditableImage.html>EditableImage</a> or
+<a href=/ref/class/EditableMesh.html>EditableMesh</a> across several assets, publish it with its own call
+and assign the result to your instances.</li><li><strong>Limits</strong> - In Studio, each nested asset counts as one upload against
+the per-minute limit when it is uploaded; side assets for derived data
+don't count. An opaque texture pack also counts one upload for each
+runtime map it publishes as an Image asset first; maps that are already
+assets, or that the call already uploads as an Image, don't count again.
+If the limit is reached partway through, the call raises <code>RateLimited</code>
+with <code>RetryAfter</code> and doesn't upload the root; nested assets already
+created stay. Size limits (<code>TooLarge</code>) apply to each nested asset; in
+Open Cloud Luau tasks the method checks the 20 MiB limit for every
+nested asset before it uploads anything.</li><li><strong>Failures</strong> - If a nested upload fails, the method doesn't upload the
+root and raises that upload's <code>Code</code>, and <code>Message</code> names an instance
+that references the failed content. Nested assets created before a
+failure, including a failed root upload, stay in the creator's
+inventory. An <code>UploadFailed</code> from a nested upload has <code>Retryable</code> set to
+<code>true</code>, because the root wasn't submitted. A retry publishes all nested
+content again.</li></ul><h4>Migrating from CreateAssetAsync</h4><p><a href=/ref/class/AssetService.html#member-CreateAssetAsync>AssetService:CreateAssetAsync()</a> and
+<a href=/ref/class/AssetService.html#member-CreateAssetVersionAsync>AssetService:CreateAssetVersionAsync()</a> return a tuple of
+<a href=/ref/enum/CreateAssetResult.html>CreateAssetResult</a> and an asset ID, version number, or error
+message. This method returns one <a href=/ref/type/Content.html>Content</a> and raises all
+failures, so check for errors with <code>pcall()</code> only. To publish a version,
+pass the asset as <code>UpdateTarget</code>. A version takes no creation options, so
+<code>Name</code>, <code>Description</code>, <code>CreatorId</code>, <code>CreatorType</code>, and <code>IsPackage</code> are
+dropped.</p><div class="_chroma _light"><table class=_lntable><tbody><tr><td class=_lntd><pre class="_chroma _light"><span class=_lnt> 1
+</span><span class=_lnt> 2
+</span><span class=_lnt> 3
+</span><span class=_lnt> 4
+</span><span class=_lnt> 5
+</span><span class=_lnt> 6
+</span><span class=_lnt> 7
+</span><span class=_lnt> 8
+</span><span class=_lnt> 9
+</span><span class=_lnt>10
+</span><span class=_lnt>11
+</span><span class=_lnt>12
+</span><span class=_lnt>13
+</span><span class=_lnt>14
+</span><span class=_lnt>15
+</span></pre></td><td class=_lntd><pre class="_chroma _light"><code><span class=_line><span class=_cl><span class=_c1>-- Before</span>
+</span></span><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>result</span><span class=_p>,</span> <span class=_n>assetIdOrError</span> <span class=_o>=</span> <span class=_n>AssetService</span><span class=_p>:</span><span class=_n>CreateAssetAsync</span><span class=_p>(</span><span class=_n>model</span><span class=_p>,</span> <span class=_n>Enum.AssetType</span><span class=_p>.</span><span class=_n>Model</span><span class=_p>,</span> <span class=_p>{</span> <span class=_n>Name</span> <span class=_o>=</span> <span class=_s2>&#34;Tree&#34;</span> <span class=_p>})</span>
+</span></span><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>result2</span><span class=_p>,</span> <span class=_n>versionOrError</span> <span class=_o>=</span> <span class=_n>AssetService</span><span class=_p>:</span><span class=_n>CreateAssetVersionAsync</span><span class=_p>(</span><span class=_n>model</span><span class=_p>,</span> <span class=_n>Enum.AssetType</span><span class=_p>.</span><span class=_n>Model</span><span class=_p>,</span> <span class=_n>assetId</span><span class=_p>,</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>CreatorId</span> <span class=_o>=</span> <span class=_n>groupId</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>CreatorType</span> <span class=_o>=</span> <span class=_n>Enum.AssetCreatorType</span><span class=_p>.</span><span class=_n>Group</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl><span class=_p>})</span>
+</span></span><span class=_line><span class=_cl>
+</span></span><span class=_line><span class=_cl><span class=_c1>-- After, inside pcall()</span>
+</span></span><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>content</span> <span class=_o>=</span> <span class=_n>AssetService</span><span class=_p>:</span><span class=_n>CreatePlatformContentAsync</span><span class=_p>(</span><span class=_n>model</span><span class=_p>,</span> <span class=_n>Enum.AssetType</span><span class=_p>.</span><span class=_n>Model</span><span class=_p>,</span> <span class=_p>{</span> <span class=_n>Name</span> <span class=_o>=</span> <span class=_s2>&#34;Tree&#34;</span> <span class=_p>})</span>
+</span></span><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>updated</span> <span class=_o>=</span> <span class=_n>AssetService</span><span class=_p>:</span><span class=_n>CreatePlatformContentAsync</span><span class=_p>(</span><span class=_n>model</span><span class=_p>,</span> <span class=_n>Enum.AssetType</span><span class=_p>.</span><span class=_n>Model</span><span class=_p>,</span> <span class=_p>{</span>
+</span></span><span class=_line><span class=_cl>	<span class=_n>UpdateTarget</span> <span class=_o>=</span> <span class=_s2>&#34;rbxassetid://&#34;</span> <span class=_o>..</span> <span class=_n>assetId</span><span class=_p>,</span>
+</span></span><span class=_line><span class=_cl><span class=_p>})</span>
+</span></span><span class=_line><span class=_cl>
+</span></span><span class=_line><span class=_cl><span class=_c1>-- If a pipeline still needs the numeric asset ID</span>
+</span></span><span class=_line><span class=_cl><span class=_kd>local</span> <span class=_n>newAssetId</span> <span class=_o>=</span> <span class=_n>tonumber</span><span class=_p>(</span><span class=_n>string.match</span><span class=_p>(</span><span class=_n>content.Uri</span> <span class=_p>::</span> <span class=_nl>string</span><span class=_err>,</span> <span class=_err>&#34;^</span><span class=_nl>rbxassetid</span><span class=_err>://(%</span><span class=_nl>d</span><span class=_err>+)&#34;))</span>
+</span></span></code></pre></td></tr></tbody></table></div></div><div class=status-list><div class="status-box medium"><span class=header>This function yields.</span> It will block the calling thread until completion.</div></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>Unsafe</td></tr></table><details><summary><h4>History <span class=element-count>1</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Function><a class="history-tag added" href=/ref/updates/2026.html#version-9b2d1d8c74404035-3 title="Added on 2026-12-14T13:30:38-08:00
 v0.751.0.7511587
 version-9b2d1d8c74404035">751</a>
 Add <a class="entity-link deco" href=/ref/class/AssetService.html#member-CreatePlatformContentAsync><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>CreatePlatformContentAsync</a></li></ul></details><div class=tags>Tags: [Yields]</div></section><section id=member-CreateSurfaceAppearanceAsync class=set><header><h3><span class=picture title=Function data-type=Function><span class=icon style="--light:url('/ref/icons/light/ACFunction.png');--dark:url('/ref/icons/dark/ACFunction.png')"></span></span>CreateSurfaceAppearanceAsync<aside><a class="entity-link hub-link" href=https://create.roblox.com/docs/reference/engine/classes/AssetService#CreateSurfaceAppearanceAsync target=_blank rel=external><span class=picture><span class=icon style="--light:url('/ref/images/hub.svg');--dark:url('/ref/images/hub.svg')"></span></span>CreatorHub</a></aside></h3></header><table class="index-card params"><thead><tr><th class=col-name colspan=2>Parameters (<span class=element-count>1</span>)</th></tr></thead><tbody><tr class=row-content><td class=col-name>content</td><td class=col-type><a class="entity-link deco" href=/ref/type/Dictionary.html>Dictionary</a></td></tr></tbody><thead><tr><th class=col-return colspan=3>Returns (<span class=element-count>1</span>)</th></tr></thead><tbody><tr><td class=col-return colspan=3><a class="entity-link deco" href=/ref/class/SurfaceAppearance.html><span class=picture title=Class data-type=Class><span class=icon style="--light:url('/ref/icons/light/SurfaceAppearance.png');--dark:url('/ref/icons/dark/SurfaceAppearance.png')"></span></span>SurfaceAppearance</a></td></tr></tbody></table><div class=docs><p>Creates a new <a href=/ref/class/SurfaceAppearance.html>SurfaceAppearance</a> object using the provided content

@@ -274,8 +274,10 @@ v0.673.0.6730711
 version-012239e64a274975">673</a></td><td class=col-icon><span class=picture title="Protected Property (Read/Write: RobloxScriptSecurity)" data-type=Property><span class=icon style="--light:url('/ref/icons/light/ACProperty_hu_f4eddb8513c12064.png');--dark:url('/ref/icons/dark/ACProperty_hu_af9e400258cede92.png')"></span></span></td><td class=col-member><span class="member-text deco sec-RobloxScriptSecurity removed"><span class=name><a class=entity-link href=/ref/class/AvatarBodyRules.html#member-CustomBodyAvatarReference>CustomBodyAvatarReference</a></span><span class=bind>: </span><span class=type><a class="entity-link deco unbrowsable" href=/ref/class/Instance.html>Instance</a></span></span></td></tr></tbody></table></section><section id=description><header><h2>Description</h2></header><div class=docs><p><strong>AvatarBodyRules</strong> holds the body settings of an <a href=/ref/class/AvatarRules.html>AvatarRules</a> tree,
 the scriptable counterpart of the <strong>Body</strong> section of
 <a href=https://create.roblox.com/docs/studio/avatar-settings#body>Avatar Settings</a>. It takes effect
-only as a child of an <a href=/ref/class/AvatarRules.html>AvatarRules</a> that is applied to a character with
-an R15 rig.</p><p>Body rules apply in two steps:</p><ol><li>When <a href=/ref/class/AvatarBodyRules.html#member-BuildMode>BuildMode</a> is
+only as a child of an <a href=/ref/class/AvatarRules.html>AvatarRules</a> that is applied to a character.
+Apart from <a href=/ref/class/AvatarBodyRules.html#member-AvatarType>AvatarType</a>, which picks the rig
+a character spawns with, only the body part overrides, such as
+<a href=/ref/class/AvatarBodyRules.html#member-HeadOverride>HeadOverride</a>, take effect on an R6 rig.</p><p>Body rules apply in two steps:</p><ol><li>When <a href=/ref/class/AvatarBodyRules.html#member-BuildMode>BuildMode</a> is
 <a href=/ref/enum/AvatarSettingsBuildMode.html>AvatarSettingsBuildMode.CustomBuild</a>, each body scale is clamped into
 its <code>CustomBuild</code> range.</li><li>When <a href=/ref/class/AvatarBodyRules.html#member-ScaleMode>ScaleMode</a> is
 <a href=/ref/enum/AvatarSettingsScaleMode.html>AvatarSettingsScaleMode.CustomScale</a>, the character is then scaled to
@@ -1247,10 +1249,11 @@ Add <a class="entity-link deco deprecated sec-RobloxScriptSecurity" href=/ref/cl
 Settings, determines the rig type a new character spawns with:
 <a href=/ref/enum/GameAvatarType.html>GameAvatarType.R15</a>, <a href=/ref/enum/GameAvatarType.html>GameAvatarType.R6</a>, or
 <a href=/ref/enum/GameAvatarType.html>GameAvatarType.PlayerChoice</a>, which keeps the player's own choice.
-Defaults to <a href=/ref/enum/GameAvatarType.html>GameAvatarType.R15</a>.</p><p>Applying the tree to an existing character with
-<a href=/ref/class/Humanoid.html#member-ApplyAvatarRulesAsync>ApplyAvatarRulesAsync()</a> or
-<a href=/ref/class/Player.html#member-LoadCharacterWithAvatarRulesAsync>LoadCharacterWithAvatarRulesAsync()</a>
-can't change its rig type. If this property doesn't match the character's
+Defaults to <a href=/ref/enum/GameAvatarType.html>GameAvatarType.R15</a>.</p><p><a href=/ref/class/Player.html#member-LoadCharacterWithAvatarRulesAsync>LoadCharacterWithAvatarRulesAsync()</a>
+also spawns the character with this rig type. Applying the tree to an
+existing character with
+<a href=/ref/class/Humanoid.html#member-ApplyAvatarRulesAsync>ApplyAvatarRulesAsync()</a> can't
+change its rig type. If this property doesn't match the character's
 existing rig, it's ignored and the engine logs a warning.</p></div><table class=metadata-pairs><tr class=pair><th class=name>Thread safety</th><td class=value>ReadSafe</td></tr><tr class=pair><th class=name>Category</th><td class=value>Data</td></tr><tr class=pair><th class=name>Loaded/Saved</th><td class=value>true</td></tr></table><details><summary><h4>History <span class=element-count>3</span></h4></summary><ul class="change-list truncated-list"><li class=filter-element data-entity=Property data-field=WriteSecurity><a class="history-tag changed" href=/ref/updates/2026.html#version-7aaa6838d36c4448-84 title="Changed on 2026-10-19T16:01:18-07:00
 v0.744.0.7441077
 version-7aaa6838d36c4448">744</a>
