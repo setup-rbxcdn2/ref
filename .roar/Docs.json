@@ -26851,10 +26851,6 @@
 				"Summary": "<p>Sets the server authority mode.</p>\n",
 				"Description": "<p>Sets the server authority mode. See <a href=\"/ref/enum/AuthorityMode.html\">AuthorityMode</a> for options.</p>\n"
 			},
-			"AvatarUnificationMode": {
-				"Summary": "<p>Enables the R6 to R15 adapter, allowing R15 avatars to join R6\nexperiences.</p>\n",
-				"Description": "<p>When <a href=\"/ref/enum/AvatarUnificationMode.html\">AvatarUnificationMode.Enabled</a>, R15 avatars can join R6\nexperiences via the R6 to R15 adapter. R15 characters receive invisible\nadapter parts with R6-compatible names welded to their corresponding R15\nparts, preserving R6-like scale and movement while enabling R15 features\nsuch as layered clothing and animatable heads. Only relevant when the\nexperience&#39;s avatar type is set to R6.</p>\n"
-			},
 			"BreakJoints": {
 				"Summary": "<p>Goes through all <a href=\"/ref/class/BasePart.html\">BaseParts</a> given, breaking any joints\nconnected to these parts.</p>\n",
 				"Description": "<p>Goes through all <a href=\"/ref/class/BasePart.html\">BaseParts</a> given, breaking any joints\nconnected to these parts. This function will break any of the following\ntypes of joints:</p>\n<ul>\n<li><a href=\"/ref/class/JointInstance.html\">JointInstances</a> such as <a href=\"/ref/class/Weld.html\">Welds</a></li>\n<li><a href=\"/ref/class/WeldConstraint.html\">WeldConstraints</a></li>\n</ul>\n<p>Unlike <a href=\"/ref/class/Model.html#member-MakeJoints\">Model:MakeJoints()</a>, this function requires an array of\n<a href=\"/ref/class/BasePart.html\">BaseParts</a> as a parameter. This array is given as follows:</p>\n<div class=\"_chroma _light\">\n<table class=\"_lntable\"><tbody><tr><td class=\"_lntd\">\n<pre class=\"_chroma _light\"><span class=\"_lnt\">1\n</span><span class=\"_lnt\">2\n</span><span class=\"_lnt\">3\n</span></pre></td>\n<td class=\"_lntd\">\n<pre class=\"_chroma _light\"><code><span class=\"_line\"><span class=\"_cl\"><span class=\"_kd\">local</span> <span class=\"_n\">Workspace</span> <span class=\"_o\">=</span> <span class=\"_n\">game</span><span class=\"_p\">:</span><span class=\"_n\">GetService</span><span class=\"_p\">(</span><span class=\"_s2\">&#34;Workspace&#34;</span><span class=\"_p\">)</span>\n</span></span><span class=\"_line\"><span class=\"_cl\">\n</span></span><span class=\"_line\"><span class=\"_cl\"><span class=\"_n\">Workspace</span><span class=\"_p\">:</span><span class=\"_n\">BreakJoints</span><span class=\"_p\">({</span><span class=\"_n\">part1</span><span class=\"_p\">,</span> <span class=\"_n\">part2</span><span class=\"_p\">,</span> <span class=\"_n\">part3</span><span class=\"_p\">})</span>\n</span></span></code></pre></td></tr></tbody></table>\n</div>\n<p>Note, this function cannot be used in developer-facing Luau and will only\nfunction in plugins.</p>\n",
@@ -27628,10 +27624,6 @@
 		"AvatarSettingsTouchAndQueryDetectionMode": {
 			"Summary": "<p>Whether a character&#39;s parts, its single collider, or a separate hitbox detect\ntouches and spatial queries.</p>\n",
 			"Description": "<p>Used by <a href=\"/ref/class/AvatarCollisionRules.html#member-TouchAndQueryDetectionMode\">AvatarCollisionRules.TouchAndQueryDetectionMode</a> to determine\nwhich parts of a character have <a href=\"/ref/class/BasePart.html#member-CanTouch\">BasePart.CanTouch</a> and\n<a href=\"/ref/class/BasePart.html#member-CanQuery\">BasePart.CanQuery</a> enabled. Only takes effect when\n<a href=\"/ref/class/AvatarCollisionRules.html#member-CollisionMode\">AvatarCollisionRules.CollisionMode</a> is\n<a href=\"/ref/enum/AvatarSettingsCollisionMode.html\">AvatarSettingsCollisionMode.SingleCollider</a>.</p>\n"
-		},
-		"AvatarUnificationMode": {
-			"Summary": "<p>Controls whether the R6 to R15 adapter is active, allowing R15 avatars to join\nR6 experiences.</p>\n",
-			"Description": "<p>When enabled, R15 avatars joining an R6 experience receive adapter parts,\ninvisible <a href=\"/ref/class/MeshPart.html\">MeshParts</a> with R6-compatible names welded to their\ncorresponding R15 parts. The adapter preserves R6-like scale and movement\nwhile enabling R15 features such as layered clothing and animatable heads.\nUsed by <a href=\"/ref/class/Workspace.html#member-AvatarUnificationMode\">Workspace.AvatarUnificationMode</a>.</p>\n"
 		},
 		"Axis": {
 			"Summary": "<p>One of the 3D axes.</p>\n",
@@ -30762,20 +30754,6 @@
 			},
 			"UseParts": {
 				"Summary": "<p>The character&#39;s parts detect touches and spatial queries, and the single\ncollider doesn&#39;t. This is the default value for\n<a href=\"/ref/class/AvatarCollisionRules.html#member-TouchAndQueryDetectionMode\">AvatarCollisionRules.TouchAndQueryDetectionMode</a>.</p>\n"
-			}
-		},
-		"AvatarUnificationMode": {
-			"Default": {
-				"Summary": "<p>Resolves to the engine&#39;s current built-in default for avatar unification,\nwhich currently behaves the same as <code>Disabled</code>.</p>\n",
-				"DeprecationMessage": "<p><a href=\"/ref/class/Workspace.html#member-AvatarUnificationMode\">Workspace.AvatarUnificationMode</a> no longer has an effect; R6\navatars always load as R6 rigs.</p>\n"
-			},
-			"Disabled": {
-				"Summary": "<p>Disables the R6-to-R15 adapter; R6 avatars in an R6 experience load using\nthe standard R6 rig with no adapter parts applied.</p>\n",
-				"DeprecationMessage": "<p><a href=\"/ref/class/Workspace.html#member-AvatarUnificationMode\">Workspace.AvatarUnificationMode</a> no longer has an effect; R6\navatars always load as R6 rigs.</p>\n"
-			},
-			"Enabled": {
-				"Summary": "<p>Enables the R6-to-R15 adapter; R6 avatars joining an R6 experience receive\ninvisible R15 adapter <a href=\"/ref/class/MeshPart.html\">MeshParts</a> welded to their R6-named\njoints, preserving R6 scale while enabling R15 features such as layered\nclothing and animatable heads.</p>\n",
-				"DeprecationMessage": "<p><a href=\"/ref/class/Workspace.html#member-AvatarUnificationMode\">Workspace.AvatarUnificationMode</a> no longer has an effect; R6\navatars always load as R6 rigs.</p>\n"
 			}
 		},
 		"Axis": {
